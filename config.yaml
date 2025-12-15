@@ -1,0 +1,40 @@
+# API配置
+api:
+  deepseek_key: YOUR_DEEPSEEK_API_KEY
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-chat"
+  temperature: 0.3
+  max_tokens: 4096
+  retry_times: 3
+  retry_delay: 5
+
+# 分析参数
+analysis:
+  month: "2025-11"
+  top_sales_count: 3
+  top_customers_per_sales: 5
+  min_order_amount: 99
+  min_interaction: 2
+
+# 文件路径
+paths:
+  order_csv: "e_product_order_list.csv"
+  message_csv: "e_vdata_message_202511.csv"
+  contact_csv: "e_vdata_contact.csv"  # 
+  employee_csv: "bi_e_admin.csv"
+  wechat_phones_csv: "e_vdata_wechat_phones.csv"  
+  output_dir: "output_202511"  #
+
+# 输出选项
+output:
+  save_conversations: true
+  save_analysis: true
+  save_library: true
+  formats: ["json", "excel", "markdown"]
+
+# 日志配置
+logging:
+  level: "INFO"
+  save_log: true
+  log_file: "analysis.log"
+  excluded_log: "excluded_records.log"
