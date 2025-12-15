@@ -1,8 +1,6 @@
-<img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" style="height:64px;margin-right:32px"/>
-
 # 销售话术分析系统 - 完整技术文档
 
-## 📋 项目概述
+ ## 📋 项目概述
 
 ### 项目目标
 
@@ -606,7 +604,7 @@ st.dataframe(scripts_df)
 
 ---
 
-## 📞 联系与支持
+## 支持
 
 **技术栈文档**：
 
@@ -624,6 +622,4 @@ st.dataframe(scripts_df)
 **最后更新**：2025-12-15
 
 ---
-
-这份文档涵盖了项目的所有关键信息，任何AI或开发者都可以根据此文档接手项目、排查问题、扩展功能。重点是**数据映射关系**和**微信ID桥接**，这是整个系统的核心。
 
