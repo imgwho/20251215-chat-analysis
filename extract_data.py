@@ -80,12 +80,24 @@ class DataExtractor:
             all_varchar=1,
             ignore_errors=true
         ) o
+        JOIN read_csv_auto('{self.config['paths']['wechat_phones_csv']}',
+            header=true,
+            all_varchar=1,
+            ignore_errors=true
+        ) wp ON CAST(o.user_id AS BIGINT) = TRY_CAST(wp.user AS BIGINT) AND CAST(o.acc AS BIGINT) = TRY_CAST(wp.UserId AS BIGINT)
+        JOIN read_csv_auto('{self.config['paths']['contact_csv']}',
+            header=true,
+            all_varchar=1,
+            ignore_errors=true
+        ) c ON wp.UserName = c.UserName AND TRY_CAST(wp.UserId AS BIGINT) = TRY_CAST(c.UserId AS BIGINT)
         WHERE CAST(o.trash AS INTEGER) = 0 
             AND CAST(o.is_self_buy AS INTEGER) = 0
             AND CAST(o.check_time AS BIGINT) >= epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP))
             AND CAST(o.check_time AS BIGINT) < epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP) + INTERVAL 1 MONTH)
+            AND TRY_CAST(c.AddTime AS BIGINT) >= epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP))
+            AND TRY_CAST(c.AddTime AS BIGINT) < epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP) + INTERVAL 1 MONTH)
+            AND c.AddTime IS NOT NULL AND c.AddTime != '' AND c.AddTime != '0'
         GROUP BY CAST(o.acc AS BIGINT)
-        HAVING total_revenue >= {min_amount}
         ORDER BY total_revenue DESC
         LIMIT {top_count}
         """
@@ -286,67 +298,68 @@ class DataExtractor:
         query = f"""
         WITH daily_orders AS (
             SELECT 
-                CAST(user_id AS BIGINT) as customer_id,
-                DATE_TRUNC('day', to_timestamp(CAST(check_time AS BIGINT))) as order_date,
-                MIN(CAST(check_time AS BIGINT)) as check_time,
+                CAST(o.user_id AS BIGINT) as customer_id,
+                DATE_TRUNC('day', to_timestamp(CAST(o.check_time AS BIGINT))) as order_date,
+                MIN(CAST(o.check_time AS BIGINT)) as check_time_unix,
                 SUM(
-                    (CAST(total_price AS DOUBLE) + 
-                     CAST(raise_price AS DOUBLE) - 
-                     CAST(discount AS DOUBLE)) / 1000000.0
-                ) as daily_amount
+                    (CAST(o.total_price AS DOUBLE) + 
+                     CAST(o.raise_price AS DOUBLE) - 
+                     CAST(o.discount AS DOUBLE)) / 1000000.0
+                ) as daily_amount,
+                TRY_CAST(c.AddTime AS BIGINT) as add_time_unix
             FROM read_csv_auto('{self.config['paths']['order_csv']}',
                 header=true,
                 all_varchar=1,
                 ignore_errors=true
-            )
-            WHERE CAST(acc AS BIGINT) = {sales_id}
-                AND CAST(trash AS INTEGER) = 0
-                AND CAST(is_self_buy AS INTEGER) = 0
-                AND CAST(check_time AS BIGINT) >= epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP))
-                AND CAST(check_time AS BIGINT) < epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP) + INTERVAL 1 MONTH)
+            ) o
+            JOIN read_csv_auto('{self.config['paths']['wechat_phones_csv']}',
+                header=true,
+                all_varchar=1,
+                ignore_errors=true
+            ) wp ON CAST(o.user_id AS BIGINT) = TRY_CAST(wp.user AS BIGINT) AND CAST(o.acc AS BIGINT) = TRY_CAST(wp.UserId AS BIGINT)
+            JOIN read_csv_auto('{self.config['paths']['contact_csv']}',
+                header=true,
+                all_varchar=1,
+                ignore_errors=true
+            ) c ON wp.UserName = c.UserName AND TRY_CAST(wp.UserId AS BIGINT) = TRY_CAST(c.UserId AS BIGINT)
+            WHERE CAST(o.acc AS BIGINT) = {sales_id}
+                AND CAST(o.trash AS INTEGER) = 0
+                AND CAST(o.is_self_buy AS INTEGER) = 0
+                AND CAST(o.check_time AS BIGINT) >= epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP))
+                AND CAST(o.check_time AS BIGINT) < epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP) + INTERVAL 1 MONTH)
+                AND TRY_CAST(c.AddTime AS BIGINT) >= epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP))
+                AND TRY_CAST(c.AddTime AS BIGINT) < epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP) + INTERVAL 1 MONTH)
+                AND c.AddTime IS NOT NULL AND c.AddTime != '' AND c.AddTime != '0'
             GROUP BY 
-                CAST(user_id AS BIGINT), 
-                DATE_TRUNC('day', to_timestamp(CAST(check_time AS BIGINT)))
+                CAST(o.user_id AS BIGINT), 
+                DATE_TRUNC('day', to_timestamp(CAST(o.check_time AS BIGINT))),
+                TRY_CAST(c.AddTime AS BIGINT)
         ),
-        valid_orders AS (
-            SELECT 
+        customer_order_summary AS (
+            SELECT
                 customer_id,
-                order_date,
-                check_time,
-                daily_amount,
-                ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY check_time) as order_rank
+                MIN(order_date) as first_order_date_actual,
+                MAX(order_date) as last_order_date,
+                ANY_VALUE(add_time_unix) as add_time_unix,
+                SUM(daily_amount) as total_amount,
+                COUNT(DISTINCT order_date) as order_days_count,
+                MIN(check_time_unix) as first_order_time_unix
             FROM daily_orders
-            WHERE daily_amount >= {min_amount}
-        ),
-        first_orders AS (
-            SELECT 
-                customer_id,
-                MIN(check_time) as first_order_time,
-                SUM(CASE WHEN order_rank = 1 THEN daily_amount ELSE 0 END) as first_order_amount
-            FROM valid_orders
             GROUP BY customer_id
-            HAVING SUM(CASE WHEN order_rank = 1 THEN daily_amount ELSE 0 END) >= {min_amount}
-        ),
-        customer_totals AS (
-            SELECT 
-                c.customer_id,
-                c.first_order_time,
-                c.first_order_amount,
-                COALESCE(SUM(d.daily_amount), 0) as total_amount,
-                COUNT(DISTINCT d.order_date) as order_days
-            FROM first_orders c
-            LEFT JOIN daily_orders d ON c.customer_id = d.customer_id
-            GROUP BY c.customer_id, c.first_order_time, c.first_order_amount
         )
         SELECT 
-            customer_id,
-            first_order_time,
-            first_order_amount,
-            total_amount,
-            order_days
-        FROM customer_totals
-        ORDER BY total_amount DESC
+            cos.customer_id,
+            cos.first_order_time_unix as first_order_time,
+            (SELECT daily_amount FROM daily_orders WHERE customer_id = cos.customer_id AND order_date = cos.first_order_date_actual LIMIT 1) as first_order_amount,
+            cos.total_amount,
+            cos.order_days_count as order_days,
+            cos.add_time_unix as add_time,
+            DATE_DIFF('day', cos.first_order_date_actual, cos.last_order_date) as repurchase_days
+        FROM customer_order_summary cos
+        WHERE cos.total_amount >= {min_amount}
+        ORDER BY repurchase_days DESC, total_amount DESC
         LIMIT {top_count}
+        
         """
         
         try:
@@ -378,6 +391,7 @@ class DataExtractor:
         """提取单个客户的对话记录"""
         customer_id = int(customer['customer_id'])
         first_order_time = int(customer['first_order_time'])
+        add_time = int(customer['add_time']) # 获取 add_time
         
         wechat_id = self._get_wechat_id(sales_id, customer_id)
     
@@ -391,15 +405,17 @@ class DataExtractor:
         
         self.logger.info(f"      客户微信ID: {wechat_id}")
         
-        # 计算对话时间范围：首单前一天00:00 到 首单当天23:59
+        # 对话时间范围：从加好友时间开始，到首单当天结束
+        add_dt = datetime.fromtimestamp(add_time)
         order_dt = datetime.fromtimestamp(first_order_time)
-        start_dt = (order_dt - timedelta(days=1)).replace(hour=0, minute=0, second=0)
-        end_dt = order_dt.replace(hour=23, minute=59, second=59)
+        
+        start_dt = add_dt.replace(hour=0, minute=0, second=0) # 从加好友当天开始
+        end_dt = order_dt.replace(hour=23, minute=59, second=59) # 到首单当天结束
         
         start_ts = int(start_dt.timestamp())
         end_ts = int(end_dt.timestamp())
         
-        self.logger.info(f"      查询时间范围: {start_dt.strftime('%Y-%m-%d %H:%M')} 到 {end_dt.strftime('%Y-%m-%d %H:%M')}")
+        self.logger.info(f"      查询时间范围: {start_dt.strftime('%Y-%m-%d %H:%M')} 到 {end_dt.strftime('%Y-%m-%d %H:%M')} (从加好友到首单)")
         
         # 先查询该销售的所有对话，看看有没有这个客户
         query = f"""
@@ -426,38 +442,13 @@ class DataExtractor:
             messages = self.conn.execute(query).fetchdf()
             
             if len(messages) == 0:
-                # 尝试扩大时间范围（前7天到当天）
-                extended_start = start_ts - 7 * 86400
-                self.logger.info(f"      未找到对话，扩大到前7天查询...")
-                
-                query_extended = f"""
-                SELECT 
-                    CAST(Time AS BIGINT) as msg_time,
-                    CAST(IsSender AS INTEGER) as is_sender,
-                    Content as content
-                FROM read_csv_auto('{self.config['paths']['message_csv']}',
-                    header=true,
-                    all_varchar=1,
-                    ignore_errors=true
+                # 尝试扩大时间范围（前7天到当天）-- 这个逻辑在新客场景下暂时不需要，因为我们已经从 AddTime 开始了。
+                # 如果从 AddTime 到首单时间都没对话，那很可能就是没有。
+                self.excluded_logger.add(
+                    f"客户{customer_id}(微信:{wechat_id})被排除",
+                    f"销售{sales_id}：从加好友到首单时间无对话记录"
                 )
-                WHERE CAST(UserId AS BIGINT) = {sales_id}
-                    AND Talker = '{wechat_id}'
-                    AND CAST(Type AS INTEGER) = 1
-                    AND CAST(Time AS BIGINT) >= {extended_start}
-                    AND CAST(Time AS BIGINT) <= {end_ts}
-                    AND Content IS NOT NULL
-                    AND Content != ''
-                ORDER BY msg_time
-                """
-                
-                messages = self.conn.execute(query_extended).fetchdf()
-                
-                if len(messages) == 0:
-                    self.excluded_logger.add(
-                        f"客户{customer_id}(微信:{wechat_id})被排除",
-                        f"销售{sales_id}：无对话记录（扩展到前7天仍未找到）"
-                    )
-                    return None
+                return None
             
             self.logger.info(f"      找到 {len(messages)} 条原始消息")
             
@@ -486,6 +477,7 @@ class DataExtractor:
                 )
                 return None
             
+            
             # 构造对话数据
             conversations = []
             for _, msg in messages.iterrows():
@@ -495,20 +487,20 @@ class DataExtractor:
                     'content': str(msg['content']).strip()
                 })
             
-            # 计算转化天数
-            first_msg_time = int(messages['msg_time'].min())
-            conversion_days = max(0, (first_order_time - first_msg_time) // 86400)
+            # 计算转化天数 (从加好友时间到首单时间)
+            conversion_days = max(0, (first_order_time - add_time) // 86400)
             
             self.logger.info(f"      ✓ 提取到 {len(messages)} 条消息，转化周期 {conversion_days} 天")
             
             return {
                 'customer_id': customer_id,
-                'wechat_id': wechat_id,  # 新增字段
+                'wechat_id': wechat_id,
                 'first_order_time': first_order_time,
                 'first_order_amount': float(customer['first_order_amount']),
                 'total_amount': float(customer['total_amount']),
                 'order_days': int(customer['order_days']),
-                'conversation_start': first_msg_time,
+                'add_time': add_time, # 新增 add_time 字段
+                'conversation_start': add_time, # 对话开始时间改为加好友时间
                 'conversation_end': int(messages['msg_time'].max()),
                 'message_count': len(messages),
                 'sales_message_count': int((messages['is_sender'] == 1).sum()),

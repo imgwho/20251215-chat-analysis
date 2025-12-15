@@ -21,6 +21,7 @@ paths:
   order_csv: "e_product_order_list.csv"
   message_csv: "e_vdata_message_202511.csv"
   contact_csv: "e_vdata_contact.csv"  # 
+  contact_csv: "e_vdata_contact.csv"
   employee_csv: "bi_e_admin.csv"
   wechat_phones_csv: "e_vdata_wechat_phones.csv"  
   output_dir: "output_202511"  #
