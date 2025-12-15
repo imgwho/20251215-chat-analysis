@@ -92,7 +92,7 @@ def export_to_markdown(library_data: dict, output_path: str, logger):
         
         lines.append(f"\n### {medal} 话术{idx}（转化率{script['conversion_rate']*100:.0f}%）\n")
         lines.append(f"**对话阶段**: {script['stage']}\n")
-        lines.append(f"**话术内容**:\n``````\n")
+        lines.append(f"**话术内容**:\n```\n{script['content']}\n```\n")
         lines.append(f"**触发条件**: {script['trigger']}\n")
         lines.append(f"**平均客单价**: {script['avg_customer_value']:.0f}元\n")
         lines.append(f"**使用次数**: {script['usage_count']}次\n")
@@ -112,7 +112,7 @@ def export_to_markdown(library_data: dict, output_path: str, logger):
         # 只显示前5条
         for script in stage_scripts[:5]:
             lines.append(f"\n#### 话术（转化率{script['conversion_rate']*100:.0f}%）\n")
-            lines.append(f"``````\n")
+            lines.append(f"```\n{script['content']}\n```\n")
             lines.append(f"- **触发条件**: {script['trigger']}")
             lines.append(f"- **平均客单价**: {script['avg_customer_value']:.0f}元")
             lines.append(f"- **使用次数**: {script['usage_count']}次\n")
