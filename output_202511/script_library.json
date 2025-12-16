@@ -1,25 +1,25 @@
 {
   "month": "2025-11",
-  "generate_time": "2025-12-15 12:42:41",
+  "generate_time": "2025-12-15 15:57:40",
   "total_scripts": 50,
   "scripts": [
     {
       "stage": "破冰期",
-      "content": "王哥早上好[玫瑰]我今天早上吃五谷杂粮，你吃早餐了吗？对了哥，我昨晚梦见你了[捂脸]",
-      "trigger": "早晨问候，建立日常联系",
-      "customer_reaction": "客户未直接回应，但后续有互动",
+      "content": "邹大哥，孩子接回来了吧，以后那个微信我就不用了，老是被封号，我们就用这个微信联系哈[调皮]",
+      "trigger": "客户通过好友验证后，销售主动开启话题",
+      "customer_reaction": "客户回复孩子放学时间，并提及之前购买的橙子",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3031741",
-      "customer_value": 169600.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10026891_Customer_3039782",
+      "customer_value": 96000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 169600.0,
+      "avg_customer_value": 96000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3031741"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3039782"
         }
       ],
       "score": 0.8200000000000001,
@@ -27,43 +27,43 @@
     },
     {
       "stage": "破冰期",
-      "content": "昨晚梦见哥你跑到酒厂去找我了[偷笑]哥你还质问我为什么没有给你带双十一的优惠福利...王哥，最近天气降温了，这几天我外公去我们山里挖了一些野生当归，我给哥快递一点[调皮]...一点心意[爱心]",
-      "trigger": "通过梦境故事引出产品话题，并赠送礼品拉近关系",
-      "customer_reaction": "客户未直接回应礼品，但后续主动提出购买需求",
+      "content": "哦哦，你还要花钱去买呢，我不想让你花费",
+      "trigger": "客户提及想再购买橙子并加购烧鸡",
+      "customer_reaction": "客户称赞销售穿西装好看，关系升温",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3031741",
-      "customer_value": 169600.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10026891_Customer_3039782",
+      "customer_value": 96000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 169600.0,
+      "avg_customer_value": 96000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3031741"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3039782"
         }
       ],
       "score": 0.8200000000000001,
       "rank": 2
     },
     {
-      "stage": "需求挖掘",
-      "content": "客户：和梁董事长请示一下这次给我20箱老酒送我5箱！另我再要那60箱红缨颂好吗？...",
-      "trigger": "客户主动提出具体购买需求和议价",
-      "customer_reaction": "客户明确表达了购买意向、具体产品和议价要求",
+      "stage": "产品介绍",
+      "content": "哥，我现在作为优秀员工代表我们公司跟各个专家领导及投资人在吃饭了，今天现场到达上千人，能来吃饭的只有不到10人。妹妹真的是拼尽全力了！现场中科院白酒发酵专业范鏖教授对我们这次的荣魁创世40进行了高度评价...我们酒水的价格绝对是匹配得上酒的品质的[强]",
+      "trigger": "销售以亲身经历塑造产品价值和稀缺性",
+      "customer_reaction": "客户表示刚回家，并主动询问转账200元报名费",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3031741",
-      "customer_value": 169600.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10026891_Customer_3039782",
+      "customer_value": 96000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 169600.0,
+      "avg_customer_value": 96000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3031741"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3039782"
         }
       ],
       "score": 0.8200000000000001,
@@ -71,21 +71,21 @@
     },
     {
       "stage": "异议处理",
-      "content": "哥，刚刚给梁董打了电话，梁董说真的送不出来，本来50送10已经是给的最大限度的优惠了...就当双十一妹妹给哥你送一箱老酒，请哥哥和朋友们品尝...",
-      "trigger": "客户要求额外赠品（买20送5）",
-      "customer_reaction": "客户未再坚持原要求，接受了销售方案并同意支付定金",
+      "content": "怎么会假呢...邹大哥你可以看一下，这是我们酒厂的介绍，酒厂旗下确实有几个子公司...没关系，这个我非常能理解的，毕竟投入这么多，肯定是需要了解清楚的，我会知无不言，言无不尽，邹大哥，有问题尽管问我",
+      "trigger": "客户对酒厂名称和归属产生疑问，表示“别假了”",
+      "customer_reaction": "客户解释因不了解而询问，并表示没问题了，关系缓和",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3031741",
-      "customer_value": 169600.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10026891_Customer_3039782",
+      "customer_value": 96000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 169600.0,
+      "avg_customer_value": 96000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3031741"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3039782"
         }
       ],
       "score": 0.8200000000000001,
@@ -93,21 +93,21 @@
     },
     {
       "stage": "促成交易",
-      "content": "20箱老酒是119600元，到手一共25箱。50箱红缨颂是50000，到手一共60箱。合计金额是：169600元...老酒属于定制酒，要叫30%定金...哥你一共先给我49600定金，尾款12万般到付[握手]...哥你还是转我银行卡吧...621661 3200025024960 王芳 中国银行",
-      "trigger": "客户同意购买后，引导支付定金并确认细节",
-      "customer_reaction": "客户回复“好的！我在开会一回转”，并最终完成支付",
+      "content": "我也特别不想看到邹大哥为难，因为这是最后一次分配原始股...这样吧，我自己承担1万6，去找亲戚朋友借钱，邹大哥也再想想办法，你就拿4万8...现在我们两个一起共同想办法，你看行不行[可怜]",
+      "trigger": "客户表示最多只能准备3万元，资金不足",
+      "customer_reaction": "客户表示正在想办法，明天先转1万多",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3031741",
-      "customer_value": 169600.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10026891_Customer_3039782",
+      "customer_value": 96000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 169600.0,
+      "avg_customer_value": 96000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3031741"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3039782"
         }
       ],
       "score": 0.8200000000000001,
@@ -115,43 +115,43 @@
     },
     {
       "stage": "促成交易",
-      "content": "收到了，哥[OK]...哥，还是寄到东风集团工业园哈！...哥，妹妹把老酒还是寄你家里，红缨颂就给你寄到公司哈！",
-      "trigger": "定金收到后，确认收货地址并安排发货",
-      "customer_reaction": "客户简单确认“可以”、“嗯”，交易完成",
+      "content": "我刚刚已经借到了8000块钱，凑够1万6还差8000[捂脸]...邹大哥，我昨晚凑到了1万2，还差4000，我一会儿刷个信用卡就够1.6万了...我们一起共同想办法，希望能够跨过这个难关",
+      "trigger": "销售持续跟进，营造共同奋斗、紧迫的氛围",
+      "customer_reaction": "客户逐步配合转账（尽管方式受限），并尝试多借点",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3031741",
-      "customer_value": 169600.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10026891_Customer_3039782",
+      "customer_value": 96000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 169600.0,
+      "avg_customer_value": 96000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3031741"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3039782"
         }
       ],
       "score": 0.8200000000000001,
       "rank": 6
     },
     {
-      "stage": "破冰期/关系维护",
-      "content": "家里没有平板吗？手机屏幕太小了，看多了对小朋友的眼睛不好...哥，重庆人说的“打望”是在公共场合随意观察、打量他人...到时候一定要带上嫂子，带上家人来我们大重庆好好玩一玩，到时候小妹好好招待你们[呲牙]",
-      "trigger": "交易完成后，继续日常关怀和话题互动（孩子、重庆文化）",
-      "customer_reaction": "客户有问有答（女儿10岁、解释搜题、询问“打望”含义），保持友好互动",
+      "stage": "促成交易",
+      "content": "你直接微信转账给我也可以...微信转账可以大额转的...邹大哥，你是接孙女去了是吧...我说的数字和你发的，对不对呀",
+      "trigger": "客户转账遇到限额问题，只能小额分批转",
+      "customer_reaction": "客户确认金额，并说明次日才能继续转",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3031741",
-      "customer_value": 169600.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10026891_Customer_3039782",
+      "customer_value": 96000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 169600.0,
+      "avg_customer_value": 96000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3031741"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3039782"
         }
       ],
       "score": 0.8200000000000001,
@@ -159,703 +159,707 @@
     },
     {
       "stage": "促成交易",
-      "content": "忠哥，已经全部落实好，520000，预付定金11万，我垫付15000，我垫付的部分你这边转剩余41万到对公账，我在财务这边申请退15000就行，总共325件荣魁创世40老酒，你记得把存酒的地方屯出来，记得用卡板垫底下。一起发财一起致富，你的思路超越我的想象，不愧是企业家[强][强][强]",
-      "trigger": "销售直接切入订单核心细节，并垫付部分款项以示诚意",
-      "customer_reaction": "客户未直接回复此条，但后续表现出高度兴趣",
+      "content": "我就先收您一万零两百的定金，剩下的37800你到时候付给快递员就可以了...我现在就去办手续...你放心，100%是正品，假一罚十...邹大哥对我这么好，我能让你吃亏吗，而且我自己也拿了这么多",
+      "trigger": "客户已支付部分定金，销售敲定最终方案并安抚",
+      "customer_reaction": "客户表示“我当放心你了”，达成交易",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10015996_Customer_2189704",
-      "customer_value": 520000.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10026891_Customer_3039782",
+      "customer_value": 96000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 520000.0,
+      "avg_customer_value": 96000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_2189704"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3039782"
         }
       ],
       "score": 0.8200000000000001,
       "rank": 8
     },
     {
-      "stage": "产品介绍",
-      "content": "荣魁品牌高级合伙人享受500万现金补贴，一次性拿出500万现金，＃表达出荣魁要上市的决心以及实力[拳头][拳头]太震撼了， 现在我们荣魁品牌高级合伙人在今天是最后一次招募，后续不在开放经销商以及合伙人的名额，哥 茅台没上市之前都没有人知道，上市之后茅台的经销商直接成为千万级别大佬[加油][加油][加油]",
-      "trigger": "客户主动表达震撼，销售顺势强化产品价值和稀缺性",
-      "customer_reaction": "客户主动表达“天啦天啦太震撼了[色][色]”，情绪积极",
+      "stage": "破冰期",
+      "content": "华哥，吃饭了没\n欢迎来到丽丽的世界[呲牙]",
+      "trigger": "初次联系，建立轻松氛围",
+      "customer_reaction": "客户以调侃语气回应，互动氛围轻松",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10015996_Customer_2189704",
-      "customer_value": 520000.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "customer_value": 32000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 520000.0,
+      "avg_customer_value": 32000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_2189704"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
         }
       ],
       "score": 0.8200000000000001,
       "rank": 9
     },
     {
-      "stage": "促成交易",
-      "content": "收件地址：湖南省慈利县烟草公司斜对面茶香阁茶庄：褚拥军：13574482979 购买货物名称：荣魁创世40 老板赠送货物名称：荣魁酒八骏图*6箱 已收定金：11万 尾款：41万24号对公转账 京东发货，大概3-5天到，注意接听快递电话",
-      "trigger": "销售发送订单确认信息，锁定交易",
-      "customer_reaction": "客户未直接回复此条，但后续对话表明交易已达成",
+      "stage": "破冰期",
+      "content": "干爹，你干女儿这个双11业绩好差呀[偷笑]",
+      "trigger": "利用客户建立的“干爹/干女儿”角色扮演切入业务",
+      "customer_reaction": "客户接话并提及自己缺钱，为后续铺垫",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10015996_Customer_2189704",
-      "customer_value": 520000.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "customer_value": 32000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 520000.0,
+      "avg_customer_value": 32000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_2189704"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
         }
       ],
       "score": 0.8200000000000001,
       "rank": 10
     },
     {
-      "stage": "破冰期",
-      "content": "这两天在成都出差来了，参加我们荣魁发展论坛以及预备上市策划[呲牙][呲牙]",
-      "trigger": "销售主动分享个人动态，拉近距离",
-      "customer_reaction": "哈哈你玩好了[偷笑]",
+      "stage": "需求挖掘",
+      "content": "华哥，我感觉我快要发财了[偷笑]\n真的要发财了哦",
+      "trigger": "销售主动抛出“发财”话题，试探客户意向",
+      "customer_reaction": "客户询问房产细节，误以为销售在推销房产",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3031614",
-      "customer_value": 48000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "customer_value": 32000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 48000.0,
+      "avg_customer_value": 32000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3031614"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
         }
       ],
       "score": 0.8200000000000001,
       "rank": 11
     },
     {
-      "stage": "产品介绍",
-      "content": "哥，这个是中科院的范鏖老师。然后我们这是荣魁发展论坛以及我们新品发布就是邀请了他一起过来的，我们这次荣魁的酒水的话呢是跟科研一起合作了，因为现在的话全部都是科学酿酒嘛，以前的话我们都是凭经验在酿酒的，最多就是把控到多少温度，多放多少曲，而现在科学家就直接精确到了发酵中的微生物群，这样才能够保证酿造出来的每一款酒它的口感是相同的，像茅台的话呢，每年都会花几十亿投资到茅台研究院，我们的话呢，都是有在为自己这样的一个酒厂工作感到自豪的，现在我们荣魁的话呢是和中科院的科学家一起合作了，而且呢我们还跟江南大学合作了",
-      "trigger": "客户表示不认识照片中人物",
-      "customer_reaction": "上次在视频中看到过[偷笑]",
+      "stage": "促成交易",
+      "content": "首付再找亲戚们凑点，华哥要不要给妹妹也凑点，可以打借条的那种哦[偷笑]",
+      "trigger": "在长期暧昧及角色扮演铺垫后，销售直接提出借款请求",
+      "customer_reaction": "客户最终在对话后第19天完成首单32000元消费（对话中未直接体现成交瞬间，但结果证明促成有效）",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3031614",
-      "customer_value": 48000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "customer_value": 32000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 48000.0,
+      "avg_customer_value": 32000.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3031614"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
         }
       ],
       "score": 0.8200000000000001,
       "rank": 12
     },
     {
-      "stage": "产品介绍",
-      "content": "哥哥你知道为什么茅台酒那么贵吗?[让我看看][让我看看]就是因为季克良老爷子在茅台飞天中发现大量微生物群对人体特别好，甚至有一些治疗作用为茅台出名奠定了国酒基础，这也是为什么酿酒的会和搞科研的合作的原因，就是因为现在是科学酿酒啊，以前的话我们都是凭经验在酿酒，最多就是把控到多少温度，多放多少曲，而现在科学家就直接精确了发酵中的微生物群，这样才能保证酿造出的每一款酒，它的口感是相同，所以茅台每年会花几十亿投资到茅台研究院，现在喝酒喝的全部都是健康酒[呲牙][强][强][强]",
-      "trigger": "客户对科学酿酒话题有回应",
-      "customer_reaction": "你这酒卖的都快成大夫了[偷笑]",
+      "stage": "破冰期",
+      "content": "亲爱的禄哥，你还没有忙完吗？[皱眉][皱眉] 我今天要喜提加班了[右哼哼]",
+      "trigger": "客户未回复，销售主动跟进",
+      "customer_reaction": "客户回复表示很忙，刚吃快餐",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3031614",
-      "customer_value": 48000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10020172_Customer_2963759",
+      "customer_value": 99200.0,
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
       "usage_count": 1,
-      "avg_customer_value": 48000.0,
+      "avg_customer_value": 99200.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3031614"
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_2963759"
         }
       ],
       "score": 0.8200000000000001,
       "rank": 13
     },
     {
-      "stage": "产品介绍",
-      "content": "是被贵州茅台镇四大烧坊之一荣和烧坊干输了，因为1915年，荣和烧坊的酒与成义烧坊的酒一同以“茅台酒”名义参加巴拿马万国博览会并斩获金奖。1951年，荣和烧坊和另外两家烧坊（成义、恒兴）被合并，组建为国营贵州茅台酒厂。由此，王立夫与王立安作为荣和烧坊的核心人物，也成为茅台酒的创始人之一，他们主导的酿造工艺也为后来茅台酒的工艺体系奠定了基础",
-      "trigger": "客户对茅台历史表示不了解",
-      "customer_reaction": "知道了[偷笑]",
+      "stage": "促成交易",
+      "content": "我这会儿还盯着名额，还没去吃饭呢，你先给我转个4000，我把名额给你提交锁住",
+      "trigger": "客户表示刚忙完",
+      "customer_reaction": "客户直接提供了收货地址，表明购买意向",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3031614",
-      "customer_value": 48000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10020172_Customer_2963759",
+      "customer_value": 99200.0,
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
       "usage_count": 1,
-      "avg_customer_value": 48000.0,
+      "avg_customer_value": 99200.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3031614"
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_2963759"
         }
       ],
       "score": 0.8200000000000001,
       "rank": 14
     },
     {
-      "stage": "促成交易",
-      "content": "哥哥，其他政策我都给你讲过了，我就不多说，还有一个最大的惊喜我告诉你，这次你拿了这组荣魁40之后，您就正式成为了我们的品牌高级合伙人，为了感谢你的贡献，我们为你定制了合金奖牌，一箱荣魁40的贡献值是32， 30箱就是960，这个贡献值就是相当于你的原始股，一股目前的价格是10元，预计2026年2月份上市，一股就会翻倍20倍，960的贡献值×200＝192000，光这一组就是19万，太不得了呢 我的天[色][色][色]\n哥哥 一组就是30箱，一共是48000元，到上市就能拿到钱了呀[强]还有赠送的荣魁•八骏图1套（8）瓶，以及荣魁高级品牌合伙人合金奖牌一个[爱心]\n哥哥 这次成为荣魁高级品牌合伙人[拳头]直接享受终身的原始股翻倍的，真的是改变一辈子子孙命运后代的机会啊[拳头][拳头][拳头]明年荣魁就上市了，例如说现在成为品牌合伙人！一箱的翻倍贡献值是32，30箱就是960，这个相当于你的一个原始股，一股按目前10元，上市就会进行杠杆翻倍起码20倍，就是960✖️10✖️20🟰192000，起码三四倍帮你挣回来啊，亲爱的[玫瑰]不单单这些原始股份的价值还有终身的分红啊，每年分个20万30万也是你固定被动收益啊[拳头]您给妹妹转个5000定金，剩下的43000到付就可以了[爱心]",
-      "trigger": "客户提出存货多、价格高、资金紧等异议后，进行具体收益测算和催促",
-      "customer_reaction": "客户最终成交（从后续对话和成交结果推断）",
+      "stage": "异议处理",
+      "content": "没事，咱们一起。我的荷包也空空了[皱眉]",
+      "trigger": "客户表达资金压力和销售困难",
+      "customer_reaction": "无直接文字回复，但后续行动表明接受",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3031614",
-      "customer_value": 48000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10020172_Customer_2963759",
+      "customer_value": 99200.0,
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
       "usage_count": 1,
-      "avg_customer_value": 48000.0,
+      "avg_customer_value": 99200.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3031614"
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_2963759"
         }
       ],
       "score": 0.8200000000000001,
       "rank": 15
     },
     {
-      "stage": "破冰期",
-      "content": "最近仓库都忙惨了，不好意思哥[抱拳]我今天到酒厂来了，一会去跟仓库那边再催促一下。我在酒厂丁着，最迟明天一定给哥哥发出去[愉快]",
-      "trigger": "客户询问发货进度，表示不急",
-      "customer_reaction": "客户表示理解，并透露已拿几箱给朋友喝",
+      "stage": "产品介绍",
+      "content": "给你看好了的 [抱拳]手机号绑定的微信扫“高级合伙人二维码”每箱返现最低188 到时候记得用这个微信扫码[爱心]",
+      "trigger": "发送订单后，补充增值信息",
+      "customer_reaction": "客户回复“好的谢谢”",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3093083",
-      "customer_value": 17200.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10020172_Customer_2963759",
+      "customer_value": 99200.0,
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
       "usage_count": 1,
-      "avg_customer_value": 17200.0,
+      "avg_customer_value": 99200.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3093083"
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_2963759"
         }
       ],
-      "score": 0.764,
+      "score": 0.8200000000000001,
       "rank": 16
     },
     {
-      "stage": "产品介绍",
-      "content": "这次梁董没有对外说是母亲过生，很多人都不知道，只是小范围邀请了。是的，俗话说家有一老如有一宝，主要是梁董孝顺又低调[愉快]。哥你看我身后，就是季老来酒厂拍的照片，我们进来都要戴帽子，管控很严，一会我去纯手工车间看看，分享给你，那才是酒厂宝地第一[强]",
-      "trigger": "销售主动分享酒厂动态（梁董母亲寿辰、季老照片）",
-      "customer_reaction": "客户表示赞叹（“好有福气哦”）并给予正面表情",
+      "stage": "破冰期/关系维护",
+      "content": "今天加油尽量不加班[捂脸]",
+      "trigger": "成交后，非工作时间",
+      "customer_reaction": "客户分享下班晚（比我还早一点，我现在才下班）",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3093083",
-      "customer_value": 17200.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10020172_Customer_2963759",
+      "customer_value": 99200.0,
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
       "usage_count": 1,
-      "avg_customer_value": 17200.0,
+      "avg_customer_value": 99200.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3093083"
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_2963759"
         }
       ],
-      "score": 0.764,
+      "score": 0.8200000000000001,
       "rank": 17
     },
     {
-      "stage": "促成交易",
-      "content": "何哥，今天要不把剩下的五箱和妹妹送的酒也一起发了吧？大哥，今天都8号了，五箱还要过几天才发呀。地球仪是我专门找唐厂长申请拿的，这么多天没发货，中午吃饭的时候，唐厂长都在问我怎么还没发货[捂脸]。15箱的到付10000，5箱的到付5000。对吧哥",
-      "trigger": "销售提议将剩余5箱和赠送酒一起发货",
-      "customer_reaction": "客户确认金额，并询问地球仪年份，表现出兴趣",
+      "stage": "破冰期/关系维护",
+      "content": "你比我还辛苦[拥抱][拥抱]我才洗漱好[呲牙][呲牙]早点休息晚安",
+      "trigger": "客户分享下班晚",
+      "customer_reaction": "无回复，对话结束",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3093083",
-      "customer_value": 17200.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10020172_Customer_2963759",
+      "customer_value": 99200.0,
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
       "usage_count": 1,
-      "avg_customer_value": 17200.0,
+      "avg_customer_value": 99200.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3093083"
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_2963759"
         }
       ],
-      "score": 0.764,
+      "score": 0.8200000000000001,
       "rank": 18
     },
     {
-      "stage": "产品介绍",
-      "content": "这个金奖纪念酒地球仪，里面是四斤30年的老酒，这个地球仪很牛的👍",
-      "trigger": "客户询问地球仪酒的年份",
-      "customer_reaction": "客户开玩笑讨论老酒用法，表示会存放",
+      "stage": "破冰期",
+      "content": "哥你看我和我妹妹像不像，这是之前我们去西江苗寨拍的，我们少数民族服是不是很漂亮[偷笑][偷笑]",
+      "trigger": "延续文化话题，展示个人生活照片，拉近关系",
+      "customer_reaction": "客户称赞“挺不错的！”、“服装漂亮人更美[强]”，互动良好",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3093083",
-      "customer_value": 17200.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
-      "usage_count": 1,
-      "avg_customer_value": 17200.0,
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 2,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3093083"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713380"
         }
       ],
-      "score": 0.764,
+      "score": 0.44000000000000006,
       "rank": 19
     },
     {
-      "stage": "异议处理",
-      "content": "非常感谢何哥一直这么信任我🙏您优先考虑我，妹妹心里特别暖~[爱心]咱们的酒不管是口感还是品质，肯定都是拿得出手的，您和朋友们喝着也放心。李兴发的酒确实不错，但是我们红缨颂的品质和你拿到手的价格在整个茅台镇绝对是性价比最高的[强]而且我们酒厂的规模以及酒厂的品牌形象知名度还是在李兴发之上。他们酒厂核心是人的知名度。我们酒厂一步一个脚印真正走出来的。",
-      "trigger": "客户提及竞争对手（李兴发）并比较",
-      "customer_reaction": "客户未直接反驳，后续对话转向家常",
-      "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3093083",
-      "customer_value": 17200.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "stage": "产品介绍",
+      "content": "邹大哥，你看国金证券上市保荐人胡洪波先生来到现场，与我们交流，讲到我们白酒企业上市风向也是非常看好我们荣魁酒业香港上市的[得意]",
+      "trigger": "销售主动分享行业动态，建立专业信任",
+      "customer_reaction": "客户未直接回应，但后续开始询问转账事宜",
+      "effectiveness": "一般",
+      "conversation_id": "Sales_10026891_Customer_3039782",
+      "customer_value": 96000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 17200.0,
-      "conversion_rate": 1.0,
+      "avg_customer_value": 96000.0,
+      "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3093083"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3039782"
         }
       ],
-      "score": 0.764,
+      "score": 0.42000000000000004,
       "rank": 20
     },
     {
-      "stage": "异议处理",
-      "content": "像红缨颂这种爆款单品，看它的销量就知道不够卖，妹妹之前为什么不让哥你拿那几箱红缨颂，红缨颂比将军红的金额算下来要贵一些，但是我却让哥你先拿的将军红，也是想把哥你的利益最大化，因为酒厂出货不像代理商或者零售店，肯定是量的累积大能够申请到专属福利也就越大，这样才对得起哥你对我的这份信任🙏。有的时候去找领导，也是需要时机的，这个点哥你懂的呀[笑脸]",
-      "trigger": "客户因量少优惠不明，决定先拿5箱",
-      "customer_reaction": "客户表示理解，并解释等量大再申请",
-      "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3093083",
-      "customer_value": 17200.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "stage": "破冰期",
+      "content": "华哥你现在说话越来越露骨了，不爱听[尴尬]",
+      "trigger": "客户表达暧昧，销售欲拉回话题",
+      "customer_reaction": "客户继续暧昧调侃，未直接转向业务",
+      "effectiveness": "一般",
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "customer_value": 32000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 17200.0,
-      "conversion_rate": 1.0,
+      "avg_customer_value": 32000.0,
+      "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3093083"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
         }
       ],
-      "score": 0.764,
+      "score": 0.42000000000000004,
       "rank": 21
     },
     {
-      "stage": "破冰期/关系维护",
-      "content": "何哥，吃晚饭了吗？给你说一个事情[呲牙]我外公白天在挖红薯好搞笑，说给你快递一点红薯[偷笑]。我说还不如邀请你来家里吃哦[呲牙]他们还是很淳朴。是的，但是这样的外公虽然看着有点搞笑，但是也挺可爱的[偷笑]。我妈说我性格和外公挺像的[笑脸]",
-      "trigger": "销售在促成交易后切入家常话题",
-      "customer_reaction": "客户礼貌拒绝馈赠，但积极回应并称赞",
-      "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3093083",
-      "customer_value": 17200.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "stage": "需求挖掘",
+      "content": "我也缺钱，怎么办？[捂脸]",
+      "trigger": "客户表示缺钱，销售顺势引导",
+      "customer_reaction": "客户接续“买人”玩笑，未直接暴露真实需求",
+      "effectiveness": "一般",
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "customer_value": 32000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 17200.0,
-      "conversion_rate": 1.0,
+      "avg_customer_value": 32000.0,
+      "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3093083"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
         }
       ],
-      "score": 0.764,
+      "score": 0.42000000000000004,
       "rank": 22
     },
     {
       "stage": "产品介绍",
-      "content": "潘哥你看，下午唐厂长就出通知了，本次荣魁高级合伙人招募活动，名额即将招满了。如果未确认订单的申请即将作废。哥你真的不用担心，最近很多朋友都是想方设法成为我们的高级合伙人[握手]以专属补贴价品鉴我们荣魁最高年份酒水创世40；同时还享受产品分红返现，签收后每箱可扫188到账。算下来每箱只需1412；说实话这个价格比我们荣魁的大标品，荣魁酱酒还要划算，我们的荣魁酱酒一箱最低出厂价都要1499；它相当于就是茅大哥的年份就，就好比茅大哥的年份酒相比飞天的品质和价格都要高。但是现在补贴下来，品质高了，价格却比标品还有划算。另外哥现在升级高级合伙人还可以赠送大师生肖酒，未来还可以赠送，直至集齐十二生肖[鼓掌][鼓掌]哥你可以算算账，未来十一年都要给你送一箱生肖酒。你岂不是赚大发了吗？同时还可以累积贡献值，现在荣魁做的这一切就是为力力证早日实现港 股[拳头]上.市；成为合伙人上市后可凭贡献值分配红利[红包]哥妹妹真的不会来坑你，害你。真的是保持一颗为您好，想您好的初心[爱心]",
-      "trigger": "开场即介绍高级合伙人招募活动即将截止",
-      "customer_reaction": "无直接文字回复，但后续有互动",
-      "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3091909",
-      "customer_value": 16000.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "content": "暂时只是过来看一下，想着到年底，如果拿到荣魁上市的原始股分红，就不担心月供有压力了，首付再找亲戚们凑点，华哥要不要给妹妹也凑点，可以打借条的那种哦[偷笑]",
+      "trigger": "客户询问房屋详情，销售借机引入投资产品概念",
+      "customer_reaction": "客户继续围绕“买房/买人”玩笑询问细节，未直接拒绝",
+      "effectiveness": "一般",
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "customer_value": 32000.0,
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
       "usage_count": 1,
-      "avg_customer_value": 16000.0,
-      "conversion_rate": 1.0,
+      "avg_customer_value": 32000.0,
+      "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3091909"
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
         }
       ],
-      "score": 0.7400000000000001,
+      "score": 0.42000000000000004,
       "rank": 23
     },
     {
-      "stage": "促成交易",
-      "content": "哥你说，妹妹对你好不好\n妹妹知道哥的情况，所以我专门找唐厂长给你申请的10箱，同时还帮你申请成为高级合伙人，别人都要至少50箱起步才能升级。我真的是把哥当家人，当亲人才想法设法帮你争取到的[拳头]只为哥能把所有的红利和福利都抓在手中[握手]10箱算下来也只需16000；签收后你扫码返现还可以到账1880，将近小两万了.算下来这十箱最终只花了714120；给哥讲了这么多，哥你一定要听进去！我就给你带十箱，品鉴荣魁最高品质的年份老酒，享受荣魁的发展红利[红包]你就先给我转2000的定金，尾款14000你收到10箱荣魁创世40+一箱大师生肖酒后给快递。高级合伙人的认证授权我给你办理好了也给你邮寄过来[握手]锁定未来权益！",
-      "trigger": "客户对赠品细节产生疑问后，转移话题，强调个人关系和专属申请",
-      "customer_reaction": "客户以玩笑方式表达支付压力（下月又会被老婆赶出家了[呲牙]）",
+      "stage": "破冰期",
+      "content": "哥很高兴认识你[握手][握手]",
+      "trigger": "客户通过好友验证后，销售主动开启对话",
+      "customer_reaction": "客户回复[握手]表情，表示友好回应",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3091909",
-      "customer_value": 16000.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 16000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3091909"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
         }
       ],
-      "score": 0.7400000000000001,
+      "score": 0.42000000000000004,
       "rank": 24
     },
     {
-      "stage": "破冰期/关系维护",
-      "content": "1835厘米？\n分米？\n不可能是毫米吧\n5去哪儿了\n果然是可爱的大表哥[笑脸]\n潘哥，给你看看我15年和25年的照片对比[偷笑]我自己都觉得变化好大",
-      "trigger": "客户转移话题至个人身高和年龄，销售顺势进行轻松互动",
-      "customer_reaction": "客户配合闲聊（现在宿了0,5厘米[大哭] / 年纪大拉，不同你们的青春少女[呲牙]）",
+      "stage": "破冰期",
+      "content": "哥哥你把你现在的地址和姓名发一个给我，到时候喝好帮我推荐一下谢谢了[握手][握手]",
+      "trigger": "发送名片后，尝试获取客户信息并建立初步联系",
+      "customer_reaction": "客户完整提供了地址、姓名和电话，配合度高",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3091909",
-      "customer_value": 16000.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 16000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3091909"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
         }
       ],
-      "score": 0.7400000000000001,
+      "score": 0.42000000000000004,
       "rank": 25
     },
     {
-      "stage": "促成交易",
-      "content": "荣魁创世40  箱数:10箱\n收件人：潘生\n电话号：13326782898\n收地址：广东省佛山市顺德区乐从镇 水藤木材市场五排A座8号\n酒品规格：6瓶/箱500毫升\n已收定金：2000元\n代收货款：14000元（京东物流，尾款货到付款）\n赠送马年生肖酒一套，以及每年都将赠送一套限量版生肖酒，赠送12年直至集齐十二生肖。",
-      "trigger": "在前期产品介绍和关系互动后，直接确认订单信息",
-      "customer_reaction": "客户未对订单信息提出异议，对话结束，最终成交",
+      "stage": "破冰期",
+      "content": "哥哥，我们贵州的牛瘪火锅是'闻着上头，吃着真香'的黑暗料理扛把子！是用牛胃里未消化的草药汁做汤底，苦中带甘，也是我们贵州侗族人待客的最高礼仪呢[呲牙]",
+      "trigger": "客户对话题感兴趣后，进行生动有趣的产品（地方文化）介绍",
+      "customer_reaction": "客户表示“以后有机会去尝试一下！”，兴趣被激发",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10011571_Customer_3091909",
-      "customer_value": 16000.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 16000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3091909"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
         }
       ],
-      "score": 0.7400000000000001,
+      "score": 0.42000000000000004,
       "rank": 26
     },
     {
-      "stage": "促成交易",
-      "content": "好的，收到王哥哥1000定金，一起5箱荣魁创世40➕一套马年生肖酒8瓶，剩下7000货到付款[调皮][调皮][玫瑰][玫瑰][玫瑰]",
-      "trigger": "客户询问两箱是否包含生肖酒，表明购买意向",
-      "customer_reaction": "客户未对订单内容提出异议，并在后续确认地址",
+      "stage": "异议处理",
+      "content": "你怎么能这样想我了[偷笑][偷笑][偷笑]",
+      "trigger": "客户主动透露职业并略带挑衅地询问销售动机",
+      "customer_reaction": "客户回复[憨笑]表情，情绪缓和",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3197597",
-      "customer_value": 8000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 8000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3197597"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
         }
       ],
-      "score": 0.5800000000000001,
+      "score": 0.42000000000000004,
       "rank": 27
     },
     {
-      "stage": "促成交易",
-      "content": "还是山东地址吗？",
-      "trigger": "客户已默认接受订单安排，需确认配送信息以完成交易",
-      "customer_reaction": "客户确认地址为“是的”，完成交易闭环",
+      "stage": "破冰期",
+      "content": "昨晚梦见的，说明我们俩有缘呀，[偷笑][偷笑]",
+      "trigger": "客户追问联系方式来源，销售用幽默方式化解",
+      "customer_reaction": "客户评价“你真会逗人！[呲牙]”，接受并享受互动",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3197597",
-      "customer_value": 8000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 8000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3197597"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
         }
       ],
-      "score": 0.5800000000000001,
+      "score": 0.42000000000000004,
       "rank": 28
     },
     {
-      "stage": "需求挖掘",
-      "content": "s19151232295",
-      "trigger": "客户发送长篇招聘广告（可能为误发或测试）",
-      "customer_reaction": "客户后续询问电话录单并提供了个人信息（姓名、电话、地址）",
+      "stage": "破冰期",
+      "content": "消息被秒回的感觉真好呀[呲牙][呲牙]",
+      "trigger": "客户积极回复后，给予正面情绪反馈",
+      "customer_reaction": "客户解释“正好现在没事！”，延续对话",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10015996_Customer_2947954",
-      "customer_value": 5736.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 5736.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_2947954"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
         }
       ],
-      "score": 0.5347200000000001,
+      "score": 0.42000000000000004,
       "rank": 29
     },
     {
-      "stage": "促成交易",
-      "content": "浙朱建平 18606509822江省杭州市滨江区浦沿街道杭州劼力带索具有限公司",
-      "trigger": "客户提供姓名、电话、公司地址等完整信息",
-      "customer_reaction": "信息被确认/整合，最终在首单时间（2025-11-10）完成交易",
+      "stage": "破冰期",
+      "content": "现在我们这边大幅度降温了，还挺冷的，你们那边怎么样",
+      "trigger": "转入日常关怀，聊晚饭和天气",
+      "customer_reaction": "客户告知温度并闲聊“没有烤火[憨笑]”，保持沟通",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10015996_Customer_2947954",
-      "customer_value": 5736.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 5736.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_2947954"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
         }
       ],
-      "score": 0.5347200000000001,
+      "score": 0.42000000000000004,
       "rank": 30
     },
     {
       "stage": "破冰期",
-      "content": "姐姐知道这个戴着眼镜高一点的男士是谁吗[让我看看][让我看看][让我看看]",
-      "trigger": "开场吸引注意，通过提问引发好奇",
-      "customer_reaction": "客户回复“不知道”，表示被吸引但无信息",
+      "content": "你出去吃的饭，还是嫂子给你送的温暖呀[呲牙][呲牙]",
+      "trigger": "客户提及在等人谈事，销售进一步关心生活细节",
+      "customer_reaction": "客户透露“陪领导”等更多工作应酬信息",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3037906",
-      "customer_value": 5000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 5000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3037906"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
         }
       ],
-      "score": 0.52,
+      "score": 0.42000000000000004,
       "rank": 31
     },
     {
-      "stage": "产品介绍",
-      "content": "这个是中科院的范鏖老师喔，从事微生物技术，白酒食品安全这块，我们这次就是荣魁发展论坛邀请了他过来嘛，然后我们现在是跟中科院以及江南大学都有合作的，像江南大学是整个中国发酵最权威最专业的，茅台飞天酿造人季克良老爷子就是江南大学出来的",
-      "trigger": "客户表示不知道后，立即引入权威背书和合作背景",
-      "customer_reaction": "客户未回复，但销售继续推进",
+      "stage": "破冰期",
+      "content": "潇潇这边也不当误你工作了，工作在忙也要注意身体，我去陪闺蜜聊天了，她在旁边一直说我不理她[偷笑][偷笑]",
+      "trigger": "客户表示要工作后，主动结束对话，体现体贴",
+      "customer_reaction": "客户回复“好”、“谢谢”，礼貌结束",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3037906",
-      "customer_value": 5000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 5000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3037906"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
         }
       ],
-      "score": 0.52,
+      "score": 0.42000000000000004,
       "rank": 32
     },
     {
-      "stage": "产品介绍",
-      "content": "姐姐你知道为什么茅台酒那么贵吗?[让我看看][让我看看]就是因为季克良老爷子在茅台飞天中发现大量微生物群对人体特别好，甚至有一些治疗作用为茅台出名奠定了国酒基础，这也是为什么酿酒的会和搞科研的合作的原因，就是因为现在是科学酿酒啊，以前的话我们都是凭经验在酿酒，最多就是把控到多少温度，多放多少曲，而现在科学家就直接精确了发酵中的微生物群，这样才能保证酿造出的每一款酒，它的口感是相同，所以茅台每年会花几十亿投资到茅台研究院，现在喝酒喝的全部都是健康酒[呲牙][强][强][强]",
-      "trigger": "延续权威性，通过茅台案例引出“科学酿酒”和健康概念",
-      "customer_reaction": "客户未回复，销售持续建立价值认知",
+      "stage": "破冰期",
+      "content": "哥哥，哈喽呀多谢你添加[调皮]送你一瓶纯粮酱香酒，入口绵柔不上头，免费尝鲜，要是觉得好，记得帮妹妹吆喝两声哈[握手][呲牙]",
+      "trigger": "客户通过好友验证后，销售主动发起对话",
+      "customer_reaction": "客户未直接回复，但后续提供了地址，表明接受了赠品",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3037906",
-      "customer_value": 5000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10029908_Customer_3715166",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 5000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3037906"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3715166"
         }
       ],
-      "score": 0.52,
+      "score": 0.42000000000000004,
       "rank": 33
     },
     {
-      "stage": "产品介绍",
-      "content": "是贵州茅台镇四大烧坊之一荣和烧坊。知道为什么吗？因为1915年，荣和烧坊的酒与成义烧坊的酒一同以“茅台酒”名义参加巴拿马万国博览会并斩获金奖。1951年，荣和烧坊和另外两家烧坊（成义、恒兴）被合并，组建为国营贵州茅台酒厂。由此，王立夫与王立安作为荣和烧坊的核心人物，也成为茅台酒的创始人之一，他们主导的酿造工艺也为后来茅台酒的工艺体系奠定了基础",
-      "trigger": "进一步强化品牌历史底蕴，关联茅台起源",
-      "customer_reaction": "客户未回复，但为后续成交铺垫了品牌信任",
+      "stage": "破冰期",
+      "content": "哥，送出的品鉴酒超香醇哟[调皮]把收货地址发我，我这就给你寄一瓶过去[愉快]",
+      "trigger": "次日再次跟进，强调产品价值并催促",
+      "customer_reaction": "客户回复地址和联系方式，完成破冰",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3037906",
-      "customer_value": 5000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10029908_Customer_3715166",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 5000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3037906"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3715166"
         }
       ],
-      "score": 0.52,
+      "score": 0.42000000000000004,
       "rank": 34
     },
     {
-      "stage": "促成交易",
-      "content": "姐姐，我现在正在现场参加我们荣魁的发布会，刚刚董事长宣布为了助力我们的荣魁早点上市。特邀我们的优质代理商以及创始人共同助力，特意拿出以下福利：\n💕一：助力者免费赠送原始股翻倍（原始股关系到上市成功后的权益分配）\n💕二：助力者赋经销商专属二维码，酒签收后，每箱扫码最低可领取现金188元！无上限！！\n💕三：可领取免费戈湘岚大师价值万元的马年文创生肖酒礼盒一套（8瓶），并每年获赠一套大师文创生肖酒，直至集齐十二生肖。\n💕四：并且终身享受荣魁酱酒 以及荣魁酱酒1915。每箱现金返点200元。\n💕五：而且还可以享受低于一折荣魁创世40。\n哥妹妹已经给你抢了名额了\n这也是我们酒厂最后一次也是唯一一次拿到这个股权了，赶紧‼赶紧‼",
-      "trigger": "在建立充分信任和价值后，抛出限时福利与紧迫性促成",
-      "customer_reaction": "客户未在对话中直接回复，但最终成交，表明话术有效促成",
+      "stage": "破冰期",
+      "content": "收件人:陈生 电话:13006673851 地址:深圳市罗湖区桂园路果园东10号木材公司\n注意:如果有不对的,请告诉我哦\n那我今天给你安排了，大概3-4天到，收到了记得给妹妹说一声哈，到时候给你分享一点我们酒厂老调酒师的品酒小技巧[呲牙]",
+      "trigger": "收到客户地址后，进行信息确认并创造下次互动理由",
+      "customer_reaction": "客户回复[OK]表情，表示认可",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3037906",
-      "customer_value": 5000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10029908_Customer_3715166",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 5000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3037906"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3715166"
         }
       ],
-      "score": 0.52,
+      "score": 0.42000000000000004,
       "rank": 35
     },
     {
       "stage": "破冰期",
-      "content": "刘哥 恭喜您获得我们的双十一赞助名单百万补贴名额来袭和1000元现金卷，可以参与砸金蛋，金蛋里面有老酒 小米电视 华为手机 电器，这边妹妹现在给你打视频，您快接一下，快来砸金蛋哦[庆祝][庆祝]",
-      "trigger": "主动联系客户，以双十一活动为由头",
-      "customer_reaction": "客户表示正在开车，去成都路上",
+      "content": "陈哥，你看这是啥，是你的话敢不敢吃[让我看看]",
+      "trigger": "地址确认后，发送趣味性内容（昆虫图片）试图开启新话题，加深关系",
+      "customer_reaction": "客户回复“🐛不敢吃，这个营养好”，进行了互动",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10026986_Customer_3707547",
-      "customer_value": 2222.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10029908_Customer_3715166",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 2222.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3707547"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3715166"
         }
       ],
-      "score": 0.4644400000000001,
+      "score": 0.42000000000000004,
       "rank": 36
     },
     {
-      "stage": "产品介绍",
-      "content": "真真正正的成本价，真的相当成本价了。而且保证酒质，绝对OK，绝对好喝",
-      "trigger": "客户表示“在谈”，销售进一步介绍产品价值",
-      "customer_reaction": "客户未直接回应，但次日主动提出购买",
+      "stage": "破冰期",
+      "content": "哈喽王哥很高兴认识你[握手][握手]",
+      "trigger": "客户通过好友验证后",
+      "customer_reaction": "无直接文字回应，但后续配合提供了地址",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10015996_Customer_3668015",
-      "customer_value": 888.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10029908_Customer_3713380",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 888.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_3668015"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713380"
         }
       ],
-      "score": 0.43776000000000004,
+      "score": 0.42000000000000004,
       "rank": 37
     },
     {
-      "stage": "促成交易",
-      "content": "这款哈，888。而且，这款酒是我们董事长梁明峰和泸州老窖的那些老班子老领导，他们是属于良友会的会员。所以说是和他们几个大师打造的这一款特别好喝的浓香酒。直接是过抢，我跟你说，这款酒平时我们不卖的",
-      "trigger": "客户主动提出“帮我发三箱先看看吧”并给出地址",
-      "customer_reaction": "客户接受价格并同意付款（“行”）",
+      "stage": "产品介绍",
+      "content": "哥哥，这个酒是53度酱香型238ml装的一瓶样酒，你喝的好的话在身边帮我做个宣传，你后期需要或有朋友需要我们这边都是厂家直接发货，这次的酒是一分钱都不用收的，中通快递给你包邮过去，我这边就给你安排发货，认识您很高兴[咖啡][咖啡][咖啡]",
+      "trigger": "客户提供地址后",
+      "customer_reaction": "无直接回应，但提供了完整的地址和电话信息",
       "effectiveness": "成功",
-      "conversation_id": "Sales_10015996_Customer_3668015",
-      "customer_value": 888.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10029908_Customer_3713380",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 888.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 1.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_3668015"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713380"
         }
       ],
-      "score": 0.43776000000000004,
+      "score": 0.42000000000000004,
       "rank": 38
     },
     {
       "stage": "破冰期",
-      "content": "喊叫清水汤 火锅 砂锅，火锅 你来了我请你吃 忠哥，你吃饭了没有？",
-      "trigger": "销售主动发起对话，建立轻松氛围",
-      "customer_reaction": "客户未回复",
+      "content": "上午好呀 禄哥 我开完会了[害羞][害羞]",
+      "trigger": "客户长时间未回复",
+      "customer_reaction": "无直接回复",
       "effectiveness": "一般",
-      "conversation_id": "Sales_10015996_Customer_2189704",
-      "customer_value": 520000.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10020172_Customer_2963759",
+      "customer_value": 99200.0,
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
       "usage_count": 1,
-      "avg_customer_value": 520000.0,
+      "avg_customer_value": 99200.0,
       "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_2189704"
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_2963759"
         }
       ],
       "score": 0.42000000000000004,
@@ -863,21 +867,21 @@
     },
     {
       "stage": "促成交易",
-      "content": "哥哥，董事长宣布为了助力我们的荣魁早点上市。特邀我们的优质代理商以及创始人共同助力，特意拿出以下福利：\n💕一：助力者免费赠送原始股翻倍（原始股关系到上市成功后的权益分配）\n💕二：助力者赋经销商专属二维码，酒签收后，每箱扫码最低可领取现金188元！无上限！！\n💕三：可领取免费戈湘岚大师价值万元的马年文创生肖酒礼盒一套（8瓶），并每年获赠一套大师文创生肖酒，直至集齐十二生肖。\n💕四：并且终身享受荣魁酱酒 以及荣魁酱酒1915。每箱现金返点200元。\n💕五：而且还可以享受低于一折荣魁创世40。\n哥妹妹已经给你抢了名额了\n这也是我们酒厂最后一次也是唯一一次拿到这个股权了，赶紧‼赶紧‼",
-      "trigger": "介绍完品牌背景后，首次抛出重磅合作方案",
-      "customer_reaction": "客户未立即回复，但后续开始提出顾虑",
+      "content": "好的 好的。那你转4000就好了 [抱拳]",
+      "trigger": "客户提供地址后",
+      "customer_reaction": "客户提出异议（老是买酒没卖出去，没钱只能刷信用卡）",
       "effectiveness": "一般",
-      "conversation_id": "Sales_10026986_Customer_3031614",
-      "customer_value": 48000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10020172_Customer_2963759",
+      "customer_value": 99200.0,
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
       "usage_count": 1,
-      "avg_customer_value": 48000.0,
+      "avg_customer_value": 99200.0,
       "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3031614"
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_2963759"
         }
       ],
       "score": 0.42000000000000004,
@@ -885,21 +889,21 @@
     },
     {
       "stage": "促成交易",
-      "content": "哥哥，妹妹实在太激动了，这次给您的不只是酒，而且我们荣魁的原始股，昨天时间紧急，妹妹直接去唐总这里给您签订了荣魁上市品牌合伙人名额，妹妹昨天脚都被踩了好几次[流泪][流泪][流泪]我给您讲一下您成为了我们品牌合伙人可以享受的权益哈[呲牙]\n①第一个在我们荣魁创世12月恢复原价2200一箱的时候您可以一直享受合伙人激励价1600一箱\n②第二个就是可以享受我们给到合伙人的经销商专码，每一箱都有，可以直接扫码领取现金，最低每箱188🧧[色][色]\n③第三个还可以赠送我们经销商专属马年生肖礼盒一套(8瓶)以及后面每年赠送相对应生肖酒，直至集齐12生肖[色][色][色]\n④第四个就是可以享受我们荣魁酱酒和荣魁酱酒1915专属返点200，让您后期得到的利润更高\n⑤第五个就是最重要的在我们荣魁上市之后您现在的助力贡献值都会翻倍，在我们天下酒友俱乐部都可以直接看到，这关系都您后期的分红\n最主要是我们12月10日后会关闭所有的经销商通道，您现在申请的就是独一无二的，后期严格控制价格体系，防止平台补贴，给我们现在申请经销商合伙人最高最优惠的权益，保证你们的权益库存永不贬值[强][强][强]",
-      "trigger": "客户未立即响应，次日强化权益并制造稀缺性",
-      "customer_reaction": "客户未立即回复",
+      "content": "提交资料审核也要三天给你发过来的。还说给你打个语音 因为你又上班了",
+      "trigger": "处理异议后，推动流程",
+      "customer_reaction": "无直接回复",
       "effectiveness": "一般",
-      "conversation_id": "Sales_10026986_Customer_3031614",
-      "customer_value": 48000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10020172_Customer_2963759",
+      "customer_value": 99200.0,
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
       "usage_count": 1,
-      "avg_customer_value": 48000.0,
+      "avg_customer_value": 99200.0,
       "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3031614"
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_2963759"
         }
       ],
       "score": 0.42000000000000004,
@@ -907,306 +911,309 @@
     },
     {
       "stage": "促成交易",
-      "content": "哥哥，荣魁的发展前景你也看到了，已经登陆了美国纽约纳斯达克广场，这次都有国外的投资者看好我们的荣魁来投资[拳头]真的是先行先知领导者呀[强]",
-      "trigger": "继续强化投资前景和紧迫感",
-      "customer_reaction": "客户未立即回复",
+      "content": "姓名：禄哥...（详细订单信息）你看看信息[抱拳][抱拳]",
+      "trigger": "确认订单细节",
+      "customer_reaction": "无直接回复",
       "effectiveness": "一般",
-      "conversation_id": "Sales_10026986_Customer_3031614",
-      "customer_value": 48000.0,
-      "sales_id": 10026986,
-      "sales_name": "柯梦娟1",
+      "conversation_id": "Sales_10020172_Customer_2963759",
+      "customer_value": 99200.0,
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
       "usage_count": 1,
-      "avg_customer_value": 48000.0,
+      "avg_customer_value": 99200.0,
       "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "柯梦娟1",
-          "conversation_id": "Sales_10026986_Customer_3031614"
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_2963759"
         }
       ],
       "score": 0.42000000000000004,
       "rank": 42
     },
     {
-      "stage": "需求挖掘",
-      "content": "哥你这个问题问得好[笑脸]。坝坝席就是流水席。这种大锅饭非常香，有机会来感受一下[勾引]，在我们云贵川比较多的。城里人不知道也很正常[捂脸]",
-      "trigger": "客户询问“坝坝宴”含义",
-      "customer_reaction": "客户简单回应，未深入互动",
-      "effectiveness": "一般",
-      "conversation_id": "Sales_10011571_Customer_3093083",
-      "customer_value": 17200.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
-      "usage_count": 1,
-      "avg_customer_value": 17200.0,
-      "conversion_rate": 0.0,
+      "stage": "破冰期",
+      "content": "哥，咱们贵州的特产牛瘪火锅，您敢吃吗[偷笑][偷笑]",
+      "trigger": "在已发货后（非对话中直接体现），通过快递单号通知切入，并转换话题建立情感连接",
+      "customer_reaction": "客户表示“看着吃不下”，但保持开放态度",
+      "effectiveness": "成功",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 2,
+      "avg_customer_value": 0.0,
+      "conversion_rate": 0.5,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3093083"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713380"
         }
       ],
-      "score": 0.36400000000000005,
+      "score": 0.24000000000000002,
       "rank": 43
     },
     {
       "stage": "需求挖掘",
-      "content": "我这两天也就是准备和你说这个事。因为这两天我刚好回酒厂来了嘛，庆祝梁董母亲99岁寿辰，正好隔两天就到11号双十一了。哥你先跟朋友们商量好，一共要多少箱红缨颂，给我报个数。上次你也看到聊天记录，杨总说红缨颂不参加任何活动优惠，也没有任何赠送。所以这个事情，我就只能厚着脸皮去找梁董了[捂脸]",
-      "trigger": "客户提出想换购红缨颂，并询问优惠",
-      "customer_reaction": "客户初步报量10箱，后因量少优惠不明改为5箱",
-      "effectiveness": "一般",
-      "conversation_id": "Sales_10011571_Customer_3093083",
-      "customer_value": 17200.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
-      "usage_count": 1,
-      "avg_customer_value": 17200.0,
+      "content": "哥哥，你平时买酒的话，对酒体包装还有价格有什么要求？",
+      "trigger": "客户表明应酬场景后，进一步询问购买偏好",
+      "customer_reaction": "客户未直接回复此问题，对话暂时中断",
+      "effectiveness": "失败",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 2,
+      "avg_customer_value": 0.0,
       "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3093083"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713380"
         }
       ],
-      "score": 0.36400000000000005,
+      "score": 0.04000000000000001,
       "rank": 44
     },
     {
-      "stage": "产品介绍",
-      "content": "包括其他的合伙人也都是上百箱的拿货\n别人都是主动来找我",
-      "trigger": "强化产品热销和稀缺性",
-      "customer_reaction": "客户开始询问生肖酒细节（是年一瓶生肖酒吧[呲牙] / 每年 / 一套可以一瓶可以一箱阿[笑脸]）",
+      "stage": "需求挖掘",
+      "content": "哥平常喝不喝酱香型的白酒呀",
+      "trigger": "获取客户信息后，转向了解饮酒习惯",
+      "customer_reaction": "客户简短回复“应酬”，表明商务饮用场景",
       "effectiveness": "一般",
-      "conversation_id": "Sales_10011571_Customer_3091909",
-      "customer_value": 16000.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 16000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3091909"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
         }
       ],
-      "score": 0.3400000000000001,
+      "score": 0.020000000000000004,
       "rank": 45
     },
     {
-      "stage": "促成交易",
-      "content": "哥你赶紧转2000定金过来，还有你的身份证信息，六点了，妹妹马上去体检你的资料\n我接个电话，哥你快点\n哥你开车注意安全，我先帮你垫上去提交，一会你转我就行了",
-      "trigger": "客户表达支付压力后，销售忽略异议，直接制造紧迫感并尝试代为垫付",
-      "customer_reaction": "客户未直接回应催促，转而闲聊身高话题（我个子高，1835...）",
+      "stage": "破冰期",
+      "content": "有没有机会来贵阳请你吃烤肉[调皮]",
+      "trigger": "关系升温后，提出模糊邀约，测试客户意向",
+      "customer_reaction": "客户以“最近有点忙！以后会有的！”婉拒但留有余地",
       "effectiveness": "一般",
-      "conversation_id": "Sales_10011571_Customer_3091909",
-      "customer_value": 16000.0,
-      "sales_id": 10011571,
-      "sales_name": "赵晨1",
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 16000.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "赵晨1",
-          "conversation_id": "Sales_10011571_Customer_3091909"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
         }
       ],
-      "score": 0.3400000000000001,
+      "score": 0.020000000000000004,
       "rank": 46
     },
     {
       "stage": "破冰期",
-      "content": "好吧，福建漳州东山铜陵演武街367一12号",
-      "trigger": "客户主动发送微信号并询问开通AI聊天",
-      "customer_reaction": "客户未直接回应，次日继续发送微信号",
+      "content": "请问收件人名字和地址写什么呢[握手]",
+      "trigger": "发送赠品话术后，立即跟进询问地址",
+      "customer_reaction": "客户未立即回复",
       "effectiveness": "一般",
-      "conversation_id": "Sales_10015996_Customer_2947954",
-      "customer_value": 5736.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10029908_Customer_3715166",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 5736.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_2947954"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3715166"
         }
       ],
-      "score": 0.13472,
+      "score": 0.020000000000000004,
       "rank": 47
     },
     {
       "stage": "破冰期",
-      "content": "胸有丘壑志凌云，\n步履铿锵踏路平。\n万里长风凭借力，\n鹏霄振翅任驰行。",
-      "trigger": "客户再次发送微信号",
-      "customer_reaction": "客户无文字回应，但后续继续互动（发送招聘广告）",
+      "content": "哥把你的收货地址发给我一下[握手][握手]",
+      "trigger": "客户长时间未回复地址，销售进行二次温和催促",
+      "customer_reaction": "客户未回复",
       "effectiveness": "一般",
-      "conversation_id": "Sales_10015996_Customer_2947954",
-      "customer_value": 5736.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10029908_Customer_3715166",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 5736.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_2947954"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3715166"
         }
       ],
-      "score": 0.13472,
+      "score": 0.020000000000000004,
       "rank": 48
     },
     {
       "stage": "破冰期",
-      "content": "赶紧，哥，库存只有100多件",
-      "trigger": "客户表示需要等团队商量后再决定，暂不收货",
-      "customer_reaction": "客户未直接回应，但后续表示“在谈”",
+      "content": "哈哈，我也不敢[捂脸] 我闺蜜云南的，就爱吃这些，说蛋白质含量比牛肉还高呢，但我一看就发毛[恐惧]",
+      "trigger": "客户对趣味话题做出回应后，销售进行共情和延伸",
+      "customer_reaction": "对话结束，客户未继续回复，但关系得到润滑",
       "effectiveness": "一般",
-      "conversation_id": "Sales_10015996_Customer_3668015",
-      "customer_value": 888.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10029908_Customer_3715166",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 888.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_3668015"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3715166"
         }
       ],
-      "score": 0.03776,
+      "score": 0.020000000000000004,
       "rank": 49
     },
     {
-      "stage": "促成交易",
-      "content": "我建议你多拿点，15号前都是这个价，15号后就不是这个价，哥",
-      "trigger": "客户已同意购买三箱，销售尝试追加销售",
-      "customer_reaction": "客户提出异议，表示需要先看样品才能多拿",
+      "stage": "破冰期",
+      "content": "哥哥，我们贵州的牛瘪火锅是'闻着上头，吃着真香'的黑暗料理扛把子！是用牛胃里未消化的草药汁做汤底，苦中带甘，也是我们贵州侗族人待客的最高礼仪呢...但是很多人都不敢尝试，之前妹子也是带着我妹妹去了凯里，亲自品尝了一下这道美食，真的很好吃，有青草的甘甜也有牛肉的清香",
+      "trigger": "客户表示不敢吃牛瘪火锅后，继续尝试拉近距离",
+      "customer_reaction": "更不敢吃啦",
       "effectiveness": "失败",
-      "conversation_id": "Sales_10015996_Customer_3668015",
-      "customer_value": 888.0,
-      "sales_id": 10015996,
-      "sales_name": "王兴敏",
+      "conversation_id": "Sales_10029908_Customer_3713380",
+      "customer_value": 0.0,
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
       "usage_count": 1,
-      "avg_customer_value": 888.0,
+      "avg_customer_value": 0.0,
       "conversion_rate": 0.0,
       "sources": [
         {
-          "sales_name": "王兴敏",
-          "conversation_id": "Sales_10015996_Customer_3668015"
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713380"
         }
       ],
-      "score": 0.03776,
+      "score": 0.020000000000000004,
       "rank": 50
     }
   ],
   "sales_summaries": [
     {
       "sales_info": {
-        "sales_id": 10011571,
-        "sales_name": "赵晨1",
-        "emp_number": 20923,
-        "department": "重庆微信运营1部",
-        "work_days": 1745
+        "sales_id": 10026891,
+        "sales_name": "蔡莉",
+        "emp_number": 36066,
+        "department": "慈利县一凡商贸1部",
+        "work_days": 0
       },
       "overall_analysis": {
-        "overall_rating": "该销售具备极强的亲和力与关系构建能力，善于通过高频、生活化的互动建立深度信任，将销售过程融入日常社交，转化效率极高（客单价高、周期短）。风格高度拟人化、情感化，但部分话术存在过度承诺与压迫感，长期依赖个人关系而非专业价值。",
+        "overall_rating": "该销售展现出极强的社交亲和力与情感操控能力，通过高度拟人化、生活化的聊天建立深度信任，并熟练运用‘情感投资+稀缺性压迫’的组合策略促成高客单价成交。风格极具侵略性且效果显著，但存在明显的道德与合规风险。",
         "communication_style": [
-          "高频生活化互动（早餐、天气、家庭话题）",
-          "拟亲缘关系构建（自称“妹妹”、称客户“哥”）",
-          "场景化故事营销（梦境、酒厂见闻、外公挖当归）",
-          "紧迫感制造（限时优惠、名额紧缺、垫资催促）"
+          "高度拟人化与生活化切入",
+          "暧昧模糊的亲密关系构建",
+          "持续的情感共鸣与价值提供",
+          "强势的节奏控制与紧迫感施加"
         ],
         "core_strengths": [
-          "极致的情感链接能力：通过赠送土特产、关心家人、分享生活细节快速拉近距离",
-          "灵活的权限话术：虚构“梁董”“唐厂长”等权威角色，营造稀缺性与特权感",
-          "场景化销售：用酒厂实拍、寿宴、挖当归等故事增强产品真实性与情感附加值",
-          "高抗压逼单：在客户犹豫时主动垫资、强调独家福利，加速决策"
+          "卓越的共情与快速关系破冰能力",
+          "将销售目标完美嵌入日常闲聊，淡化商业感",
+          "善于利用‘个人付出’（如熬夜、借钱、做手工）制造亏欠感与信任",
+          "熟练运用‘稀缺名额’、‘共同奋斗’、‘权威背书’等多重压力促成决策"
         ],
         "signature_scripts": [
-          "“我昨晚梦见你了…看来日有所思夜有所梦”",
-          "“这是外公亲手挖的野生当归，城里买不到，一点心意”",
-          "“我专门找XX厂长/梁董申请，别人都要XX箱起步，我只给你争取了XX箱”",
-          "“我先帮你垫资提交，一会转我就行”"
+          "‘我自己承担一部分，我们一起想办法’（共担压力）",
+          "‘这是最后一次机会，以后我在领导面前也说不上话了’（稀缺与个人利益绑定）",
+          "分享个人辛苦加班、见闻等，塑造‘奋斗、善良’人设（情感投资）",
+          "使用‘哥’、‘妹妹’等亲属化称呼，并穿插轻度暧昧对话（关系拉近）"
         ],
         "improvement_suggestions": [
-          "减少过度承诺：如‘每年送一套生肖酒’‘上市分红’等话术可能存在法律风险",
-          "降低信息压迫感：对话中销售消息占比过高（70%以上），可更多倾听客户需求",
-          "增强专业价值：除情感维系外，需补充酒品工艺、存储知识等专业内容提升可信度",
-          "规范支付引导：避免频繁使用个人银行卡收款，需强化企业支付渠道的安全性说明"
+          "对话中存在大量暧昧及性暗示内容，需严格规避法律与道德风险，转向健康、专业的客户关系。",
+          "过度承诺（如原始股、高回报）可能涉及虚假宣传，应确保所有宣传内容真实、合规。",
+          "对客户支付能力施加的压力极大，需警惕客户投诉及退款风险，应建立更理性的需求评估流程。",
+          "话术过于依赖个人情感故事，应补充更多产品专业知识与客观价值陈述，以提升长期可信度。"
         ]
       },
-      "conversation_count": 3
+      "conversation_count": 2
     },
     {
       "sales_info": {
-        "sales_id": 10015996,
-        "sales_name": "王兴敏",
-        "emp_number": 25232,
+        "sales_id": 10029908,
+        "sales_name": "秦敬英",
+        "emp_number": 39140,
         "department": "乌当1部",
-        "work_days": 1392
+        "work_days": 186
       },
       "overall_analysis": {
-        "overall_rating": "王兴敏是一位经验丰富、风格灵活且极具结果导向的销售。他能够根据客户关系深浅和订单大小，在高度热情主动的‘兄弟/密友’风格与简洁务实的‘事务处理’风格之间自如切换。其沟通以快速成交为核心，擅长营造紧迫感和信任感，尤其在处理大额订单时展现出极强的垫资魄力和细节把控力，但整体对话中客户参与度较低，多为单向信息输出。",
+        "overall_rating": "秦敬英是一位亲和力强、善于快速建立关系并引导客户行动的销售。入职186天，在三个对话中均成功转化（首单金额为0元，推测为免费样品或体验品），转化周期极短（0-1天）。其风格以社交破冰、轻松闲聊为主，弱化推销感，通过赠送样品快速获取客户信息并建立初步信任。对话节奏把控较好，能适时推进流程。",
         "communication_style": [
-          "高度主动且热情：销售消息占比极高，频繁使用‘哥’、‘亲爱的’、‘宝贝’等亲密称呼，并大量使用表情符号和感叹词营造积极氛围。",
-          "灵活多变，因单而异：对大客户（52万订单）采用‘密友+事务官’混合模式，既称兄道弟又高效处理细节；对中小客户采用‘热情推逼’模式，强调稀缺和优惠；对纯事务性客户（如发地址）则极为简洁。",
-          "强结果导向，快速推进：对话核心始终围绕催单、确认细节、收款发货，避免冗长闲聊，直接切入交易环节。"
+          "高度亲和与社交化（频繁使用‘哥’、‘妹妹’、表情符号、生活话题）",
+          "引导式提问与快速行动（直接索要地址、推动发货，穿插闲聊维持互动）"
         ],
         "core_strengths": [
-          "建立亲密感与信任：通过昵称、分享生活片段（如请吃饭）、垫付资金等行为，快速拉近与核心客户的关系，营造‘自己人’氛围。",
-          "创造稀缺与紧迫感：熟练使用‘库存只有100多件’、‘最后一次招募’、‘骨折价’、‘过抢’等话术，促使客户快速决策。",
-          "大单操盘与风险承担能力：敢于为客户垫付大额资金（1.5万），并清晰安排付款、退款、物流、仓储等复杂流程，展现专业和担当，极大提升大客户信任。",
-          "简化流程，降低行动门槛：主动提供二维码、安排到付、清晰列出订单摘要（如第三段对话），让客户支付和收货变得极其简单。"
+          "快速破冰与关系建立：通过赠送免费样品、使用亲切称呼和表情符号迅速拉近距离",
+          "高效推进流程：在客户回应后立即索要地址、安排发货，并主动提供单号，缩短决策周期",
+          "弱化推销感：通过分享贵州美食（牛瘪火锅）、个人生活照片等闲聊话题，营造朋友聊天氛围，降低客户戒备"
         ],
         "signature_scripts": [
-          "【稀缺逼单】‘赶紧，哥，库存只有100多件’、‘15号前都是这个价，15号后就不是这个价’。",
-          "【价值塑造与愿景激励】‘一起发财一起致富，你的思路超越我的想象，不愧是企业家’、‘茅台没上市之前都没有人知道，上市之后茅台的经销商直接成为千万级别大佬’。",
-          "【利益承诺与品质保证】‘真真正正的成本价，真的相当成本价了’、‘而且保证酒质，绝对OK，绝对好喝’。",
-          "【事务流程高效确认】模板化总结订单信息：‘收件地址：...购买货物名称：...尾款：...’，清晰无误。"
+          "“哥/哥哥，哈喽呀多谢你添加[调皮]送你一瓶纯粮酱香酒，入口绵柔不上头，免费尝鲜，要是觉得好，记得帮妹妹吆喝两声哈[握手][呲牙]”",
+          "“哥，咱们贵州的特产牛瘪火锅，您敢吃吗[偷笑][偷笑]”",
+          "“亲[愉快]，[快递单号]这是中通快递的单号，酒已经发出在路上，大概三天左右就会到，收到一定拍照告诉我一声哈，确保哥收到[玫瑰]”"
         ],
         "improvement_suggestions": [
-          "增加客户互动与需求挖掘：当前对话多为销售单向输出，可适当增加提问，了解客户真实使用场景、顾虑或长期需求，从而提供更精准建议，提升客户体验和复购潜力。",
-          "优化信息传递的清晰度与专业性：部分消息过于碎片化（如开头‘喊叫清水汤’）或存在错别字（‘良友会’应为‘良友会’？），可能影响专业形象。对于复杂信息（如第二段客户关于样品的疑问），应给予更结构化、更耐心的解释。",
-          "情感链接与专业度的平衡：过度使用亲密称呼和碎片化寒暄（如‘刚上厕所去了’）可能对部分客户造成干扰。建议根据客户反馈调整节奏，在关键交易环节保持更集中、专业的沟通。",
-          "注重对话开场与收尾：部分对话开场突兀，收尾仓促。建议建立标准的开场问候和成交后的感谢、服务承诺等闭环，提升服务完整度。"
+          "可加强需求挖掘：目前对话中客户需求挖掘较浅（如仅问‘对酒体包装和价格有什么要求’），可更深入探索客户使用场景、购买频率等，为后续转化铺垫",
+          "需注意话题相关性：闲聊话题（如牛瘪火锅）虽能破冰，但若过度使用或与客户兴趣不匹配可能显得突兀，建议更自然衔接或根据客户回应调整",
+          "可强化后续跟进话术：目前发货后跟进较弱，可设计更系统的售后关怀或品鉴反馈邀请，提升客户体验和复购可能性"
         ]
       },
       "conversation_count": 3
     },
     {
       "sales_info": {
-        "sales_id": 10026986,
-        "sales_name": "柯梦娟1",
-        "emp_number": 31632,
-        "department": "富绿福武汉1部",
-        "work_days": 852
+        "sales_id": 10020172,
+        "sales_name": "邓小倩",
+        "emp_number": 29326,
+        "department": "四川成都一区2部",
+        "work_days": 1049
       },
       "overall_analysis": {
-        "overall_rating": "该销售具备极强的成交导向与执行力，风格强势、节奏紧凑，善于利用稀缺性、权威背书与高回报承诺快速促成高客单价订单。对话呈现高度模板化、信息密集的特点，但在个性化沟通与客户关系深度维护方面有明显提升空间。",
+        "overall_rating": "该销售具备较强的亲和力与关系维护能力，通过情感共鸣与生活化互动建立信任，最终促成高客单价转化。对话节奏由松到紧，前期铺垫充分，后期在关键节点（如名额锁定、订单确认）能果断推进，整体风格偏感性、共情型销售。",
         "communication_style": [
-          "高密度信息轰炸型",
-          "权威背书与稀缺性驱动型"
+          "生活化共情沟通",
+          "软性催单与紧迫感营造"
         ],
         "core_strengths": [
-          "高效传递产品价值与投资回报预期，快速建立购买紧迫感",
-          "熟练运用行业故事（茅台、中科院）、上市前景、股权激励等复合话术提升订单价值"
+          "善于通过分享个人状态（如加班、荷包空空）拉近客户距离",
+          "能快速响应客户疑虑并转化为行动指令（如客户抱怨资金紧张时立即引导支付定金）"
         ],
         "signature_scripts": [
-          "“哥哥/姐姐，你知道为什么茅台酒那么贵吗？”（引出科学酿酒与健康概念）",
-          "“这是最后一次/唯一一次拿到股权机会，赶紧‼赶紧‼”（制造稀缺与紧迫）",
-          "“原始股翻倍、扫码领现金、终身返点、生肖酒赠送”（福利打包轰炸）"
+          "“我这会儿还盯着名额，还没去吃饭呢，你先给我转个4000，我把名额给你提交锁住”",
+          "“没事，咱们一起”"
         ],
         "improvement_suggestions": [
-          "减少模板化复制，增强对客户个性化需求与顾虑的回应（如客户提及存货多、价格高时未有效化解）",
-          "避免过度使用感叹号、重复符号和密集表情，部分话术略显生硬，可增加自然互动以提升信任感"
+          "可加强需求挖掘与价值传递，对话中产品介绍较薄弱",
+          "在客户表达资金压力时，可更系统地提供解决方案而非仅情感共鸣"
         ]
       },
-      "conversation_count": 4
+      "conversation_count": 1
     }
   ]
 }
