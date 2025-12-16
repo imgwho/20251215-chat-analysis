@@ -12,7 +12,9 @@ api:
 analysis:
   month: "2025-11"                      # 分析月份 YYYY-MM
 
-active_task: "hunting" # 或 "farming"
+
+#hunting 或 "farming"
+active_task: "farming" 
 
 tasks:
   hunting:

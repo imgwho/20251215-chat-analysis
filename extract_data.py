@@ -427,10 +427,6 @@ class DataExtractor:
             """
         else:
             raise ValueError(f"Unknown active_task: {active_task}")
-
-        # ... (rest of the function remains the same)
-        
-        """
         
         try:
             customers = self.conn.execute(query).fetchdf()
@@ -459,6 +455,7 @@ class DataExtractor:
         customer: pd.Series
     ) -> Dict[str, Any]:
         """提取单个客户的对话记录"""
+        active_task = self.config.get('active_task', 'hunting')
         customer_id = int(customer['customer_id'])
         first_order_time = int(customer['first_order_time'])
         add_time = int(customer['add_time']) # 获取 add_time
@@ -605,5 +602,5 @@ class DataExtractor:
             return None
 
     def close(self):
-        """关闭连接"""
+        # Close connection
         self.conn.close()
