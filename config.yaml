@@ -11,8 +11,8 @@ api:
 # 分析参数
 analysis:
   month: "2025-11"
-  top_sales_count: 3
-  top_customers_per_sales: 5
+  top_sales_count: 15
+  top_customers_per_sales: 10
   min_order_amount: 99
   min_interaction: 2
 
