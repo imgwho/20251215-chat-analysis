@@ -8,13 +8,25 @@ api:
   retry_times: 3
   retry_delay: 5
 
-# 分析参数
+# 分析参数 (现在作为全局默认值，或被 tasks 中的特定值覆盖)
 analysis:
-  month: "2025-11"
-  top_sales_count: 15
-  top_customers_per_sales: 10
-  min_order_amount: 99
-  min_interaction: 2
+  month: "2025-11"                      # 分析月份 YYYY-MM
+
+active_task: "hunting" # 或 "farming"
+
+tasks:
+  hunting:
+    top_sales_count: 15                   # 选取Top N销售
+    top_customers_per_sales: 10           # 每个销售选Top N客户
+    min_order_amount: 99                  # 最低订单金额（元）
+    min_interaction: 2                    # 最少互动消息数
+
+  farming:
+    top_sales_count: 15                   # 选取Top N销售
+    top_customers_per_sales: 10           # 每个销售选Top N客户
+    min_interaction_for_farming: 10       # 筛选高互动客户的最低消息数 (例如，至少10条消息)
+    min_interaction: 2                    # 最少互动消息数 (仍然适用于剔除无互动单向对话)
+    min_order_amount: 0                   # farming 模式下可以不关心订单金额，或者设为0
 
 # 文件路径
 paths:

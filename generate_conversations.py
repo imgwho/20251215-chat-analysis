@@ -62,15 +62,52 @@ class ConversationGenerator:
     ) -> Dict[str, Any]:
         """生成单个对话流"""
         
+        active_task = self.config['active_task']
+
         # 对话ID
         conv_id = f"Sales_{sale_data['sales_id']}_Customer_{customer['customer_id']}"
         
         # 构建对话文本
         conversation_text = self._build_conversation_text(
             sale_data,
-            customer
+            customer,
+            active_task
         )
         
+        # 构建 customer_info
+        customer_info = {
+            'customer_id': customer['customer_id'],
+            'add_time': customer['add_time'],
+            'conversion_days': customer['conversion_days']
+        }
+        if active_task == 'hunting':
+            customer_info['first_order_time'] = customer['first_order_time']
+            customer_info['first_order_amount'] = customer['first_order_amount']
+            customer_info['total_amount'] = customer['total_amount']
+            customer_info['order_days'] = customer['order_days']
+            customer_info['repurchase_days'] = customer['repurchase_days']
+        elif active_task == 'farming':
+            customer_info['first_message_time'] = customer['first_order_time'] # farming 模式下 first_order_time 实际是第一条消息时间
+            customer_info['message_count_for_farming'] = customer['message_count_for_farming']
+
+        # 构建 conversation_stats
+        conversation_stats = {
+            'message_count': customer['message_count'],
+            'sales_message_count': customer['sales_message_count'],
+            'customer_message_count': customer['customer_message_count'],
+            'conversation_start': customer['conversation_start'],
+            'conversation_end': customer['conversation_end'],
+            'duration': calculate_duration(
+                customer['conversation_start'],
+                customer['conversation_end']
+            )
+        }
+        if active_task == 'hunting':
+            conversation_stats['conversion_status'] = '成功' # Hunting 模式都是成功转化
+        elif active_task == 'farming':
+            conversation_stats['conversation_status'] = '高互动' # Farming 模式是高互动
+
+
         # 返回结构化数据
         return {
             'conversation_id': conv_id,
@@ -81,25 +118,8 @@ class ConversationGenerator:
                 'department': sale_data['department'],
                 'work_days': sale_data['work_days']
             },
-            'customer_info': {
-                'customer_id': customer['customer_id'],
-                'first_order_time': customer['first_order_time'],
-                'first_order_amount': customer['first_order_amount'],
-                'total_amount': customer['total_amount'],
-                'order_days': customer['order_days'],
-                'conversion_days': customer['conversion_days']
-            },
-            'conversation_stats': {
-                'message_count': customer['message_count'],
-                'sales_message_count': customer['sales_message_count'],
-                'customer_message_count': customer['customer_message_count'],
-                'conversation_start': customer['conversation_start'],
-                'conversation_end': customer['conversation_end'],
-                'duration': calculate_duration(
-                    customer['conversation_start'],
-                    customer['conversation_end']
-                )
-            },
+            'customer_info': customer_info,
+            'conversation_stats': conversation_stats,
             'messages': customer['messages'],
             'conversation_text': conversation_text
         }
@@ -107,13 +127,15 @@ class ConversationGenerator:
     def _build_conversation_text(
         self,
         sale_data: Dict[str, Any],
-        customer: Dict[str, Any]
+        customer: Dict[str, Any],
+        active_task: str # Added active_task parameter
     ) -> str:
         """构建对话文本（适合AI分析的格式）"""
         
         lines = []
         lines.append("="*60)
         lines.append(f"【对话ID】Sales_{sale_data['sales_id']}_Customer_{customer['customer_id']}")
+        lines.append(f"【任务类型】{active_task.upper()}") # Add task type
         lines.append("="*60)
         
         # 销售信息
@@ -126,11 +148,17 @@ class ConversationGenerator:
         # 客户信息
         lines.append(f"\n【客户信息】")
         lines.append(f"  客户ID: {customer['customer_id']}")
-        lines.append(f"  首单时间: {format_timestamp(customer['first_order_time'])}")
-        lines.append(f"  首单金额: {customer['first_order_amount']:.0f}元")
-        lines.append(f"  累计消费: {customer['total_amount']:.0f}元")
-        lines.append(f"  转化天数: {customer['conversion_days']}天")
+        lines.append(f"  加好友时间: {format_timestamp(customer['add_time'])}")
         
+        if active_task == 'hunting':
+            lines.append(f"  首单时间: {format_timestamp(customer['first_order_time'])}")
+            lines.append(f"  首单金额: {customer['first_order_amount']:.0f}元")
+            lines.append(f"  累计消费: {customer['total_amount']:.0f}元")
+            lines.append(f"  转化天数: {customer['conversion_days']}天")
+        elif active_task == 'farming':
+            lines.append(f"  首次消息时间: {format_timestamp(customer['first_order_time'])}") # farming 模式下 first_order_time 实际是第一条消息时间
+            lines.append(f"  互动消息数: {customer['message_count_for_farming']}条")
+
         # 对话统计
         lines.append(f"\n【对话统计】")
         lines.append(f"  总消息数: {customer['message_count']}条")
@@ -156,9 +184,15 @@ class ConversationGenerator:
         lines.append("\n" + '='*60)
         lines.append("【成交结果】")
         lines.append('='*60)
-        lines.append(f"  转化状态: 成功")
-        lines.append(f"  客单价: {customer['first_order_amount']:.0f}元")
-        lines.append(f"  转化周期: {customer['conversion_days']}天")
+        
+        if active_task == 'hunting':
+            lines.append(f"  转化状态: 成功")
+            lines.append(f"  客单价: {customer['first_order_amount']:.0f}元")
+            lines.append(f"  转化周期: {customer['conversion_days']}天")
+        elif active_task == 'farming':
+            lines.append(f"  互动状态: 高互动")
+            lines.append(f"  总消息数: {customer['message_count_for_farming']}条")
+        
         lines.append("="*60)
         
         return "\n".join(lines)

@@ -290,75 +290,145 @@ class DataExtractor:
 
     
     def _get_top_customers(self, sales_id: int) -> pd.DataFrame:
-        """获取销售的Top客户（按订单总额排序）"""
+        """获取销售的Top客户（根据任务类型筛选和排序）"""
         month = self.config['analysis']['month']
         top_count = self.config['analysis']['top_customers_per_sales']
-        min_amount = self.config['analysis']['min_order_amount']
+        min_amount = self.config['analysis'].get('min_order_amount', 0) # 用于 hunting 模式
+        min_interaction_for_farming = self.config['analysis'].get('min_interaction_for_farming', 0) # 用于 farming 模式
         
-        query = f"""
-        WITH daily_orders AS (
+        active_task = self.config['active_task']
+
+        query = ""
+        if active_task == 'hunting':
+            query = f"""
+            WITH daily_orders AS (
+                SELECT 
+                    CAST(o.user_id AS BIGINT) as customer_id,
+                    DATE_TRUNC('day', to_timestamp(CAST(o.check_time AS BIGINT))) as order_date,
+                    MIN(CAST(o.check_time AS BIGINT)) as check_time_unix,
+                    SUM(
+                        (CAST(o.total_price AS DOUBLE) + 
+                         CAST(o.raise_price AS DOUBLE) - 
+                         CAST(o.discount AS DOUBLE)) / 1000000.0
+                    ) as daily_amount,
+                    TRY_CAST(c.AddTime AS BIGINT) as add_time_unix
+                FROM read_csv_auto('{self.config['paths']['order_csv']}',
+                    header=true,
+                    all_varchar=1,
+                    ignore_errors=true
+                ) o
+                JOIN read_csv_auto('{self.config['paths']['wechat_phones_csv']}',
+                    header=true,
+                    all_varchar=1,
+                    ignore_errors=true
+                ) wp ON CAST(o.user_id AS BIGINT) = TRY_CAST(wp.user AS BIGINT) AND CAST(o.acc AS BIGINT) = TRY_CAST(wp.UserId AS BIGINT)
+                JOIN read_csv_auto('{self.config['paths']['contact_csv']}',
+                    header=true,
+                    all_varchar=1,
+                    ignore_errors=true
+                ) c ON wp.UserName = c.UserName AND TRY_CAST(wp.UserId AS BIGINT) = TRY_CAST(c.UserId AS BIGINT)
+                WHERE CAST(o.acc AS BIGINT) = {sales_id}
+                    AND CAST(o.trash AS INTEGER) = 0
+                    AND CAST(o.is_self_buy AS INTEGER) = 0
+                    AND CAST(o.check_time AS BIGINT) >= epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP))
+                    AND CAST(o.check_time AS BIGINT) < epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP) + INTERVAL 1 MONTH)
+                    AND TRY_CAST(c.AddTime AS BIGINT) >= epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP))
+                    AND TRY_CAST(c.AddTime AS BIGINT) < epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP) + INTERVAL 1 MONTH)
+                    AND c.AddTime IS NOT NULL AND c.AddTime != '' AND c.AddTime != '0'
+                GROUP BY 
+                    CAST(o.user_id AS BIGINT), 
+                    DATE_TRUNC('day', to_timestamp(CAST(o.check_time AS BIGINT))),
+                    TRY_CAST(c.AddTime AS BIGINT)
+            ),
+            customer_order_summary AS (
+                SELECT
+                    customer_id,
+                    MIN(order_date) as first_order_date_actual,
+                    MAX(order_date) as last_order_date,
+                    ANY_VALUE(add_time_unix) as add_time_unix,
+                    SUM(daily_amount) as total_amount,
+                    COUNT(DISTINCT order_date) as order_days_count,
+                    MIN(check_time_unix) as first_order_time_unix
+                FROM daily_orders
+                GROUP BY customer_id
+            )
             SELECT 
-                CAST(o.user_id AS BIGINT) as customer_id,
-                DATE_TRUNC('day', to_timestamp(CAST(o.check_time AS BIGINT))) as order_date,
-                MIN(CAST(o.check_time AS BIGINT)) as check_time_unix,
-                SUM(
-                    (CAST(o.total_price AS DOUBLE) + 
-                     CAST(o.raise_price AS DOUBLE) - 
-                     CAST(o.discount AS DOUBLE)) / 1000000.0
-                ) as daily_amount,
-                TRY_CAST(c.AddTime AS BIGINT) as add_time_unix
-            FROM read_csv_auto('{self.config['paths']['order_csv']}',
-                header=true,
-                all_varchar=1,
-                ignore_errors=true
-            ) o
-            JOIN read_csv_auto('{self.config['paths']['wechat_phones_csv']}',
-                header=true,
-                all_varchar=1,
-                ignore_errors=true
-            ) wp ON CAST(o.user_id AS BIGINT) = TRY_CAST(wp.user AS BIGINT) AND CAST(o.acc AS BIGINT) = TRY_CAST(wp.UserId AS BIGINT)
-            JOIN read_csv_auto('{self.config['paths']['contact_csv']}',
-                header=true,
-                all_varchar=1,
-                ignore_errors=true
-            ) c ON wp.UserName = c.UserName AND TRY_CAST(wp.UserId AS BIGINT) = TRY_CAST(c.UserId AS BIGINT)
-            WHERE CAST(o.acc AS BIGINT) = {sales_id}
-                AND CAST(o.trash AS INTEGER) = 0
-                AND CAST(o.is_self_buy AS INTEGER) = 0
-                AND CAST(o.check_time AS BIGINT) >= epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP))
-                AND CAST(o.check_time AS BIGINT) < epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP) + INTERVAL 1 MONTH)
-                AND TRY_CAST(c.AddTime AS BIGINT) >= epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP))
-                AND TRY_CAST(c.AddTime AS BIGINT) < epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP) + INTERVAL 1 MONTH)
-                AND c.AddTime IS NOT NULL AND c.AddTime != '' AND c.AddTime != '0'
-            GROUP BY 
-                CAST(o.user_id AS BIGINT), 
-                DATE_TRUNC('day', to_timestamp(CAST(o.check_time AS BIGINT))),
-                TRY_CAST(c.AddTime AS BIGINT)
-        ),
-        customer_order_summary AS (
+                cos.customer_id,
+                cos.first_order_time_unix as first_order_time,
+                (SELECT daily_amount FROM daily_orders WHERE customer_id = cos.customer_id AND order_date = cos.first_order_date_actual LIMIT 1) as first_order_amount,
+                cos.total_amount,
+                cos.order_days_count as order_days,
+                cos.add_time_unix as add_time,
+                DATE_DIFF('day', cos.first_order_date_actual, cos.last_order_date) as repurchase_days,
+                0 as message_count_for_farming -- Placeholder for hunting mode
+            FROM customer_order_summary cos
+            WHERE cos.total_amount >= {min_amount}
+            ORDER BY repurchase_days DESC, total_amount DESC
+            LIMIT {top_count}
+            """
+        elif active_task == 'farming':
+            query = f"""
+            WITH customer_interactions AS (
+                SELECT
+                    CAST(m.Talker AS VARCHAR) as wechat_id,
+                    CAST(m.UserId AS BIGINT) as sales_id_from_message,
+                    COUNT(m.id) as message_count,
+                    MIN(CAST(m.Time AS BIGINT)) as first_message_time,
+                    MAX(CAST(m.Time AS BIGINT)) as last_message_time,
+                    SUM(CASE WHEN CAST(m.IsSender AS INTEGER) = 1 THEN 1 ELSE 0 END) as sales_message_count,
+                    SUM(CASE WHEN CAST(m.IsSender AS INTEGER) = 0 THEN 1 ELSE 0 END) as customer_message_count
+                FROM read_csv_auto('{self.config['paths']['message_csv']}',
+                    header=true,
+                    all_varchar=1,
+                    ignore_errors=true
+                ) m
+                WHERE CAST(m.UserId AS BIGINT) = {sales_id}
+                    AND CAST(m.Type AS INTEGER) = 1 -- Only text messages
+                    AND CAST(m.Time AS BIGINT) >= epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP))
+                    AND CAST(m.Time AS BIGINT) < epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP) + INTERVAL 1 MONTH)
+                GROUP BY CAST(m.Talker AS VARCHAR), CAST(m.UserId AS BIGINT)
+                HAVING message_count >= {min_interaction_for_farming} -- Minimum messages for farming
+                    AND sales_message_count >= 1 AND customer_message_count >= 1 -- Ensure actual interaction
+            ),
+            customer_contact_info AS (
+                SELECT
+                    CAST(c.UserName AS VARCHAR) as wechat_id,
+                    TRY_CAST(c.UserId AS BIGINT) as sales_id_from_contact,
+                    TRY_CAST(c.AddTime AS BIGINT) as add_time_unix,
+                    CAST(wp.user AS BIGINT) as customer_id
+                FROM read_csv_auto('{self.config['paths']['contact_csv']}',
+                    header=true,
+                    all_varchar=1,
+                    ignore_errors=true
+                ) c
+                JOIN read_csv_auto('{self.config['paths']['wechat_phones_csv']}',
+                    header=true,
+                    all_varchar=1,
+                    ignore_errors=true
+                ) wp ON c.UserName = wp.UserName AND TRY_CAST(c.UserId AS BIGINT) = TRY_CAST(wp.UserId AS BIGINT)
+                WHERE TRY_CAST(c.AddTime AS BIGINT) >= epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP))
+                    AND TRY_CAST(c.AddTime AS BIGINT) < epoch(CAST('{month}-01 00:00:00' AS TIMESTAMP) + INTERVAL 1 MONTH)
+                    AND c.AddTime IS NOT NULL AND c.AddTime != '' AND c.AddTime != '0'
+                    AND TRY_CAST(c.UserId AS BIGINT) = {sales_id}
+            )
             SELECT
-                customer_id,
-                MIN(order_date) as first_order_date_actual,
-                MAX(order_date) as last_order_date,
-                ANY_VALUE(add_time_unix) as add_time_unix,
-                SUM(daily_amount) as total_amount,
-                COUNT(DISTINCT order_date) as order_days_count,
-                MIN(check_time_unix) as first_order_time_unix
-            FROM daily_orders
-            GROUP BY customer_id
-        )
-        SELECT 
-            cos.customer_id,
-            cos.first_order_time_unix as first_order_time,
-            (SELECT daily_amount FROM daily_orders WHERE customer_id = cos.customer_id AND order_date = cos.first_order_date_actual LIMIT 1) as first_order_amount,
-            cos.total_amount,
-            cos.order_days_count as order_days,
-            cos.add_time_unix as add_time,
-            DATE_DIFF('day', cos.first_order_date_actual, cos.last_order_date) as repurchase_days
-        FROM customer_order_summary cos
-        WHERE cos.total_amount >= {min_amount}
-        ORDER BY repurchase_days DESC, total_amount DESC
-        LIMIT {top_count}
+                ci.customer_id,
+                ci.add_time_unix as add_time,
+                inter.first_message_time as first_order_time, -- Using first message time as 'first_order_time' for consistency
+                0.0 as first_order_amount, -- No order in farming
+                0.0 as total_amount,       -- No order in farming
+                0 as order_days,           -- No order in farming
+                0 as repurchase_days,      -- No order in farming
+                inter.message_count as message_count_for_farming
+            FROM customer_contact_info ci
+            JOIN customer_interactions inter ON ci.wechat_id = inter.wechat_id AND ci.sales_id_from_contact = inter.sales_id_from_message
+            ORDER BY message_count_for_farming DESC
+            LIMIT {top_count}
+            """
+        else:
+            raise ValueError(f"Unknown active_task: {active_task}")
+
+        # ... (rest of the function remains the same)
         
         """
         
@@ -478,29 +548,30 @@ class DataExtractor:
                 return None
             
             
+            
             # 构造对话数据
             conversations = []
             for _, msg in messages.iterrows():
                 conversations.append({
                     'time': int(msg['msg_time']),
-                    'sender': 'sales' if msg['is_sender'] == 1 else 'customer',
+                    'sender': 'sales' if msg['is_sender'] == 1 else "customer",
                     'content': str(msg['content']).strip()
                 })
             
             # 计算转化天数 (从加好友时间到首单时间)
-            conversion_days = max(0, (first_order_time - add_time) // 86400)
+            # 在 farming 模式下，first_order_time 实际上是 first_message_time，不计算转化天数
+            conversion_days = 0
+            if active_task == 'hunting':
+                conversion_days = max(0, (first_order_time - add_time) // 86400)
             
             self.logger.info(f"      ✓ 提取到 {len(messages)} 条消息，转化周期 {conversion_days} 天")
             
-            return {
+            customer_data = {
                 'customer_id': customer_id,
                 'wechat_id': wechat_id,
                 'first_order_time': first_order_time,
-                'first_order_amount': float(customer['first_order_amount']),
-                'total_amount': float(customer['total_amount']),
-                'order_days': int(customer['order_days']),
-                'add_time': add_time, # 新增 add_time 字段
-                'conversation_start': add_time, # 对话开始时间改为加好友时间
+                'add_time': add_time,
+                'conversation_start': add_time,
                 'conversation_end': int(messages['msg_time'].max()),
                 'message_count': len(messages),
                 'sales_message_count': int((messages['is_sender'] == 1).sum()),
@@ -508,6 +579,20 @@ class DataExtractor:
                 'conversion_days': int(conversion_days),
                 'messages': conversations
             }
+
+            if active_task == 'hunting':
+                customer_data['first_order_amount'] = float(customer['first_order_amount'])
+                customer_data['total_amount'] = float(customer['total_amount'])
+                customer_data['order_days'] = int(customer['order_days'])
+                customer_data['repurchase_days'] = int(customer['repurchase_days'])
+            elif active_task == 'farming':
+                customer_data['first_order_amount'] = 0.0
+                customer_data['total_amount'] = 0.0
+                customer_data['order_days'] = 0
+                customer_data['repurchase_days'] = 0
+                customer_data['message_count_for_farming'] = int(customer['message_count_for_farming']) # Farming 模式特有
+            
+            return customer_data
             
         except Exception as e:
             self.logger.error(f"提取客户{customer_id}对话失败: {e}")
