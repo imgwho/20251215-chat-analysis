@@ -1,6 +1,6 @@
 {
   "month": "2025-11",
-  "extract_time": "2025-12-16 10:17:56",
+  "extract_time": "2025-12-16 17:23:00",
   "sales_count": 14,
   "sales_data": [
     {
@@ -3472,7 +3472,7 @@
           "message_count_for_farming": 24
         },
         {
-          "customer_id": 3714249,
+          "customer_id": 3716642,
           "wechat_id": "wxid_kkxb8hayu5ut22",
           "first_order_time": 1762136118,
           "add_time": 1762136117,
@@ -3581,7 +3581,7 @@
           "message_count_for_farming": 22
         },
         {
-          "customer_id": 3716642,
+          "customer_id": 3714249,
           "wechat_id": "wxid_kkxb8hayu5ut22",
           "first_order_time": 1762136118,
           "add_time": 1762136117,
@@ -7180,6 +7180,80 @@
           "order_days": 0,
           "repurchase_days": 0,
           "message_count_for_farming": 78
+        },
+        {
+          "customer_id": 3727438,
+          "wechat_id": "wxid_8tjvgwltecwb12",
+          "first_order_time": 1762416672,
+          "add_time": 1762416671,
+          "conversation_start": 1762416671,
+          "conversation_end": 1762437437,
+          "message_count": 11,
+          "sales_message_count": 6,
+          "customer_message_count": 5,
+          "conversion_days": 0,
+          "messages": [
+            {
+              "time": 1762416672,
+              "sender": "customer",
+              "content": "我通过了你的朋友验证请求，现在我们可以开始聊天了"
+            },
+            {
+              "time": 1762416707,
+              "sender": "sales",
+              "content": "哥您好，我叫莫晶晶，感谢您添加我的微信，也很高兴认识您[呲牙]"
+            },
+            {
+              "time": 1762416723,
+              "sender": "sales",
+              "content": "这是我的个人简介[握手]"
+            },
+            {
+              "time": 1762416729,
+              "sender": "customer",
+              "content": "好的"
+            },
+            {
+              "time": 1762416764,
+              "sender": "customer",
+              "content": "好的"
+            },
+            {
+              "time": 1762418251,
+              "sender": "sales",
+              "content": "哈哈哈，随时欢迎哥哥过来哦[调皮]"
+            },
+            {
+              "time": 1762418562,
+              "sender": "customer",
+              "content": "发货后告诉我一下"
+            },
+            {
+              "time": 1762418737,
+              "sender": "sales",
+              "content": "好的哥[握手]"
+            },
+            {
+              "time": 1762426716,
+              "sender": "sales",
+              "content": "哥，给你寄的酒已经安排发了哈，这个是你的单号  中通快递73580072733336"
+            },
+            {
+              "time": 1762426719,
+              "sender": "sales",
+              "content": "麻烦您关注一下哈[愉快]，因为有时候快递既不会打电话通知，也不会发短信，大概3天左右就会送达。要是3天左右还没收到，记得联系我，或者查一下单号哦。收到货之后，先放2天再品尝呀"
+            },
+            {
+              "time": 1762437437,
+              "sender": "customer",
+              "content": "好的"
+            }
+          ],
+          "first_order_amount": 0.0,
+          "total_amount": 0.0,
+          "order_days": 0,
+          "repurchase_days": 0,
+          "message_count_for_farming": 52
         }
       ]
     },
