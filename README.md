@@ -2,7 +2,7 @@
 
 > 只使用一张聊天消息表，从真实客户回复和持续交流中发现值得复用的生活话题。
 
-[打开新版 Dashboard](./index.html) · [查看旧版 Dashboard](./archive/dashboard_v1/index.html) · [新版聊点报告](./output_202511/topics_interaction_v2.md)
+[打开新版 Dashboard](./index.html) · [查看旧版 Dashboard](./archive/dashboard_v1/index.html) · [新版聊点报告](./output_202511/v2/topics.md)
 
 ## 展示亮点
 
@@ -14,6 +14,21 @@
 - **版本保留**：旧脚本、旧输出和旧 Dashboard 均保存在 `archive/` 或原输出目录中。
 
 线上 Dashboard 为纯静态 GitHub Pages，不依赖 Python 服务器。互动分衡量回复与持续交流，不代表成交概率。
+
+## 推荐运行方式
+
+```bash
+python scripts/run_interaction_pipeline.py
+```
+
+只重新生成 Session 或聊点：
+
+```bash
+python scripts/generate_sessions.py --limit 120
+python scripts/generate_topics.py --candidate-limit 80 --batch-size 8
+```
+
+核心实现位于 `src/chat_analysis/`；根目录旧脚本为兼容包装器。新版输出位于 `output_202511/v2/`，旧版脚本和 Dashboard 位于 `archive/`。
 
 ---
 

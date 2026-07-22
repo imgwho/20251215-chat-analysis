@@ -1,0 +1,15 @@
+api:
+  deepseek_key: "YOUR_DEEPSEEK_API_KEY"
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-chat"
+  temperature: 0.2
+  max_tokens: 4096
+
+interaction_pipeline:
+  session_gap_hours: 6
+  candidate_limit: 120
+  ai_candidate_limit: 80
+  batch_size: 8
+  max_per_topic: 2
+  max_per_category: 8
+  excluded_direct: [2, 3]

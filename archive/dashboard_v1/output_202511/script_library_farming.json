@@ -1,0 +1,5300 @@
+{
+  "month": "2025-11",
+  "generate_time": "2025-12-16 17:44:28",
+  "total_scripts": 203,
+  "scripts": [
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "这么久都没有想我，还上瘾[捂脸]",
+      "trigger": "客户表达想念，销售承接并调侃",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 1.0,
+      "rank": 1
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "华哥你现在说话越来越露骨了，不爱听[尴尬]",
+      "trigger": "客户言语露骨，销售表达不适并设定边界",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 1.0,
+      "rank": 2
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "被你卖了，我还要替你数钱[偷笑]",
+      "trigger": "客户继续调侃，销售以玩笑方式表达信任与不信任的矛盾",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 1.0,
+      "rank": 3
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "你主要是人太好了，让人容易相信",
+      "trigger": "客户接续“卖”的话题，销售顺势调侃并表达信任",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 1.0,
+      "rank": 4
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "卖给你，那我净得40万[呲牙]",
+      "trigger": "客户继续“买卖”玩笑，销售参与并延伸话题",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 1.0,
+      "rank": 5
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "这个算盘打的好，还要我带着嫁妆到你家去定居[破涕为笑]",
+      "trigger": "客户用歌词表达，销售以玩笑回应并涉及“家庭”概念",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 1.0,
+      "rank": 6
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "行，把你家的家底全带来，正好拯救一下我们家[呲牙]",
+      "trigger": "客户继续玩笑，销售以家庭经济状况调侃回应",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 1.0,
+      "rank": 7
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "这么久都没有想我，还上瘾[捂脸] 我担心你是怎么了，你就是不理我",
+      "trigger": "客户表达想念，销售承接情绪并引导",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 1.0,
+      "rank": 8
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "被你卖了，我还要替你数钱[偷笑] 你主要是人太好了，让人容易相信",
+      "trigger": "客户继续暧昧话题，销售用玩笑和信任话题承接",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 1.0,
+      "rank": 9
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "我喜爱的人？他还没出现 现在只喜爱你呀[偷笑]",
+      "trigger": "客户开玩笑说买卖，销售延续玩笑并提及个人生活（喜爱的人）",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 1.0,
+      "rank": 10
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "你喜欢看小说呀[偷笑]",
+      "trigger": "发现客户通过小说平台添加",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 11
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "当然忙呀，但是还是抽空回你了",
+      "trigger": "客户问销售上班是否忙",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 12
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "没事，我也胖了[偷笑]",
+      "trigger": "客户说自己今年胖了很多",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 13
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "自己看看手机，或者听听歌，要不就是和闺蜜约会[呲牙]",
+      "trigger": "客户问销售下班后时间如何打发",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 14
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "看小说啊，找女朋友啊，怎么就没事呢",
+      "trigger": "客户表示最近无聊，不知如何打发时间",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 15
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "相亲，再挑就错过了大好年华了",
+      "trigger": "客户提到找女朋友不知如何下手",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 16
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "曾经别人就是这么劝我的[偷笑]",
+      "trigger": "客户说不是很想去相亲",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 17
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "我可不老[旺柴]",
+      "trigger": "客户说女人像红酒越老越好",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 18
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "应该跟你一样吧，你在做什么，我就在做什么",
+      "trigger": "客户问销售在做什么",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 19
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "刷刷朋友圈和视频号",
+      "trigger": "客户问是否看小视频或抖音",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 20
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "你是365天，只出65天的门不出门吧[偷笑] 是宅男吗[偷笑]",
+      "trigger": "客户说热的时候不出门",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 21
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "你喜欢看小说呀[偷笑] 是个容易上头的人哦[偷笑]",
+      "trigger": "客户被他人通过乐晗小说添加",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 22
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "羡慕你的日子 狗狗那么可爱，为什么要吃狗肉[破涕为笑] 我不怕，什么场面我没见过啊",
+      "trigger": "客户提到下午约了兄弟吃蛇和狗肉",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 23
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "看小说啊 找女朋友啊 怎么就没事呢 相亲 再挑就错过了大好年华了 曾经别人就是这么劝我的[偷笑] 男的怎么了，男的也可以相亲啊 男人就没有大好年华吗 男人30还是一枝花呢",
+      "trigger": "客户表示无聊，不知如何打发时间，且不知如何找女朋友",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 24
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "应该跟你一样吧 你在做什么，我就在做什么 对啊，不是在跟你聊天吗 比如呢？ 刷刷朋友圈和视频号 这个也很正常啊，每个人的习惯不同",
+      "trigger": "客户询问销售在做什么",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 1.0,
+      "rank": 25
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "吃晚饭了没？我正准备下班了。",
+      "trigger": "销售在切换联系方式后，主动开启闲聊",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 236,
+      "conversation_id": "Sales_10026891_Customer_3000694",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 236.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3000694"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3000694"
+        }
+      ],
+      "score": 1.0,
+      "rank": 26
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "天气变冷了吧。我准备回去啦，到家再跟你聊哈。",
+      "trigger": "客户提到“在下雨只有在家里了”，销售承接天气话题",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 236,
+      "conversation_id": "Sales_10026891_Customer_3000694",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 236.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3000694"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3000694"
+        }
+      ],
+      "score": 1.0,
+      "rank": 27
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "刚刚到家，外面感觉也要下雨了。我看看要不要自己下个面条。",
+      "trigger": "销售到家后继续分享个人状态，客户主动询问生活细节",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 236,
+      "conversation_id": "Sales_10026891_Customer_3000694",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 236.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3000694"
+        }
+      ],
+      "score": 1.0,
+      "rank": 28
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "健康关怀",
+      "content": "嗯嗯，最近感冒了，吃不了辣。好了一点之后，后面又开始了[破涕为笑]。开吃[呲牙]",
+      "trigger": "客户提醒“少吃一点辣上火”，销售顺势提及健康状态",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 236,
+      "conversation_id": "Sales_10026891_Customer_3000694",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 236.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3000694"
+        }
+      ],
+      "score": 1.0,
+      "rank": 29
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "刚刚到家，外面感觉也要下雨了。",
+      "trigger": "销售到家后同步状态，客户关心其生活细节",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 236,
+      "conversation_id": "Sales_10026891_Customer_3000694",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 236.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3000694"
+        }
+      ],
+      "score": 1.0,
+      "rank": 30
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "我看看要不要自己下个面条。",
+      "trigger": "客户询问“还要自己做饭吗”，销售分享个人安排",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 236,
+      "conversation_id": "Sales_10026891_Customer_3000694",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 236.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3000694"
+        }
+      ],
+      "score": 1.0,
+      "rank": 31
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "健康关怀",
+      "content": "嗯嗯，最近感冒了，吃不了辣。",
+      "trigger": "客户建议“少吃一点辣上火”，销售顺势提及健康状况",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 236,
+      "conversation_id": "Sales_10026891_Customer_3000694",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 236.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3000694"
+        }
+      ],
+      "score": 1.0,
+      "rank": 32
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "您已经退休了，怎么天天还在办公室呀",
+      "trigger": "客户发送问候诗句后，销售基于对客户背景的初步了解（可能来自备注或历史信息）发起话题。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 180,
+      "conversation_id": "Sales_10026891_Customer_3649639",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 180.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        }
+      ],
+      "score": 1.0,
+      "rank": 33
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "不用操心那么多事了嘛，钱也是挣不完的呀，况且像徐哥家里应该也不缺你这点钱吧。人生短短几十年，好好享受生活才是真的",
+      "trigger": "客户透露收入不错，对退休后的收入变化有顾虑。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 180,
+      "conversation_id": "Sales_10026891_Customer_3649639",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 180.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        }
+      ],
+      "score": 1.0,
+      "rank": 34
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "那应该是做的很成功的啦。曾经也风云过，现在该好好享受生活啦",
+      "trigger": "客户主动分享家庭情况（子女工作）和个人经历（经商、从政）。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 180,
+      "conversation_id": "Sales_10026891_Customer_3649639",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 180.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        }
+      ],
+      "score": 1.0,
+      "rank": 35
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "现在我们年轻人都特别想要过上退休生活，你们却习惯了想要不停的做事[破涕为笑]",
+      "trigger": "客户进一步描述退休后的兴趣（钓鱼、露营）和当前工作状态（上班就是玩）。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 180,
+      "conversation_id": "Sales_10026891_Customer_3649639",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 180.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        }
+      ],
+      "score": 1.0,
+      "rank": 36
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "为什么儿媳舍不得你的工作",
+      "trigger": "客户提到儿媳对其工作的态度，引发好奇。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 180,
+      "conversation_id": "Sales_10026891_Customer_3649639",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 180.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        }
+      ],
+      "score": 1.0,
+      "rank": 37
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "我也喜欢用美颜[偷笑]。美颜出来特别漂亮[偷笑]。这是我呀。你之前没有见过吗。那你可以看看我的朋友圈",
+      "trigger": "客户发送照片并评论美颜效果，话题自然转向个人形象。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 180,
+      "conversation_id": "Sales_10026891_Customer_3649639",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 180.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        }
+      ],
+      "score": 1.0,
+      "rank": 38
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "但是很多人都不敢尝试，之前妹子也是带着我妹妹去了凯里，亲自品尝了一下这道美食，真的很好吃，有青草的甘甜也有牛肉的清香",
+      "trigger": "客户表示“吃不来”后，销售没有放弃话题，而是承接客户情绪（表示理解“很多人都不敢尝试”），并分享自己与妹妹的亲身经历和具体感受，将话题从“敢不敢吃”转向“美食体验分享”。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 135,
+      "conversation_id": "Sales_10029908_Customer_3713462",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 3,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 111.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713462"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3712134"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        }
+      ],
+      "score": 1.0,
+      "rank": 39
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "哥像我们贵州有很多好玩的，好吃的，少数民族服饰真的很漂亮的，这是上次去西江苗寨拍到[呲牙]",
+      "trigger": "客户发出“来杭州，我安排”的邀请后，销售顺势延伸话题，从美食扩展到旅游、文化和视觉体验，并主动分享个人照片以增强互动性和真实性。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 135,
+      "conversation_id": "Sales_10029908_Customer_3713462",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 135.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713462"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3712134"
+        }
+      ],
+      "score": 1.0,
+      "rank": 40
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "哥哥，我们贵州的牛瘪火锅是'闻着上头，吃着真香'的黑暗料理扛把子！是用牛胃里未消化的草药汁做汤底，苦中带甘，也是我们贵州侗族人待客的最高礼仪呢[呲牙]",
+      "trigger": "客户表示“看着吃不下”后，销售进行趣味性介绍",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 63,
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 63.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        }
+      ],
+      "score": 1.0,
+      "rank": 41
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "你怎么能这样想我了[偷笑][偷笑][偷笑]",
+      "trigger": "客户开玩笑质疑销售动机时，用幽默化解",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 63,
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 63.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        }
+      ],
+      "score": 1.0,
+      "rank": 42
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "昨晚梦见的，说明我们俩有缘呀，[偷笑][偷笑]",
+      "trigger": "客户询问联系方式来源，用浪漫化表达拉近距离",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 63,
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 63.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        }
+      ],
+      "score": 1.0,
+      "rank": 43
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "消息被秒回的感觉真好呀[呲牙][呲牙]",
+      "trigger": "客户秒回后，表达被重视的喜悦",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 63,
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 63.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        }
+      ],
+      "score": 1.0,
+      "rank": 44
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "现在我们这边大幅度降温了，还挺冷的，你们那边怎么样",
+      "trigger": "从自身生活状态（降温）出发，关心对方",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 63,
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 63.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        }
+      ],
+      "score": 1.0,
+      "rank": 45
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "你出去吃的饭，还是嫂子给你送的温暖呀[呲牙][呲牙]",
+      "trigger": "基于客户“约人谈事”的回复，关心其家庭生活",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 63,
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 63.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        }
+      ],
+      "score": 1.0,
+      "rank": 46
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "潇潇这边也不当误你工作了，工作在忙也要注意身体，我去陪闺蜜聊天了，她在旁边一直说我不理她[偷笑][偷笑]",
+      "trigger": "在对话尾声，表达对客户工作的理解与关心",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 63,
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 63.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        }
+      ],
+      "score": 1.0,
+      "rank": 47
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "李哥,你们那边有什么好吃的呀？从来没有去过，我们四川这边最爱的就是火锅了，有时间带家人来四川玩 请你吃🌹",
+      "trigger": "在完成发货通知、确认客户收到信息后，销售主动开启新话题，从地域差异切入。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 128,
+      "conversation_id": "Sales_10020172_Customer_3722267",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 128.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3722267"
+        }
+      ],
+      "score": 1.0,
+      "rank": 48
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "朱哥,你们那边有什么好吃的呀？从来没有去过，我们四川这边最爱的就是火锅了，有时间带家人来四川玩 请你吃🌹",
+      "trigger": "在完成发货通知后，销售主动开启新话题，从地域差异切入",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 83,
+      "conversation_id": "Sales_10020172_Customer_3733313",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 83.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3733313"
+        }
+      ],
+      "score": 1.0,
+      "rank": 49
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "其实我一直都特别想来爬黄山，见识一下小学课本里面的天下奇石[呲牙][呲牙]天都峰好感兴趣啊，可是要抢名额好抢吗？",
+      "trigger": "基于客户所在地的著名景点，销售表达个人向往，并提及具体细节（小学课本、天都峰）",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 83,
+      "conversation_id": "Sales_10020172_Customer_3733313",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 83.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3733313"
+        }
+      ],
+      "score": 1.0,
+      "rank": 50
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "曾哥,你们那边有什么好吃的呀？从来没有去过，我们四川这边最爱的就是火锅了，有时间带家人来四川玩 请你吃🌹",
+      "trigger": "在完成发货通知后，销售主动开启新话题，转向非交易性闲聊。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 61,
+      "conversation_id": "Sales_10020172_Customer_3721779",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 61.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3721779"
+        }
+      ],
+      "score": 1.0,
+      "rank": 51
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "胡哥，酒已经发货了哈。吃晚饭了吗？😊今天我们同事生日吃成都小巷子的火锅，你吃的辣不辣，成都的火锅很好吃哦，欢迎有时间来小妹带你去吃正宗的火锅，你能不能吃辣?😍",
+      "trigger": "客户主动询问销售籍贯（“美女是南充的”），销售在完成发货通知后，利用晚餐时间点自然开启闲聊。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 55,
+      "conversation_id": "Sales_10020172_Customer_3751115",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 55.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3751115"
+        }
+      ],
+      "score": 1.0,
+      "rank": 52
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "我是四川宜宾的哟，胡哥。咱们还是老乡呢，我以为你是广东人。",
+      "trigger": "客户再次提及籍贯（“四川南充的”）并主动询问销售所在地（“启梅你在哪？”），销售抓住机会建立老乡关系。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 55,
+      "conversation_id": "Sales_10020172_Customer_3751115",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 55.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3751115"
+        }
+      ],
+      "score": 1.0,
+      "rank": 53
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "[呲牙][呲牙][呲牙]厉害的酒送给厉害的人喝[偷笑][偷笑]",
+      "trigger": "客户发送表情[强]表示认可，销售用表情和轻松语气回应",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 55,
+      "conversation_id": "Sales_10020172_Customer_3712729",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 55.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3712729"
+        }
+      ],
+      "score": 1.0,
+      "rank": 54
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "啊啊[呲牙]到了你的领域，那我们岂不是小白？",
+      "trigger": "客户开玩笑说“若到你们酒厂 分分钟被你们放倒[吐]”，暗示自己酒量好或对酒感兴趣",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 55,
+      "conversation_id": "Sales_10020172_Customer_3712729",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 55.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3712729"
+        }
+      ],
+      "score": 1.0,
+      "rank": 55
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "李哥,酒已经发货了哈 吃晚饭了吗？今天我们同事生日吃成都小巷子的火锅，你吃的辣不辣，成都的火锅很好吃哦，欢迎有时间来小妹带你去吃正宗的火锅，你能不能吃辣?😊😊",
+      "trigger": "在告知客户发货信息后，销售主动开启闲聊，以“吃晚饭了吗？”为切入点，自然过渡到生活话题。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 54,
+      "conversation_id": "Sales_10020172_Customer_3747065",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 54.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3747065"
+        }
+      ],
+      "score": 1.0,
+      "rank": 56
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "刚刚到家\n睡觉了吗？",
+      "trigger": "在发送快递单号后，客户回复“吃好喝好不想家”，带有一定的情感表达（可能隐含思乡或独自在外的情绪）。销售在几小时后以“刚刚到家”和“睡觉了吗？”进行回应，承接了“家”和“休息”的语境，表达对客户作息和生活的关心。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 54,
+      "conversation_id": "Sales_10020172_Customer_3747065",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 54.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3747065"
+        }
+      ],
+      "score": 1.0,
+      "rank": 57
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "[抱拳][呲牙]那来了四川这边有很多好吃的，你都可以吃。你们河南有什么特色，或者是有名的景点呀？",
+      "trigger": "在客户回复“微辣”后，销售延续“吃”的话题，并自然过渡到询问客户家乡的特色。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 53,
+      "conversation_id": "Sales_10020172_Customer_3726354",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 53.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3726354"
+        }
+      ],
+      "score": 1.0,
+      "rank": 58
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "[呲牙][呲牙]世界太大了，其实我特别想带我的家人出去旅游，但是每次都要工作，或者就是时间凑不到一起。对呀，我对河南挺好奇的，特别想来看看。",
+      "trigger": "客户热情介绍河南的景点、历史和小吃后，销售表达了对客户家乡的好奇，并分享了自己因工作无法与家人同游的遗憾，引发情感共鸣。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 53,
+      "conversation_id": "Sales_10020172_Customer_3726354",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 53.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3726354"
+        }
+      ],
+      "score": 1.0,
+      "rank": 59
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "李哥你别夸我，待会儿我都要不好意思了",
+      "trigger": "客户对销售的头像或形象表示赞美（“这么美[惊讶]”、“我看到美女就红脸还心跳加速”）",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 268,
+      "conversation_id": "Sales_10030176_Customer_3723645",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 268.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3723645"
+        }
+      ],
+      "score": 1.0,
+      "rank": 60
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥，我是四川成都的，有时间来成都玩，我请你吃火锅给你当导游",
+      "trigger": "在确认客户地址和发货信息后，销售主动开启新话题，将对话从交易环节转向生活邀请。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 175,
+      "conversation_id": "Sales_10030176_Customer_3722590",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 175.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3722590"
+        }
+      ],
+      "score": 1.0,
+      "rank": 61
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "张哥，我是四川成都的，有时间来成都玩，我请你吃火锅给你当导游",
+      "trigger": "销售在客户提供地址信息后，主动开启地域话题，从工作地（四川成都）切入。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 101,
+      "conversation_id": "Sales_10030176_Customer_3711197",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 101.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3711197"
+        }
+      ],
+      "score": 1.0,
+      "rank": 62
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "最近忙双11真的要虚脱了😭😭明天经理又让我接待中国艺术院的书法家，第一次接待艺术家好紧张哦！需要注意些什么吗？😂",
+      "trigger": "客户询问销售下班时间",
+      "customer_response_type": "中立",
+      "engagement_score": "高",
+      "total_messages": 624,
+      "conversation_id": "Sales_10019959_Customer_3680663",
+      "sales_id": 10019959,
+      "sales_name": "张研2",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 624.0,
+      "sources": [
+        {
+          "sales_name": "张研2",
+          "conversation_id": "Sales_10019959_Customer_3680663"
+        }
+      ],
+      "score": 1.0,
+      "rank": 63
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥哥，听说搞艺术的脾气都有点怪，但他明天哪里表现的不好挨骂，你看我这身衣服够正式不？[捂脸][捂脸]",
+      "trigger": "销售分享工作安排后，主动开启关于着装的话题",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 624,
+      "conversation_id": "Sales_10019959_Customer_3680663",
+      "sales_id": 10019959,
+      "sales_name": "张研2",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 624.0,
+      "sources": [
+        {
+          "sales_name": "张研2",
+          "conversation_id": "Sales_10019959_Customer_3680663"
+        }
+      ],
+      "score": 1.0,
+      "rank": 64
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "知道哥哥，你什么事都要跟我说。今天晚上喝酒了吗？脸怎么这么红",
+      "trigger": "客户表达对销售的关心和祝福",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 624,
+      "conversation_id": "Sales_10019959_Customer_3680663",
+      "sales_id": 10019959,
+      "sales_name": "张研2",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 624.0,
+      "sources": [
+        {
+          "sales_name": "张研2",
+          "conversation_id": "Sales_10019959_Customer_3680663"
+        }
+      ],
+      "score": 1.0,
+      "rank": 65
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "你也很好。你对我也很好。谢谢哥哥在乎妹妹[爱心]",
+      "trigger": "客户多次表达对销售的肯定和关心",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 624,
+      "conversation_id": "Sales_10019959_Customer_3680663",
+      "sales_id": 10019959,
+      "sales_name": "张研2",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 624.0,
+      "sources": [
+        {
+          "sales_name": "张研2",
+          "conversation_id": "Sales_10019959_Customer_3680663"
+        }
+      ],
+      "score": 1.0,
+      "rank": 66
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "今晚上你就不等我了，可能回去很晚了。刚刚经理又说要加会儿班。你喝了酒早点睡",
+      "trigger": "客户关心销售加班安全",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 624,
+      "conversation_id": "Sales_10019959_Customer_3680663",
+      "sales_id": 10019959,
+      "sales_name": "张研2",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 624.0,
+      "sources": [
+        {
+          "sales_name": "张研2",
+          "conversation_id": "Sales_10019959_Customer_3680663"
+        }
+      ],
+      "score": 1.0,
+      "rank": 67
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "我们见面，你认得出来我？一眼认出[调皮]",
+      "trigger": "销售以轻松玩笑的方式拉近距离",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 675,
+      "conversation_id": "Sales_10028254_Customer_3618056",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 675.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3618056"
+        }
+      ],
+      "score": 1.0,
+      "rank": 68
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "你们平常吃饭在食堂嘛，那你自己做饭不？",
+      "trigger": "销售进一步询问客户的日常生活习惯（饮食）",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 675,
+      "conversation_id": "Sales_10028254_Customer_3618056",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 675.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3618056"
+        }
+      ],
+      "score": 1.0,
+      "rank": 69
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "在开会呀？每天累不？今天还没出去干活呀？",
+      "trigger": "客户表示在办公，销售猜测并关心其工作状态",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 675,
+      "conversation_id": "Sales_10028254_Customer_3618056",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 675.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3618056"
+        }
+      ],
+      "score": 1.0,
+      "rank": 70
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "你刚是吃早餐还是中午饭啊？",
+      "trigger": "结合客户之前发的食物图片，关心其用餐情况",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 675,
+      "conversation_id": "Sales_10028254_Customer_3618056",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 675.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3618056"
+        }
+      ],
+      "score": 1.0,
+      "rank": 71
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "以后叫我蓉蓉就好李哥[调皮]，婷婷是我的小名。我叫陈蓉。要把我备注好喔，不然到时又找不到我[调皮]",
+      "trigger": "销售主动分享个人信息，建立更私人的连接",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 675,
+      "conversation_id": "Sales_10028254_Customer_3618056",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 675.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3618056"
+        }
+      ],
+      "score": 1.0,
+      "rank": 72
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "销售通过分享个人状态（“跟你聊天，跑步都给忘了”、“跑步变成散步”）自然开启关于运动习惯的闲聊，将话题从工作转向日常生活。",
+      "trigger": "客户主动提及自己年轻时也跑业务，并认为销售工作挺好。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 1030,
+      "conversation_id": "Sales_10030723_Customer_3495930",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 1030.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3495930"
+        }
+      ],
+      "score": 1.0,
+      "rank": 73
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "销售在后续回复中分享生活细节（“跑完，去跳了广场舞”），并反问客户作息（“你这么早就睡了啊”、“你每天都这么早睡啊”），承接客户的关怀并延伸至作息话题。",
+      "trigger": "客户关心销售的运动安排，建议“晚上别跑时间太长”、“早上别睡懒觉”，并叮嘱专心锻炼。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 1030,
+      "conversation_id": "Sales_10030723_Customer_3495930",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 1030.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3495930"
+        }
+      ],
+      "score": 1.0,
+      "rank": 74
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "销售通过称赞（“[强][强][强]”）、共情（“要向你学习”）和分享自身变化（“最近我都瘦了几斤”）来呼应客户的情绪，强化情感连接。",
+      "trigger": "客户多次表达对健康作息的重视（“早点睡是养生的必须”、“保养好身体是唯一”），并给予叮嘱和祝福。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 1030,
+      "conversation_id": "Sales_10030723_Customer_3495930",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 1030.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3495930"
+        }
+      ],
+      "score": 1.0,
+      "rank": 75
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "跟你聊天，跑步都给忘了。跑步变成散步[笑脸]",
+      "trigger": "客户主动问候后，销售以轻松语气回应，并提及因聊天而改变了原定计划（跑步）。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 1030,
+      "conversation_id": "Sales_10030723_Customer_3495930",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 1030.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3495930"
+        }
+      ],
+      "score": 1.0,
+      "rank": 76
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "跑完，去跳了广场舞[破涕为笑]。你这么早就睡了啊？",
+      "trigger": "客户对销售的运动习惯（跑步/散步）提出具体建议，并询问能否做到。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 1030,
+      "conversation_id": "Sales_10030723_Customer_3495930",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 1030.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3495930"
+        }
+      ],
+      "score": 1.0,
+      "rank": 77
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "你每天都这么早睡啊？[强][强][强]。我通勤就是每天早上7点半起来。",
+      "trigger": "客户透露自己规律的作息时间（十点半睡，六点起），销售表示赞赏并分享自己的作息。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 1030,
+      "conversation_id": "Sales_10030723_Customer_3495930",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 1030.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3495930"
+        }
+      ],
+      "score": 1.0,
+      "rank": 78
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "要向你学习。好，最近我都瘦了几斤。",
+      "trigger": "客户强调规律生活和保养身体的重要性，并表达对销售的关心和祝愿。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 1030,
+      "conversation_id": "Sales_10030723_Customer_3495930",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 1030.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3495930"
+        }
+      ],
+      "score": 1.0,
+      "rank": 79
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "还没有呢，还在加班",
+      "trigger": "客户询问销售是否吃饭，销售分享加班状态",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 1.0,
+      "rank": 80
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "坐地铁回去，今天地铁人很少。周六大家伙都不出门了吗[皱眉]",
+      "trigger": "销售分享下班路上的观察",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 1.0,
+      "rank": 81
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "明天周末你们应该休息吧？",
+      "trigger": "客户表达关心（“快回去吃饭吧”“你比我还辛苦”），销售顺势询问客户周末安排",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 1.0,
+      "rank": 82
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "工作",
+      "content": "我还以为你们开工厂的都是周末休息呢[偷笑]",
+      "trigger": "客户表示周末也忙，销售表达对客户工作性质的兴趣",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 1.0,
+      "rank": 83
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "我每天上班地铁要坐30分钟。一天来回要1个小时。没办法，就为了节省房租，因为公司附近的房租贵。",
+      "trigger": "销售主动分享通勤细节，引发关于居住成本的讨论",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 1.0,
+      "rank": 84
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "我是跟同事合租的，都是为了省就是每天地铁跑",
+      "trigger": "客户询问居住情况，销售分享合租细节",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 1.0,
+      "rank": 85
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "市中心的房子不算便宜。两房一厅也要2000多一个月，这样吗，哪里的房价多少钱一平方？",
+      "trigger": "客户提及广州房价，销售分享具体租金信息并反问客户所在地情况",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 1.0,
+      "rank": 86
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "哈哈哈哈，租友好[握手]。现在好多人有钱也不愿意买房真的是这样吗？",
+      "trigger": "客户透露也租房并分享青岛房价信息，销售建立共同点并探讨社会观念",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 1.0,
+      "rank": 87
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "确实，我出来工作12年了，我给家里挣了套自建房。现在的目标就是通过自己努力在广州实现套房",
+      "trigger": "客户表达“有自己的房子好”的观点，销售分享个人经历与目标，引发共鸣",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 1.0,
+      "rank": 88
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "我刚去夜跑，刚回来。现在准备做力量训练了",
+      "trigger": "销售主动分享个人健身活动",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 1.0,
+      "rank": 89
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "销售通过“哈哈哈，说明哥是个懂喝酒🍶 的人[偷笑]”这句话，将客户被频繁推销的现象，转化为对其个人品味和兴趣（懂酒）的正面认可，开启了关于“饮酒兴趣”的闲聊话题。",
+      "trigger": "客户提到“这几年每年都有二三个（卖酒的）”，暗示其长期接触酒类销售。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 101,
+      "conversation_id": "Sales_10030723_Customer_3659283",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 101.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3659283"
+        }
+      ],
+      "score": 1.0,
+      "rank": 90
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "哈哈哈，说明哥是个懂喝酒🍶 的人[偷笑]",
+      "trigger": "客户提到“这几年每年都有二三个（卖酒的加好友）”，销售从中提取出客户可能经常接触酒类产品的线索。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 101,
+      "conversation_id": "Sales_10030723_Customer_3659283",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 101.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3659283"
+        }
+      ],
+      "score": 1.0,
+      "rank": 91
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "好家伙[抱拳]半斤八两叫‘不咋地’，那您眼里的‘酒量好’得是千杯不醉吧？太谦虚啦，下次可得多向您讨教两杯~",
+      "trigger": "客户以昵称‘小宝贝儿’和‘我加上你了’开启对话，语气亲切且略带调侃，销售捕捉到这种轻松、略带玩笑的氛围，并选择以幽默方式承接客户的情绪，而非直接进入业务话题。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 66,
+      "conversation_id": "Sales_10030723_Customer_3713141",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 66.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3713141"
+        }
+      ],
+      "score": 1.0,
+      "rank": 92
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "唐哥，蕞近天气降温了，这几天我爸去山里挖了一些当归，我给哥快递了一点[调皮]，这个季节就是滋bu养 生的时候，这个当归很珍贵，在城里买不到，这在我们云贵川才有，可以煲汤 煮鸡蛋 泡水，因为是自己去山里挖的没有包装，很简陋，但是很好。",
+      "trigger": "结合天气变化与家庭生活分享，开启健康养生话题",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 50,
+      "conversation_id": "Sales_10026152_Customer_3030949",
+      "sales_id": 10026152,
+      "sales_name": "郑周攀",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 50.0,
+      "sources": [
+        {
+          "sales_name": "郑周攀",
+          "conversation_id": "Sales_10026152_Customer_3030949"
+        },
+        {
+          "sales_name": "郑周攀",
+          "conversation_id": "Sales_10026152_Customer_3030949"
+        }
+      ],
+      "score": 1.0,
+      "rank": 93
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "林哥,晚上码头夜景真的很美，下次有机会带你一起看看，我小时候的梦想就是在海边有一套自己的房子😎😎😎😎，你喜欢住海边吗？我个人非常非常喜欢大海",
+      "trigger": "销售在完成发货信息确认后，主动开启关于生活场景和个人喜好的话题，以分享个人经历和梦想的方式切入。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 117,
+      "conversation_id": "Sales_10023164_Customer_2787392",
+      "sales_id": 10023164,
+      "sales_name": "管朝容",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 117.0,
+      "sources": [
+        {
+          "sales_name": "管朝容",
+          "conversation_id": "Sales_10023164_Customer_2787392"
+        }
+      ],
+      "score": 1.0,
+      "rank": 94
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "李总人呢？",
+      "trigger": "客户在提供地址后询问价格，销售未直接回复价格，而是以‘李总人呢？’开启新话题。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 86,
+      "conversation_id": "Sales_10023164_Customer_3748275",
+      "sales_id": 10023164,
+      "sales_name": "管朝容",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 86.0,
+      "sources": [
+        {
+          "sales_name": "管朝容",
+          "conversation_id": "Sales_10023164_Customer_3748275"
+        }
+      ],
+      "score": 1.0,
+      "rank": 95
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "这个点才忙完，李总今天辛苦了。是工作上的事还是家里的事情在忙呀？",
+      "trigger": "客户回复‘刚忙完’，销售可承接此状态进行关怀。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 86,
+      "conversation_id": "Sales_10023164_Customer_3748275",
+      "sales_id": 10023164,
+      "sales_name": "管朝容",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 86.0,
+      "sources": [
+        {
+          "sales_name": "管朝容",
+          "conversation_id": "Sales_10023164_Customer_3748275"
+        }
+      ],
+      "score": 1.0,
+      "rank": 96
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "销售用表情符号和“下次我陪你一起喝，不醉不归”回应客户热情，开启关于见面和地域的闲聊话题。",
+      "trigger": "客户主动打招呼并称赞销售，销售回应后客户提出邀约",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 76,
+      "conversation_id": "Sales_10023164_Customer_772505",
+      "sales_id": 10023164,
+      "sales_name": "管朝容",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 76.0,
+      "sources": [
+        {
+          "sales_name": "管朝容",
+          "conversation_id": "Sales_10023164_Customer_772505"
+        }
+      ],
+      "score": 1.0,
+      "rank": 97
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "销售回应“贵州深圳成都北京河南河北，到处走”，分享个人动态和生活方式，引发关于地域和行程的对话。",
+      "trigger": "客户询问销售所在地并提及两地距离",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 76,
+      "conversation_id": "Sales_10023164_Customer_772505",
+      "sales_id": 10023164,
+      "sales_name": "管朝容",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 76.0,
+      "sources": [
+        {
+          "sales_name": "管朝容",
+          "conversation_id": "Sales_10023164_Customer_772505"
+        }
+      ],
+      "score": 1.0,
+      "rank": 98
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "李哥，遇到个事挺纠结的[撇嘴][撇嘴]，我闺蜜因为男朋友家境不好被父母反对，我劝她慎重，哥你觉得门当户对现在还重要吗",
+      "trigger": "在完成地址确认和发货安排后，销售主动开启了一个与交易无关的、涉及人际关系和价值观的话题。",
+      "customer_response_type": "中立",
+      "engagement_score": "高",
+      "total_messages": 71,
+      "conversation_id": "Sales_10025516_Customer_3715161",
+      "sales_id": 10025516,
+      "sales_name": "杜俊梅",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 71.0,
+      "sources": [
+        {
+          "sales_name": "杜俊梅",
+          "conversation_id": "Sales_10025516_Customer_3715161"
+        }
+      ],
+      "score": 1.0,
+      "rank": 99
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "何哥,遇到个事挺纠结的[撇嘴][撇嘴]，我闺蜜因为男朋友家境不好被父母反对，我劝她慎重，哥你觉得门当户对现在还重要吗",
+      "trigger": "在完成发货确认后，销售主动开启了一个与业务无关的私人话题",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 54,
+      "conversation_id": "Sales_10025516_Customer_3714056",
+      "sales_id": 10025516,
+      "sales_name": "杜俊梅",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 54.0,
+      "sources": [
+        {
+          "sales_name": "杜俊梅",
+          "conversation_id": "Sales_10025516_Customer_3714056"
+        }
+      ],
+      "score": 1.0,
+      "rank": 100
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "销售回应：‘男人越老越有味道，不觉得吗？[得意][得意]’，通过正面解读年龄，提供情绪安抚和价值肯定。",
+      "trigger": "客户调侃自己年龄大，说‘哥是配不上你了老了’，表达自嘲或轻微自卑情绪。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 196,
+      "conversation_id": "Sales_10024085_Customer_3723359",
+      "sales_id": 10024085,
+      "sales_name": "罗秋萍",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 196.0,
+      "sources": [
+        {
+          "sales_name": "罗秋萍",
+          "conversation_id": "Sales_10024085_Customer_3723359"
+        }
+      ],
+      "score": 1.0,
+      "rank": 101
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "销售巧妙回应：‘我喜欢有眼光，有见识的人，能补充我不足的地方。[抱拳]’，避开直接回答个人偏好，转而赞美客户的潜在品质（眼光、见识），将话题升华到个人成长和相互学习，提供高层次的情绪价值。",
+      "trigger": "客户进一步延伸话题，说‘女孩子都喜欢年轻小帅哥了’，并提问‘小青不会也喜欢年龄大的吧’，试探销售的个人看法。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 196,
+      "conversation_id": "Sales_10024085_Customer_3723359",
+      "sales_id": 10024085,
+      "sales_name": "罗秋萍",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 196.0,
+      "sources": [
+        {
+          "sales_name": "罗秋萍",
+          "conversation_id": "Sales_10024085_Customer_3723359"
+        }
+      ],
+      "score": 1.0,
+      "rank": 102
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "销售顺势承接并深化比喻：‘对啊，酒跟男人是一样的。有岁月的沉淀’，将产品特性（陈酿）与人生感悟（成熟魅力）结合，引发客户对生活和产品内涵的共鸣，而非直接推销。",
+      "trigger": "客户在讨论年龄时，主动将话题与产品（酒）关联，提到‘洒是越老越有味道了’。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 196,
+      "conversation_id": "Sales_10024085_Customer_3723359",
+      "sales_id": 10024085,
+      "sales_name": "罗秋萍",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 196.0,
+      "sources": [
+        {
+          "sales_name": "罗秋萍",
+          "conversation_id": "Sales_10024085_Customer_3723359"
+        }
+      ],
+      "score": 1.0,
+      "rank": 103
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "好的，真棒",
+      "trigger": "客户说“哥没有你棒，你赚大钱”，销售承接客户情绪并表达感谢。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 77,
+      "conversation_id": "Sales_10024085_Customer_3722358",
+      "sales_id": 10024085,
+      "sales_name": "罗秋萍",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 77.0,
+      "sources": [
+        {
+          "sales_name": "罗秋萍",
+          "conversation_id": "Sales_10024085_Customer_3722358"
+        }
+      ],
+      "score": 1.0,
+      "rank": 104
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "哥你看我和我妹妹像不像，这是之前我们去西江苗寨拍的，我们少数民族服是不是很漂亮[偷笑][偷笑]",
+      "trigger": "分享个人生活照片，引发关于家庭/旅行的讨论",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 63,
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 2,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 47.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713380"
+        }
+      ],
+      "score": 0.97,
+      "rank": 105
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "今天肯定又喝酒了",
+      "trigger": "客户言语夸张，销售猜测其状态",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 0.75,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 0.875,
+      "rank": 106
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "哥，咱们贵州的特产牛瘪火锅，您敢吃吗[偷笑][偷笑]",
+      "trigger": "在客户对天气话题做出简短回应后，销售进一步引入地方特色美食话题，以分享个人经历和感受的方式展开。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 135,
+      "conversation_id": "Sales_10029908_Customer_3713462",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 4,
+      "avg_engagement_score": 0.625,
+      "avg_total_messages": 91.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713462"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3712134"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713380"
+        }
+      ],
+      "score": 0.8125,
+      "rank": 107
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "华哥，吃饭了没",
+      "trigger": "初次接触，开启对话",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 0.75,
+      "rank": 108
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "唉，跟你正经聊不上三句[破涕为笑]",
+      "trigger": "对话尾声，销售总结互动模式",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 427,
+      "conversation_id": "Sales_10026891_Customer_2972616",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 427.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_2972616"
+        }
+      ],
+      "score": 0.75,
+      "rank": 109
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "你们广东人不适应，太热也不好",
+      "trigger": "客户提到天气冷，喜欢穿短袖",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 0.75,
+      "rank": 110
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "是宅男吗[偷笑]",
+      "trigger": "客户说热的时候不出门，晚上出门",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 0.75,
+      "rank": 111
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "这时候还没吃早饭吧，赶紧出去吃吧",
+      "trigger": "客户说现在出去觅食",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 0.75,
+      "rank": 112
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "是个容易上头的人哦[偷笑]",
+      "trigger": "客户说看武打小说要花钱才好看",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 0.75,
+      "rank": 113
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "羡慕你的日子",
+      "trigger": "客户说下午约了兄弟吃蛇和狗肉",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 0.75,
+      "rank": 114
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "狗狗那么可爱，为什么要吃狗肉[破涕为笑]",
+      "trigger": "客户问销售是否吃狗肉",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 0.75,
+      "rank": 115
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "我不怕，什么场面我没见过啊",
+      "trigger": "客户说怕喝酒后乱说话",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 0.75,
+      "rank": 116
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "这个也很正常啊，每个人的习惯不同",
+      "trigger": "客户说自己很少看朋友圈，问是否正常",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 371,
+      "conversation_id": "Sales_10026891_Customer_3609344",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 371.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3609344"
+        }
+      ],
+      "score": 0.75,
+      "rank": 117
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "好了一点之后，后面又开始了[破涕为笑]。开吃[呲牙]。",
+      "trigger": "客户关心“感冒还没好啊半个月了”，销售用表情和细节回应",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 236,
+      "conversation_id": "Sales_10026891_Customer_3000694",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 236.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3000694"
+        }
+      ],
+      "score": 0.75,
+      "rank": 118
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "退休了就可以开启美好的自由生活了[呲牙]",
+      "trigger": "客户表达对退休的矛盾心理（想工作又面临退休）。",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 180,
+      "conversation_id": "Sales_10026891_Customer_3649639",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 2,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 180.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        },
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        }
+      ],
+      "score": 0.75,
+      "rank": 119
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "我也喜欢用美颜[偷笑]。美颜出来特别漂亮[偷笑]",
+      "trigger": "客户发送照片并评论美颜",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 180,
+      "conversation_id": "Sales_10026891_Customer_3649639",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 180.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        }
+      ],
+      "score": 0.75,
+      "rank": 120
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "这是我呀。你之前没有见过吗。那你可以看看我的朋友圈",
+      "trigger": "客户对销售照片表示好奇",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 180,
+      "conversation_id": "Sales_10026891_Customer_3649639",
+      "sales_id": 10026891,
+      "sales_name": "蔡莉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 180.0,
+      "sources": [
+        {
+          "sales_name": "蔡莉",
+          "conversation_id": "Sales_10026891_Customer_3649639"
+        }
+      ],
+      "score": 0.75,
+      "rank": 121
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥哥你们杭州那边最近天气怎么样丫，我们这边还蛮冷的[愉快]",
+      "trigger": "在完成地址核对和发货信息确认后，销售主动开启新话题，从地域差异切入。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 135,
+      "conversation_id": "Sales_10029908_Customer_3713462",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 2,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 135.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713462"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3712134"
+        }
+      ],
+      "score": 0.75,
+      "rank": 122
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "有没有机会来贵阳请你吃烤肉[调皮]",
+      "trigger": "基于客户对照片的赞美，提出未来邀约",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 63,
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 63.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        }
+      ],
+      "score": 0.75,
+      "rank": 123
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "吃过晚饭了嘛",
+      "trigger": "开启日常关怀话题",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 63,
+      "conversation_id": "Sales_10029908_Customer_3713391",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 63.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713391"
+        }
+      ],
+      "score": 0.75,
+      "rank": 124
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "能离父母近点，比什么都强，哥哥真是一个有爱，有孝心的人[强][强][强]",
+      "trigger": "客户可能在之前对话中提及了工作地点离家近、方便照顾父母（对话未完全显示），销售捕捉到这一信息并进行情感共鸣。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 25,
+      "conversation_id": "Sales_10029908_Customer_3716434",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716434"
+        }
+      ],
+      "score": 0.75,
+      "rank": 125
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "别人都说，有家的地方没有工作，有工作的地方没有加。所以，哥哥，你这个工作挺好的，离家又近，还能照看父母，真的挺好的。很多人都羡慕不来的",
+      "trigger": "承接上一话题，对客户“工作离家近能照顾父母”的情况表示理解和羡慕，提供情绪价值。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 25,
+      "conversation_id": "Sales_10029908_Customer_3716434",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716434"
+        }
+      ],
+      "score": 0.75,
+      "rank": 126
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "其实你们这份工作也挺辛苦的，为人民服务，可敬可畏，好在休息时间也还蛮好的，品尝注意安全照顾好自己[愉快]",
+      "trigger": "客户透露了工作性质（推测为司机、警察等公共服务类），销售表示对其工作的理解和关怀。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 25,
+      "conversation_id": "Sales_10029908_Customer_3716434",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716434"
+        }
+      ],
+      "score": 0.75,
+      "rank": 127
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "真的吃得好，那是鱼啊一条条那个",
+      "trigger": "客户主动分享下班后在宿舍看电视的日常状态和工作性质（“没人报警就睡到天亮”），销售抓住“吃”这个点进行互动。",
+      "customer_response_type": "积极",
+      "engagement_score": "高",
+      "total_messages": 25,
+      "conversation_id": "Sales_10029908_Customer_3716434",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 1.0,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716434"
+        }
+      ],
+      "score": 0.75,
+      "rank": 128
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "[呲牙][呲牙]四川这边无辣不欢",
+      "trigger": "客户简单回复“黄山烧饼”后，销售进一步分享本地饮食文化，引发共鸣",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 83,
+      "conversation_id": "Sales_10020172_Customer_3733313",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 83.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3733313"
+        }
+      ],
+      "score": 0.75,
+      "rank": 129
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "什么时候不忙呀？",
+      "trigger": "客户回复“不忙可以”后，销售顺势询问客户空闲时间，试图了解其工作生活节奏",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 83,
+      "conversation_id": "Sales_10020172_Customer_3733313",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 83.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3733313"
+        }
+      ],
+      "score": 0.75,
+      "rank": 130
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "我觉得到肯定没啥大问题，肯定可以到，但是害怕快递途中有颠簸会影响酒的口感[呲牙][呲牙]",
+      "trigger": "客户提到后天有个局，想带酒去试试",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 66,
+      "conversation_id": "Sales_10020172_Customer_3719969",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 66.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3719969"
+        }
+      ],
+      "score": 0.75,
+      "rank": 131
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "[呲牙][呲牙]打通你的电话就说明咱缘分不浅[坏笑][坏笑]",
+      "trigger": "客户说“所以看缘分的”，表达了对快递时效的无奈",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 66,
+      "conversation_id": "Sales_10020172_Customer_3719969",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 66.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3719969"
+        }
+      ],
+      "score": 0.75,
+      "rank": 132
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "[呲牙][呲牙]明天的话有点极限挑战了[笑脸][笑脸]",
+      "trigger": "客户说明天要出门，希望快递能到",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 66,
+      "conversation_id": "Sales_10020172_Customer_3719969",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 66.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3719969"
+        }
+      ],
+      "score": 0.75,
+      "rank": 133
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "高哥[愉快]， 73579454582809 这是中通快递的单号，酒已经发出在路上，大概三天左右就会到，收到一定拍照告诉我一声哈，确保哥收到[玫瑰]",
+      "trigger": "销售在通知客户发货单号后，主动开启话题，询问客户是否方便，为后续闲聊做铺垫。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 62,
+      "conversation_id": "Sales_10020172_Customer_3713514",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 62.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3713514"
+        }
+      ],
+      "score": 0.75,
+      "rank": 134
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "（客户主动提问：你喜欢油碟）",
+      "trigger": "客户回应“我不敢吃辣[捂脸]”并主动提问“你喜欢油碟”，销售未直接回应此话题，但客户主动提问表明对饮食偏好的兴趣被引发。",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 54,
+      "conversation_id": "Sales_10020172_Customer_3747065",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 54.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3747065"
+        }
+      ],
+      "score": 0.75,
+      "rank": 135
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "冀哥,酒已经发货了哈 吃晚饭了吗？今天我们同事生日吃成都小巷子的火锅，你吃的辣不辣，成都火锅很好吃哦，欢迎有时间来小妹带你去吃正宗的火锅，你能不能吃辣?🌹🌹",
+      "trigger": "在告知客户发货信息后，销售主动开启闲聊，从自身生活场景切入。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 53,
+      "conversation_id": "Sales_10020172_Customer_3726354",
+      "sales_id": 10020172,
+      "sales_name": "邓小倩",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 53.0,
+      "sources": [
+        {
+          "sales_name": "邓小倩",
+          "conversation_id": "Sales_10020172_Customer_3726354"
+        }
+      ],
+      "score": 0.75,
+      "rank": 136
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥，我是四川成都的，有时间来成都玩，我请你吃火锅，给你当导游[坏笑]",
+      "trigger": "在完成发货地址确认后，销售主动开启新话题，将对话从交易环节转向生活邀约。",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 593,
+      "conversation_id": "Sales_10030176_Customer_3712732",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 593.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3712732"
+        }
+      ],
+      "score": 0.75,
+      "rank": 137
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "李哥，我是四川成都的。有时间来成都玩儿，我请你吃火锅，给你当导游",
+      "trigger": "在客户表达赞美后，销售主动分享自己的所在地并发出邀请",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 268,
+      "conversation_id": "Sales_10030176_Customer_3723645",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 268.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3723645"
+        }
+      ],
+      "score": 0.75,
+      "rank": 138
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥，我是四川成都的，有时间来成都玩儿，我请你吃火锅，给你当导游",
+      "trigger": "销售在完成基础问候和添加通讯录请求后，主动开启话题",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 210,
+      "conversation_id": "Sales_10030176_Customer_3713275",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 3,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 168.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3713275"
+        },
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3730614"
+        },
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3724758"
+        }
+      ],
+      "score": 0.75,
+      "rank": 139
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "张哥，我是四川成都的。有时间来成都玩儿，我请你吃火锅，给你当导游",
+      "trigger": "在完成发货信息确认后，销售主动开启话题，从自身所在地切入，邀请客户未来游玩。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 119,
+      "conversation_id": "Sales_10030176_Customer_3710310",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 119.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3710310"
+        }
+      ],
+      "score": 0.75,
+      "rank": 140
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "李哥，我是四川成都的。有时间来成都玩儿，我请你吃火锅，给你当导游😍😍😍",
+      "trigger": "销售在完成地址收集后，主动开启关于地域和美食的话题。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 99,
+      "conversation_id": "Sales_10030176_Customer_3750849",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 99.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3750849"
+        }
+      ],
+      "score": 0.75,
+      "rank": 141
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥哥，你们那边有什么好吃的呀？我觉得我们这边最好吃的就是火锅了，有机会来成都，我请你吃火锅哟[坏笑]",
+      "trigger": "销售在稍晚时间，再次主动开启关于客户所在地美食的话题，延续之前的邀请。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 99,
+      "conversation_id": "Sales_10030176_Customer_3750849",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 99.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3750849"
+        }
+      ],
+      "score": 0.75,
+      "rank": 142
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "你们那边都是清蒸的吗？是不是没有什么味道呀",
+      "trigger": "客户简短回应“清真菜比较多”后，销售尝试对客户提到的饮食文化进行互动和询问。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 99,
+      "conversation_id": "Sales_10030176_Customer_3750849",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 99.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3750849"
+        }
+      ],
+      "score": 0.75,
+      "rank": 143
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "你来过重庆吗",
+      "trigger": "客户主动提及“重庆是个好地方”，销售抓住机会，开启关于旅游经历的话题。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 99,
+      "conversation_id": "Sales_10030176_Customer_3750849",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 99.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3750849"
+        }
+      ],
+      "score": 0.75,
+      "rank": 144
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "那下次来成都，我请你吃好吃的",
+      "trigger": "客户回应“没去过，去过贵州”后，销售再次表达热情好客，延续“邀请做客”的社交话题。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 99,
+      "conversation_id": "Sales_10030176_Customer_3750849",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 99.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3750849"
+        }
+      ],
+      "score": 0.75,
+      "rank": 145
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥哥我是四川成都的，有时间来成都玩，我请你吃火锅给你当导游",
+      "trigger": "客户提到自己有好几个贵州卖酒小妹的微信，暗示对销售身份或产品来源有疑虑。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 96,
+      "conversation_id": "Sales_10030176_Customer_3749778",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 96.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3749778"
+        }
+      ],
+      "score": 0.75,
+      "rank": 146
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "认识了就是缘分",
+      "trigger": "客户对销售身份或产品来源表现出疑虑后，销售未直接辩解，转而表达友好与开放态度。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 96,
+      "conversation_id": "Sales_10030176_Customer_3749778",
+      "sales_id": 10030176,
+      "sales_name": "毛雪灵1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 96.0,
+      "sources": [
+        {
+          "sales_name": "毛雪灵1",
+          "conversation_id": "Sales_10030176_Customer_3749778"
+        }
+      ],
+      "score": 0.75,
+      "rank": 147
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "看来你老板也很看重你哦[强]。哥哥，好样儿的",
+      "trigger": "客户提到饭后与老板聊天",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 624,
+      "conversation_id": "Sales_10019959_Customer_3680663",
+      "sales_id": 10019959,
+      "sales_name": "张研2",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 624.0,
+      "sources": [
+        {
+          "sales_name": "张研2",
+          "conversation_id": "Sales_10019959_Customer_3680663"
+        }
+      ],
+      "score": 0.75,
+      "rank": 148
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "哈哈，哥哥，优秀的人才遇得到优秀的人",
+      "trigger": "客户说“6妹妹我们一样”",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 624,
+      "conversation_id": "Sales_10019959_Customer_3680663",
+      "sales_id": 10019959,
+      "sales_name": "张研2",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 624.0,
+      "sources": [
+        {
+          "sales_name": "张研2",
+          "conversation_id": "Sales_10019959_Customer_3680663"
+        }
+      ],
+      "score": 0.75,
+      "rank": 149
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "昨晚跟我妈聊天，没看手机，后面困，就睡着啦",
+      "trigger": "销售主动开启对话，分享个人生活片段",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 675,
+      "conversation_id": "Sales_10028254_Customer_3618056",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 675.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3618056"
+        }
+      ],
+      "score": 0.75,
+      "rank": 150
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "今天工作量大不？",
+      "trigger": "销售主动关心客户的工作状态",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 675,
+      "conversation_id": "Sales_10028254_Customer_3618056",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 675.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3618056"
+        }
+      ],
+      "score": 0.75,
+      "rank": 151
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "今天工作量大李哥？",
+      "trigger": "客户简短回复后，销售再次关心工作强度",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 675,
+      "conversation_id": "Sales_10028254_Customer_3618056",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 675.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3618056"
+        }
+      ],
+      "score": 0.75,
+      "rank": 152
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "今天天气好啊，你们那边？",
+      "trigger": "客户提到在工地干活，销售转向谈论天气",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 675,
+      "conversation_id": "Sales_10028254_Customer_3618056",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 675.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3618056"
+        }
+      ],
+      "score": 0.75,
+      "rank": 153
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "[握手][握手][握手]",
+      "trigger": "销售在完成地址确认和发货通知后，主动发送表情符号开启闲聊",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 111,
+      "conversation_id": "Sales_10002895_Customer_3741741",
+      "sales_id": 10002895,
+      "sales_name": "莫晶晶",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 111.0,
+      "sources": [
+        {
+          "sales_name": "莫晶晶",
+          "conversation_id": "Sales_10002895_Customer_3741741"
+        }
+      ],
+      "score": 0.75,
+      "rank": 154
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥您好，我叫莫晶晶，感谢您添加我的微信，也很高兴认识您[呲牙][握手]",
+      "trigger": "初次添加好友后的破冰环节",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 78,
+      "conversation_id": "Sales_10002895_Customer_3712693",
+      "sales_id": 10002895,
+      "sales_name": "莫晶晶",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 78.0,
+      "sources": [
+        {
+          "sales_name": "莫晶晶",
+          "conversation_id": "Sales_10002895_Customer_3712693"
+        }
+      ],
+      "score": 0.75,
+      "rank": 155
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "麻烦您关注一下哈[愉快]，因为有时候快递既不会打电话通知，也不会发短信，大概3天左右就会送达。要是3天左右还没收到，记得联系我，或者查一下单号哦。收到货之后，先放2天再品尝呀",
+      "trigger": "在告知发货信息后，销售额外补充了生活化的提醒和建议",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 52,
+      "conversation_id": "Sales_10002895_Customer_3727438",
+      "sales_id": 10002895,
+      "sales_name": "莫晶晶",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 52.0,
+      "sources": [
+        {
+          "sales_name": "莫晶晶",
+          "conversation_id": "Sales_10002895_Customer_3727438"
+        }
+      ],
+      "score": 0.75,
+      "rank": 156
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "你有没有午休的习惯啊？",
+      "trigger": "销售主动分享自己午休，并询问客户习惯",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 0.75,
+      "rank": 157
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "嗯，那你好好休息下，舒服点下午还需要去公司吗？",
+      "trigger": "客户表示在午休，销售关心其下午安排",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 0.75,
+      "rank": 158
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "跑了3公里来回6公里。增强抵抗力，塑型也很好",
+      "trigger": "客户对跑步细节提问，销售解释运动目的",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 743,
+      "conversation_id": "Sales_10030723_Customer_3509724",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 743.0,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3509724"
+        }
+      ],
+      "score": 0.75,
+      "rank": 159
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "早安[玫瑰]！新的一天愿所有的好运都围着你转～记得要吃份热气腾腾的早餐哟[调皮]",
+      "trigger": "早晨问候开启对话",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 50,
+      "conversation_id": "Sales_10026152_Customer_3030949",
+      "sales_id": 10026152,
+      "sales_name": "郑周攀",
+      "usage_count": 2,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 50.0,
+      "sources": [
+        {
+          "sales_name": "郑周攀",
+          "conversation_id": "Sales_10026152_Customer_3030949"
+        },
+        {
+          "sales_name": "郑周攀",
+          "conversation_id": "Sales_10026152_Customer_3030949"
+        }
+      ],
+      "score": 0.75,
+      "rank": 160
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "销售未直接回复事务性问题，而是转向非利益驱动的闲聊开场，例如：“哈哈，没啥特别的事，就是刚忙完，看到您通过好友了，想着来打个招呼。看您头像挺有意思的，是最近出去玩的照片吗？” 或 “今天深圳天气突然转凉了，您那边也降温了吗？记得添件衣服。”",
+      "trigger": "客户通过好友验证后，销售发送表情符号作为初步问候，客户在近3小时后主动询问“还有啥事？”，表明客户对沟通持开放态度，但需要引导。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 151,
+      "conversation_id": "Sales_10023164_Customer_2838242",
+      "sales_id": 10023164,
+      "sales_name": "管朝容",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 151.0,
+      "sources": [
+        {
+          "sales_name": "管朝容",
+          "conversation_id": "Sales_10023164_Customer_2838242"
+        }
+      ],
+      "score": 0.75,
+      "rank": 161
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "销售用[强][强]表情符号回应，虽简短但传递了认可或鼓励的情绪价值，承接了客户可能存在的抱怨或自嘲情绪。",
+      "trigger": "客户主动透露“现金失业了，自由人员”的状态",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 76,
+      "conversation_id": "Sales_10023164_Customer_772505",
+      "sales_id": 10023164,
+      "sales_name": "管朝容",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 76.0,
+      "sources": [
+        {
+          "sales_name": "管朝容",
+          "conversation_id": "Sales_10023164_Customer_772505"
+        }
+      ],
+      "score": 0.75,
+      "rank": 162
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "苗哥,遇到个事挺纠结的[撇嘴][撇嘴]，我闺蜜因为男朋友家境不好被父母反对，我劝她慎重，哥你觉得门当户对现在还重要吗",
+      "trigger": "在完成发货信息确认后，销售主动开启了一个与交易无关的私人话题。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 61,
+      "conversation_id": "Sales_10025516_Customer_3713978",
+      "sales_id": 10025516,
+      "sales_name": "杜俊梅",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 61.0,
+      "sources": [
+        {
+          "sales_name": "杜俊梅",
+          "conversation_id": "Sales_10025516_Customer_3713978"
+        }
+      ],
+      "score": 0.75,
+      "rank": 163
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "也是，感情的事确实复杂，不说这个了[愉快]",
+      "trigger": "客户仅回复“嗯”后，销售主动缓和话题，表示理解并准备结束此话题，以维持轻松的沟通氛围。",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 61,
+      "conversation_id": "Sales_10025516_Customer_3713978",
+      "sales_id": 10025516,
+      "sales_name": "杜俊梅",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 61.0,
+      "sources": [
+        {
+          "sales_name": "杜俊梅",
+          "conversation_id": "Sales_10025516_Customer_3713978"
+        }
+      ],
+      "score": 0.75,
+      "rank": 164
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "麻烦您关注一下哈[愉快]，因为有时候快递既不打电话通知，也不发短信，大概3天左右就能到啦。要是3天左右还没收到，记得联系我，或者查一下单号哈。收到货之后先放2天再品尝哟",
+      "trigger": "销售在告知快递单号后，主动提醒客户关注物流状态，并给出具体的收货后建议，体现了对客户日常生活的关心。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 51,
+      "conversation_id": "Sales_10025516_Customer_3719061",
+      "sales_id": 10025516,
+      "sales_name": "杜俊梅",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 51.0,
+      "sources": [
+        {
+          "sales_name": "杜俊梅",
+          "conversation_id": "Sales_10025516_Customer_3719061"
+        }
+      ],
+      "score": 0.75,
+      "rank": 165
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥哥，你搞民宿的呀，这么厉害？",
+      "trigger": "客户提到“租这里”和“在机场上班”，销售捕捉到客户的工作信息。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 77,
+      "conversation_id": "Sales_10024085_Customer_3722358",
+      "sales_id": 10024085,
+      "sales_name": "罗秋萍",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 77.0,
+      "sources": [
+        {
+          "sales_name": "罗秋萍",
+          "conversation_id": "Sales_10024085_Customer_3722358"
+        }
+      ],
+      "score": 0.75,
+      "rank": 166
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "那我今天给你安排了，大概3-4天到，收到了记得给妹妹说一声哈，到时候给你分享一点我们酒厂老调酒师的品酒小技巧[呲牙]",
+      "trigger": "销售在确认发货信息后，主动提及后续互动话题，为下一次沟通埋下伏笔。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 54,
+      "conversation_id": "Sales_10030723_Customer_3742990",
+      "sales_id": 10030723,
+      "sales_name": "林明真1",
+      "usage_count": 7,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 45.42857142857143,
+      "sources": [
+        {
+          "sales_name": "林明真1",
+          "conversation_id": "Sales_10030723_Customer_3742990"
+        },
+        {
+          "sales_name": "郑周攀",
+          "conversation_id": "Sales_10026152_Customer_2181997"
+        },
+        {
+          "sales_name": "郑周攀",
+          "conversation_id": "Sales_10026152_Customer_3717476"
+        },
+        {
+          "sales_name": "郑周攀",
+          "conversation_id": "Sales_10026152_Customer_3747272"
+        },
+        {
+          "sales_name": "郑周攀",
+          "conversation_id": "Sales_10026152_Customer_3746538"
+        },
+        {
+          "sales_name": "杜俊梅",
+          "conversation_id": "Sales_10025516_Customer_3722574"
+        },
+        {
+          "sales_name": "杜俊梅",
+          "conversation_id": "Sales_10025516_Customer_3719061"
+        }
+      ],
+      "score": 0.7042857142857143,
+      "rank": 167
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "哥，能结识你就是特别的有缘分，我是贵州富盛宜宾酒业客服经理蓉蓉啊，特意给您送来一份专属的视频祝福，满含诚意，您接受后一定要记住我喔！后续有任何的酒品需或想了解酱酒干货的，随时找我喔[调皮]",
+      "trigger": "首次自我介绍后，尝试建立情感连接",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 39,
+      "conversation_id": "Sales_10028254_Customer_3725241",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 39.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3725241"
+        }
+      ],
+      "score": 0.64,
+      "rank": 168
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "那我要感谢你",
+      "trigger": "客户主动提出“如果是正点的话帮你开个实脸店应用”，表达了潜在的支持意愿和积极情绪。销售抓住机会进行情感回应。",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 35,
+      "conversation_id": "Sales_10028254_Customer_3715750",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 35.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3715750"
+        }
+      ],
+      "score": 0.6,
+      "rank": 169
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "刘哥，相逢即是缘分，我是蓉蓉，一杯热茶送给哥，祝您身体健康，事事皆如意[玫瑰]往后多赚人民币[烟花][烟花]",
+      "trigger": "初次添加好友后，销售在发送地址确认信息后，主动开启非业务话题",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 32,
+      "conversation_id": "Sales_10028254_Customer_3720948",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 32.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3720948"
+        }
+      ],
+      "score": 0.5700000000000001,
+      "rank": 170
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "哥哥，我们贵州的牛瘪火锅是'闻着上头，吃着真香'的黑暗料理扛把子！是用牛胃里未消化的草药汁做汤底，苦中带甘，也是我们贵州侗族人待客的最高礼仪呢，但是很多人都不敢尝试，之前妹子也是带着我妹妹去了凯里，亲自品尝了一下这道美食，真的很好吃，有青草的甘甜也有牛肉的清香",
+      "trigger": "客户表示不敢吃后，销售并未放弃话题，而是以生动描述和亲身经历继续分享地方饮食文化",
+      "customer_response_type": "消极",
+      "engagement_score": "中",
+      "total_messages": 31,
+      "conversation_id": "Sales_10029908_Customer_3713380",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 31.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3713380"
+        }
+      ],
+      "score": 0.56,
+      "rank": 171
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "你说话我有时听不清楚[流泪] ... 那你睡吧，我还在加班啦",
+      "trigger": "销售表达沟通障碍并透露自身状态",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 30,
+      "conversation_id": "Sales_10028254_Customer_3718635",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 30.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3718635"
+        }
+      ],
+      "score": 0.55,
+      "rank": 172
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥，贵阳的标志性建筑 你来过没？[呲牙][呲牙]",
+      "trigger": "在完成发货通知和物流提醒后，销售主动开启新话题，试图将对话从交易环节转向非利益驱动的日常交流。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 28,
+      "conversation_id": "Sales_10025516_Customer_3712452",
+      "sales_id": 10025516,
+      "sales_name": "杜俊梅",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 28.0,
+      "sources": [
+        {
+          "sales_name": "杜俊梅",
+          "conversation_id": "Sales_10025516_Customer_3712452"
+        }
+      ],
+      "score": 0.53,
+      "rank": 173
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥，哈喽呀多谢你添加我[调皮]。看您这个时间通过，是刚忙完一阵吗？",
+      "trigger": "客户通过好友验证后，销售在初次打招呼时，除了提及赠品，可以尝试开启一个非利益驱动的日常话题，以建立初步情感连接。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 26,
+      "conversation_id": "Sales_10025516_Customer_3753995",
+      "sales_id": 10025516,
+      "sales_name": "杜俊梅",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 26.0,
+      "sources": [
+        {
+          "sales_name": "杜俊梅",
+          "conversation_id": "Sales_10025516_Customer_3753995"
+        }
+      ],
+      "score": 0.51,
+      "rank": 174
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "鲲哥，你看这是啥，是你的话敢不敢吃[让我看看]",
+      "trigger": "销售主动分享一张图片（推测为昆虫或特色食物），以好奇和轻松的口吻开启话题。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 25,
+      "conversation_id": "Sales_10029908_Customer_3716434",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716434"
+        }
+      ],
+      "score": 0.5,
+      "rank": 175
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "哈哈，哥还挺懂行[强] 我是不敢尝，是的看着就发毛[恐惧][恐惧] 我闺蜜云南的他们那边爱吃，她说这玩意儿外酥内嫩，还挺香的[偷笑][偷笑]",
+      "trigger": "承接上一话题，分享个人感受和闺蜜的地域饮食文化，延续关于特色食物的闲聊。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 25,
+      "conversation_id": "Sales_10029908_Customer_3716434",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716434"
+        }
+      ],
+      "score": 0.5,
+      "rank": 176
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "好漂亮的风景呀，这会儿要是在你车上就能看到美景了[让我看看][让我看看][让我看看]",
+      "trigger": "客户可能在朋友圈或聊天中分享了风景视频/图片，销售基于此展开赞美和向往式提问。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 25,
+      "conversation_id": "Sales_10029908_Customer_3716434",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716434"
+        }
+      ],
+      "score": 0.5,
+      "rank": 177
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "下次去到你们那边哥你一定要带我去看你发的这个视频这里，好漂亮呀，什么神仙地呀[鼓掌]",
+      "trigger": "延续对客户分享的风景地的兴趣，表达未来拜访的愿望，将话题引向客户本地的风土人情。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 25,
+      "conversation_id": "Sales_10029908_Customer_3716434",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716434"
+        }
+      ],
+      "score": 0.5,
+      "rank": 178
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "拍照一定很美",
+      "trigger": "进一步对风景地表示兴趣，提及拍照，贴近日常休闲活动。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 25,
+      "conversation_id": "Sales_10029908_Customer_3716434",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716434"
+        }
+      ],
+      "score": 0.5,
+      "rank": 179
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "客户主动分享：我这昨天下雪了。",
+      "trigger": "客户主动分享当地天气（下雪），销售未在给定对话中回复，但此话题由客户主动开启，属于高质量闲聊信号。",
+      "customer_response_type": "积极",
+      "engagement_score": "中",
+      "total_messages": 25,
+      "conversation_id": "Sales_10029908_Customer_3716434",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716434"
+        }
+      ],
+      "score": 0.5,
+      "rank": 180
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "我可忙啦，这段时间",
+      "trigger": "销售在客户发送表情符号后，主动分享个人状态",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 25,
+      "conversation_id": "Sales_10028254_Customer_3252274",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 2,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3252274"
+        },
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3252274"
+        }
+      ],
+      "score": 0.5,
+      "rank": 181
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥您好，我叫莫晶晶，感谢您添加我的微信，也很高兴认识您[呲牙]",
+      "trigger": "初次添加好友后，销售在自我介绍后尝试开启非业务话题",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 52,
+      "conversation_id": "Sales_10002895_Customer_3727438",
+      "sales_id": 10002895,
+      "sales_name": "莫晶晶",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 52.0,
+      "sources": [
+        {
+          "sales_name": "莫晶晶",
+          "conversation_id": "Sales_10002895_Customer_3727438"
+        }
+      ],
+      "score": 0.5,
+      "rank": 182
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "哈哈哈，随时欢迎哥哥过来哦[调皮]",
+      "trigger": "在客户简短回应后，销售尝试用轻松语气拉近距离",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 52,
+      "conversation_id": "Sales_10002895_Customer_3727438",
+      "sales_id": 10002895,
+      "sales_name": "莫晶晶",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 52.0,
+      "sources": [
+        {
+          "sales_name": "莫晶晶",
+          "conversation_id": "Sales_10002895_Customer_3727438"
+        }
+      ],
+      "score": 0.5,
+      "rank": 183
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "不客气，哥哥，喝的好了，到时候帮我们宣传一下就可以了[呲牙]",
+      "trigger": "销售在确认发货地址和单号后，主动开启闲聊，以拉近关系。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 55,
+      "conversation_id": "Sales_10027551_Customer_3716822",
+      "sales_id": 10027551,
+      "sales_name": "陈梦娇3",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 55.0,
+      "sources": [
+        {
+          "sales_name": "陈梦娇3",
+          "conversation_id": "Sales_10027551_Customer_3716822"
+        }
+      ],
+      "score": 0.5,
+      "rank": 184
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哈喽啊，哥[玫瑰]感谢你的添加[调皮]给你送一瓶纯粮酿造的酱香酒，口感好还不上头，能免费体验哦。要是觉得不错，记得帮我宣传宣传哈[握手]",
+      "trigger": "客户通过好友验证后，销售在完成首次交易信息传递（送酒、发货）后，尝试开启非交易话题。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 51,
+      "conversation_id": "Sales_10027551_Customer_3712272",
+      "sales_id": 10027551,
+      "sales_name": "陈梦娇3",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 51.0,
+      "sources": [
+        {
+          "sales_name": "陈梦娇3",
+          "conversation_id": "Sales_10027551_Customer_3712272"
+        }
+      ],
+      "score": 0.5,
+      "rank": 185
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "亲[愉快]， 73579425159881 这是中通快递的单号，酒已经发出在路上，大概三天左右就会到，收到一定拍照告诉我一声哈，确保哥收到[玫瑰]",
+      "trigger": "在告知发货单号后，销售尝试以关怀物流和确认收货为切入点，开启日常对话。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 51,
+      "conversation_id": "Sales_10027551_Customer_3712272",
+      "sales_id": 10027551,
+      "sales_name": "陈梦娇3",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 51.0,
+      "sources": [
+        {
+          "sales_name": "陈梦娇3",
+          "conversation_id": "Sales_10027551_Customer_3712272"
+        }
+      ],
+      "score": 0.5,
+      "rank": 186
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "情感共鸣",
+      "content": "确实，两个人情投意合比什么都金贵，可一旦踏进婚姻，天天围着锅碗瓢盆转，这份情意到底扛不扛得住磕碰，真说不准[调皮]",
+      "trigger": "客户简短回复“不重要”后，销售承接并深化话题，分享个人对婚姻现实的观察，试图引发共鸣。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 61,
+      "conversation_id": "Sales_10025516_Customer_3713978",
+      "sales_id": 10025516,
+      "sales_name": "杜俊梅",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 61.0,
+      "sources": [
+        {
+          "sales_name": "杜俊梅",
+          "conversation_id": "Sales_10025516_Customer_3713978"
+        }
+      ],
+      "score": 0.5,
+      "rank": 187
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥，你好啊 感谢信任添加我 这瓶酱香酒挺不错，好喝不上头，免费送你尝尝 方便寄哪里接收？",
+      "trigger": "首次添加好友后，销售在发送产品赠送信息后，立即尝试开启一个关于客户所在地的轻松话题，以建立初步联系。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 25,
+      "conversation_id": "Sales_10025516_Customer_3722444",
+      "sales_id": 10025516,
+      "sales_name": "杜俊梅",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 25.0,
+      "sources": [
+        {
+          "sales_name": "杜俊梅",
+          "conversation_id": "Sales_10025516_Customer_3722444"
+        }
+      ],
+      "score": 0.5,
+      "rank": 188
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "喝的好好，记得一定帮我们做一下口碑宣传",
+      "trigger": "销售在完成发货信息确认和快递单号通知后，没有直接结束对话，而是尝试开启一个关于产品使用体验的后续话题。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 159,
+      "conversation_id": "Sales_10022717_Customer_3714643",
+      "sales_id": 10022717,
+      "sales_name": "吴慧",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 159.0,
+      "sources": [
+        {
+          "sales_name": "吴慧",
+          "conversation_id": "Sales_10022717_Customer_3714643"
+        }
+      ],
+      "score": 0.5,
+      "rank": 189
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "有缘相识，非常高兴认识您",
+      "trigger": "客户通过好友验证后，销售在发送地址请求前，先进行初步寒暄。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 159,
+      "conversation_id": "Sales_10022717_Customer_3714643",
+      "sales_id": 10022717,
+      "sales_name": "吴慧",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 159.0,
+      "sources": [
+        {
+          "sales_name": "吴慧",
+          "conversation_id": "Sales_10022717_Customer_3714643"
+        }
+      ],
+      "score": 0.5,
+      "rank": 190
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "销售未在本段对话中开启非利益驱动的闲聊话题。对话内容主要围绕地址确认、发货通知等交易环节。",
+      "trigger": "初次加好友，销售在确认地址后，客户回复“好的，妹子”，语气亲切。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 51,
+      "conversation_id": "Sales_10022717_Customer_3718029",
+      "sales_id": 10022717,
+      "sales_name": "吴慧",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 51.0,
+      "sources": [
+        {
+          "sales_name": "吴慧",
+          "conversation_id": "Sales_10022717_Customer_3718029"
+        }
+      ],
+      "score": 0.5,
+      "rank": 191
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "怕错你收不到，你得怨小妹我啦[调皮]",
+      "trigger": "客户确认地址和姓氏后，销售主动开启闲聊",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 24,
+      "conversation_id": "Sales_10028254_Customer_3724901",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 24.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3724901"
+        }
+      ],
+      "score": 0.49,
+      "rank": 192
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥哥吃饭了吃饭了，今天吃豆花面[调皮][调皮]",
+      "trigger": "在完成地址确认和发货安排后，销售主动开启新话题，以午餐时间为切入点。",
+      "customer_response_type": "中立",
+      "engagement_score": "中",
+      "total_messages": 19,
+      "conversation_id": "Sales_10029908_Customer_3722520",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 2,
+      "avg_engagement_score": 0.5,
+      "avg_total_messages": 18.5,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3722520"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3723124"
+        }
+      ],
+      "score": 0.435,
+      "rank": 193
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "这个是妹子的名片，我是这边的客服经理蓉蓉，很高兴认识你，仇哥",
+      "trigger": "销售在自我介绍后，尝试开启非交易性对话，建立初步联系。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 35,
+      "conversation_id": "Sales_10028254_Customer_3715750",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 35.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3715750"
+        }
+      ],
+      "score": 0.35,
+      "rank": 194
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "你们那边现在冷不",
+      "trigger": "销售在介绍酒厂和发货信息后，主动开启新话题",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 30,
+      "conversation_id": "Sales_10028254_Customer_3718635",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 30.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3718635"
+        }
+      ],
+      "score": 0.3,
+      "rank": 195
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "李哥，你开啦5家酒店呀[调皮] 这么豪气的大老板",
+      "trigger": "客户回复“顺利”后，销售尝试开启关于客户个人生活的话题",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 30,
+      "conversation_id": "Sales_10028254_Customer_3718635",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 30.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3718635"
+        }
+      ],
+      "score": 0.3,
+      "rank": 196
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "你爸妈开的嘛[调皮]",
+      "trigger": "销售猜测客户酒店业务的家庭背景",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 30,
+      "conversation_id": "Sales_10028254_Customer_3718635",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 30.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3718635"
+        }
+      ],
+      "score": 0.3,
+      "rank": 197
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "生活关怀",
+      "content": "祝你有个好梦[玫瑰]",
+      "trigger": "销售在结束对话前表达关心",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 30,
+      "conversation_id": "Sales_10028254_Customer_3718635",
+      "sales_id": 10028254,
+      "sales_name": "陈蓉",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 30.0,
+      "sources": [
+        {
+          "sales_name": "陈蓉",
+          "conversation_id": "Sales_10028254_Customer_3718635"
+        }
+      ],
+      "score": 0.3,
+      "rank": 198
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "哥，哈喽呀多谢你添加[调皮]",
+      "trigger": "客户通过好友验证后，销售在发送完产品赠送信息后，尝试开启对话",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 28,
+      "conversation_id": "Sales_10026152_Customer_3757651",
+      "sales_id": 10026152,
+      "sales_name": "郑周攀",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 28.0,
+      "sources": [
+        {
+          "sales_name": "郑周攀",
+          "conversation_id": "Sales_10026152_Customer_3757651"
+        }
+      ],
+      "score": 0.28,
+      "rank": 199
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "好的哥，单号出来了我发给你[玫瑰]",
+      "trigger": "客户通过好友验证后，销售在发送完赠品信息和地址确认后，客户仅回复“ok”，对话出现短暂空白。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 24,
+      "conversation_id": "Sales_10026152_Customer_3746775",
+      "sales_id": 10026152,
+      "sales_name": "郑周攀",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 24.0,
+      "sources": [
+        {
+          "sales_name": "郑周攀",
+          "conversation_id": "Sales_10026152_Customer_3746775"
+        }
+      ],
+      "score": 0.24,
+      "rank": 200
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "兴趣爱好",
+      "content": "哥哥平常喝不喝酱香型白酒呀[调皮]",
+      "trigger": "在确认发货安排后，销售尝试开启关于产品偏好的话题。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 22,
+      "conversation_id": "Sales_10029908_Customer_3716642",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 2,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 22.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716642"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3714249"
+        }
+      ],
+      "score": 0.22,
+      "rank": 201
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "超哥，你看这是啥，是你的话敢不敢吃[让我看看]",
+      "trigger": "在客户未回复上一个话题后，销售尝试用一张图片（推测为食物或新奇事物）开启轻松话题。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 22,
+      "conversation_id": "Sales_10029908_Customer_3716642",
+      "sales_id": 10029908,
+      "sales_name": "秦敬英",
+      "usage_count": 2,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 22.0,
+      "sources": [
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3716642"
+        },
+        {
+          "sales_name": "秦敬英",
+          "conversation_id": "Sales_10029908_Customer_3714249"
+        }
+      ],
+      "score": 0.22,
+      "rank": 202
+    },
+    {
+      "task_type": "farming",
+      "topic_category": "日常闲聊",
+      "content": "销售未直接回应此称呼或开启闲聊，而是直接进入地址确认环节。",
+      "trigger": "客户主动以“子璇妹”称呼销售，显示出友好且非正式的社交信号。",
+      "customer_response_type": "中立",
+      "engagement_score": "低",
+      "total_messages": 17,
+      "conversation_id": "Sales_10019959_Customer_3724127",
+      "sales_id": 10019959,
+      "sales_name": "张研2",
+      "usage_count": 1,
+      "avg_engagement_score": 0.0,
+      "avg_total_messages": 17.0,
+      "sources": [
+        {
+          "sales_name": "张研2",
+          "conversation_id": "Sales_10019959_Customer_3724127"
+        }
+      ],
+      "score": 0.17,
+      "rank": 203
+    }
+  ],
+  "sales_summaries": [
+    {
+      "sales_info": {
+        "sales_id": 10026891,
+        "sales_name": "蔡莉",
+        "emp_number": 36066,
+        "department": "慈利县一凡商贸1部",
+        "work_days": 0
+      },
+      "overall_analysis": {
+        "overall_rating": "销售具备较强的客户互动与情感维系能力，能够通过轻松、生活化的对话建立高频互动，但在话题引导与边界把控上存在明显风险，整体风格偏向非正式、情感化维系，缺乏明确的业务导向。",
+        "communication_style": [
+          "生活化闲聊切入",
+          "情感互动为主、业务话题缺失",
+          "高频使用表情符号调节气氛",
+          "话题承接灵活但缺乏结构性引导"
+        ],
+        "core_strengths": [
+          "快速建立轻松对话氛围，降低客户戒备心",
+          "通过日常话题（如吃饭、天气、生活状态）自然开启互动",
+          "使用昵称（如“华哥”）和个性化表达（如“丽丽的世界”）增强亲近感",
+          "对客户情感需求（如陪伴、调侃）有较强回应能力，维持对话热度"
+        ],
+        "signature_scripts": [
+          "生活问候（吃饭、天气、作息）",
+          "个人状态分享（胖瘦、娱乐、家庭）",
+          "情感调侃（想念、玩笑、婚姻话题）",
+          "地域与文化差异（广东vs湖南生活习惯）"
+        ],
+        "improvement_suggestions": [
+          "需设定明确的对话边界，避免过度情感化或暧昧话题引发客户误解或合规风险",
+          "应逐步引入业务相关话题（如产品、需求、服务），避免长时间停留在无效闲聊",
+          "可加强话题引导技巧，将生活话题自然过渡至业务场景，提升维系效率",
+          "建议增加对客户背景与需求的挖掘，为后续转化铺垫基础"
+        ]
+      },
+      "conversation_count": 8
+    },
+    {
+      "sales_info": {
+        "sales_id": 10029908,
+        "sales_name": "秦敬英",
+        "emp_number": 39140,
+        "department": "乌当1部",
+        "work_days": 186
+      },
+      "overall_analysis": {
+        "overall_rating": "该销售具备较强的客户维系潜力，风格亲切、主动且富有生活气息。通过免费赠品快速破冰，并利用地域文化、生活话题持续互动，能有效建立初步情感链接。但对话节奏较密集，话题转换略显生硬，对客户需求的深度挖掘和个性化回应有待加强。",
+        "communication_style": [
+          "亲切主动型：频繁使用'哥'、'妹妹'等称呼拉近距离，配合表情符号营造轻松氛围",
+          "话题引导型：主动开启多个话题（天气、美食、风景、工作生活），推动对话延续"
+        ],
+        "core_strengths": [
+          "以'免费赠酒'为钩子快速建立联系，降低客户防备心",
+          "利用'发货确认'、'品酒技巧分享'等承诺制造后续互动预期",
+          "通过分享地域特色（牛瘪火锅、苗寨服饰）和个人生活（妹妹、闺蜜）增强真实感和亲和力"
+        ],
+        "signature_scripts": [
+          "贵州特色美食（牛瘪火锅）作为趣味性话题试探",
+          "地域天气对比引发生活共鸣",
+          "少数民族文化/旅游景点分享展示风土人情"
+        ],
+        "improvement_suggestions": [
+          "减少同一时段密集发送多条消息的频率，给予客户更多回应空间",
+          "在话题转换时增加过渡，避免从物流信息直接跳转到美食等突兀转折",
+          "更注重倾听客户透露的个人信息（如职业、家庭），并以此展开个性化关怀，而非过度依赖标准化话题模板"
+        ]
+      },
+      "conversation_count": 10
+    },
+    {
+      "sales_info": {
+        "sales_id": 10020172,
+        "sales_name": "邓小倩",
+        "emp_number": 29326,
+        "department": "四川成都一区2部",
+        "work_days": 1049
+      },
+      "overall_analysis": {
+        "overall_rating": "邓小倩具备优秀的客户维系能力，其风格亲切、主动且富有同理心。她能够通过标准化的服务流程建立初步信任，并巧妙运用生活化话题延伸互动，将一次性的交易接触转化为持续的情感链接。对话中客户回复积极（多数对话客户回复数高于销售），且后续互动消息数（53-128条）显著高于初始对话，证明其话题开启与承接策略有效激发了客户的持续交流意愿。",
+        "communication_style": [
+          "亲切家常式沟通（使用‘哥’、‘亲’等称呼，搭配表情符号）",
+          "服务导向型互动（主动同步物流信息，强调‘确保收到’）",
+          "话题延伸型对话（从物流自然过渡到饮食、旅游等生活话题）"
+        ],
+        "core_strengths": [
+          "高效建立初步信任：首句直奔主题（索要地址），清晰说明‘免费赠送’与‘无需费用’，快速降低客户防备心理。",
+          "标准化中植入个性化：物流通知话术固定，但会灵活插入客户姓氏、地域信息，并在后续用‘地域美食/旅游’话题进行个性化延展。",
+          "情感链接自然：通过分享自身生活（同事生日吃火锅）、询问客户地域特色（‘你们那边有什么好吃的’）、表达对客户家乡的好奇（‘特别想来看看’），拉近心理距离。",
+          "话术引发开放回复：使用开放式提问（‘有什么好吃的’、‘能不能吃辣’、‘好玩的推荐’），而非封闭式问答，更容易激发客户分享欲。"
+        ],
+        "signature_scripts": [
+          "地域美食探索（‘你们那边有什么好吃的’）",
+          "旅游文化交流（邀请来四川玩，询问客户家乡景点）",
+          "日常生活分享（分享自己吃火锅、同事生日等场景）"
+        ],
+        "improvement_suggestions": [
+          "话题可更多样化：目前‘美食/旅游’话题复用率高，可针对不同客户背景（如对话中提及的‘摄影公司’、‘电器公司’）挖掘更多元的工作或兴趣切入点。",
+          "可增加价值信息传递：在建立情感链接后，可适时、自然地融入更多产品知识、酒文化或限时优惠等信息，为后续转化做更顺畅的铺垫。",
+          "对话节奏可优化：部分对话中销售连续提问较多，可适当根据客户回复的详细程度调整提问频率，更注重倾听与共鸣。"
+        ]
+      },
+      "conversation_count": 9
+    },
+    {
+      "sales_info": {
+        "sales_id": 10030176,
+        "sales_name": "毛雪灵1",
+        "emp_number": 39420,
+        "department": "四川成都一区1部",
+        "work_days": 167
+      },
+      "overall_analysis": {
+        "overall_rating": "该销售具备较强的客户维系潜力，风格亲切主动，能快速建立初步信任并推动流程。但对话模式较为标准化，情感链接的深度和个性化互动有待加强，属于高执行效率但深度维系能力尚在发展中的类型。",
+        "communication_style": [
+          "亲切主动型",
+          "流程驱动型"
+        ],
+        "core_strengths": [
+          "1. 快速破冰并引导行动：在添加好友后极短时间内完成自我介绍、索取地址、发出邀请，流程紧凑高效。",
+          "2. 使用地域文化和生活化话题建立浅层情感链接：通过“邀请来成都吃火锅、当导游”的话术，将商业关系延伸至生活场景，增加亲和力。",
+          "3. 服务跟进及时：发货后主动提供单号并叮嘱收货确认，体现责任感和服务闭环意识。",
+          "4. 使用表情符号和昵称（哥、瑶瑶）软化沟通氛围，营造轻松感。"
+        ],
+        "signature_scripts": [
+          "1. 地域文化邀请：'我是四川成都的，有时间来成都玩，我请你吃火锅，给你当导游'（在10个对话中出现9次）。",
+          "2. 免费赠品促成：直接索取地址安排发货，降低客户决策门槛。",
+          "3. 发货跟进服务：提供单号并明确要求'收到拍照告诉我'，创造二次互动机会。"
+        ],
+        "improvement_suggestions": [
+          "1. 话题深度不足：'火锅邀请'话术重复性高，缺乏对客户个人背景（如行业、地域饮食偏好）的挖掘和针对性延伸，导致互动易停留在表面。建议在获得地址后，简单提及当地特色或询问客户喜好，使话题更个性化。",
+          "2. 情感链接偏单向：对话以销售推动为主，对客户主动提供的信息（如客户提及'清真菜'、'经常喝的酒品牌'）未能充分承接和展开。应加强倾听和追问，将话题主导权部分让渡给客户，深化关系。",
+          "3. 风险应对话术可优化：面对客户疑虑（如'都是套路'、'要不要到付'）时，回应稍显简略。可准备更细致、安抚性的解释话术，增强信任感。",
+          "4. 可增加非业务话题的持续性：在发货后，可基于已聊到的地域、饮食话题进行间歇性轻互动（如分享成都美食图片、问候节日），而非仅等待收货确认，以提升长期互动量。"
+        ]
+      },
+      "conversation_count": 10
+    },
+    {
+      "sales_info": {
+        "sales_id": 10019959,
+        "sales_name": "张研2",
+        "emp_number": 29131,
+        "department": "四川成都一区2部",
+        "work_days": 1123
+      },
+      "overall_analysis": {
+        "overall_rating": "该销售具备较强的客户维系能力，擅长通过生活化、情感化的互动建立深度信任关系，尤其在长期客户（如客户3680663）中展现出高黏性的互动模式。但在新客户快速破冰和话题引导上略显单薄，存在依赖客户主动开启话题的情况。",
+        "communication_style": [
+          "情感倾诉型",
+          "生活场景切入型",
+          "弱化销售感的陪伴式互动"
+        ],
+        "core_strengths": [
+          "以个人生活事件（如工作压力、接待任务）引发共鸣，降低客户防备",
+          "使用'哥哥/妹妹'等亲昵称呼强化情感链接，营造家人式信任",
+          "通过分享脆弱感（如紧张、烦恼）激发客户保护欲与参与感",
+          "及时回应客户关怀（如安全、健康），形成双向情感流动"
+        ],
+        "signature_scripts": [
+          "工作日常与压力倾诉",
+          "个人生活琐事求助（如着装建议）",
+          "公司利好消息的分享式植入",
+          "对客户状态的关怀式询问（如饮酒、吃饭）"
+        ],
+        "improvement_suggestions": [
+          "新客户破冰时可增加开放式提问，减少单向信息确认",
+          "在植入产品信息时，可更自然衔接客户兴趣点，避免突兀",
+          "可适当引导客户分享更多个人近况，平衡倾诉与倾听比例",
+          "对于低互动客户，需设计更具吸引力的钩子话题启动对话"
+        ]
+      },
+      "conversation_count": 2
+    },
+    {
+      "sales_info": {
+        "sales_id": 10028254,
+        "sales_name": "陈蓉",
+        "emp_number": 37447,
+        "department": "天府三区1部",
+        "work_days": 281
+      },
+      "overall_analysis": {
+        "overall_rating": "销售陈蓉具备较强的客户维系潜力，风格亲切自然，善于通过生活化话题拉近距离，但在话题深度与持续性引导上存在提升空间。整体互动以情感铺垫为主，配合标准化服务流程，能建立初步信任，但部分对话存在单向输出较多、话题跳跃的问题。",
+        "communication_style": [
+          "生活化闲聊切入",
+          "高频使用表情符号（如[调皮][玫瑰]）营造轻松感",
+          "以‘哥/妹’称呼拉近关系",
+          "主动分享个人细节（如小名、工作状态）降低距离感"
+        ],
+        "core_strengths": [
+          "1. 情感链接建立迅速：通过分享个人生活（如‘昨晚跟我妈聊天’）、关心客户日常（工作、吃饭）快速破冰。",
+          "2. 服务跟进及时：发货后主动提供单号并强调‘收到拍照告知’，体现责任心。",
+          "3. 身份塑造清晰：反复说明‘客服经理蓉蓉’身份，并邀请客户备注姓名，强化个人印象。",
+          "4. 话题开放性较强：常以问句结尾（如‘今天工作量大不’‘你们那边冷不’），给予客户回复空间。"
+        ],
+        "signature_scripts": [
+          "1. 日常生活关怀：询问工作强度、吃饭情况、天气等。",
+          "2. 个人身份强化：主动告知姓名、小名，要求客户备注。",
+          "3. 产品体验引导：邀请客户收到货后反馈口感，并暗示‘喝好帮忙宣传’。",
+          "4. 间接业务推广：提及直播、朋友圈内容，引导客户关注业务动态。"
+        ],
+        "improvement_suggestions": [
+          "1. 话题承接可更紧密：部分对话中话题切换较突兀（如从吃饭突然跳至工作），可尝试基于客户回复自然延伸。",
+          "2. 减少单向信息轰炸：在客户回复简短时，避免连续多条消息输出（如对话5中连续发送酒厂介绍），可先通过提问激发互动。",
+          "3. 深化情感链接点：除日常寒暄外，可挖掘客户职业、家庭等更深层话题（如客户提及‘开酒店’时可深入探讨）。",
+          "4. 增加价值型互动：在维系中穿插酒类知识、行业资讯等增值内容，提升专业信任感。"
+        ]
+      },
+      "conversation_count": 8
+    },
+    {
+      "sales_info": {
+        "sales_id": 10002895,
+        "sales_name": "莫晶晶",
+        "emp_number": 12470,
+        "department": "贵阳云岩4部",
+        "work_days": 2259
+      },
+      "overall_analysis": {
+        "overall_rating": "销售莫晶晶具备基础的客户维系意识，能够完成标准化的服务流程，但在深度互动和情感链接建立上较为薄弱，整体维系风格偏向事务型、被动响应型，缺乏主动引导和个性化互动。",
+        "communication_style": [
+          "标准化开场",
+          "事务性跟进",
+          "被动响应式互动",
+          "简洁指令型沟通"
+        ],
+        "core_strengths": [
+          "流程执行规范：能快速确认地址、发送单号、告知注意事项",
+          "信息传递清晰：物流和产品信息交代明确",
+          "使用礼貌用语和表情符号维持基础友好氛围"
+        ],
+        "signature_scripts": [
+          "地址确认与物流跟进",
+          "酒品寄送与收货提醒",
+          "请求客户帮忙宣传"
+        ],
+        "improvement_suggestions": [
+          "增加个性化开场：避免模板化问候，可结合客户背景或历史互动开启话题",
+          "主动建立情感链接：在发货前后可询问客户喜好、饮酒场景或过往体验，增加非事务性对话",
+          "设计开放式问题：例如‘您平时喜欢什么口感的酒？’或‘这次酒是准备什么时候喝呀？’，以激发客户持续回复",
+          "加强后续互动：在客户收货后主动跟进品饮感受，形成服务闭环并挖掘长期需求"
+        ]
+      },
+      "conversation_count": 3
+    },
+    {
+      "sales_info": {
+        "sales_id": 10027551,
+        "sales_name": "陈梦娇3",
+        "emp_number": 36710,
+        "department": "贵阳云岩6部",
+        "work_days": 310
+      },
+      "overall_analysis": {
+        "overall_rating": "该销售具备基础的客户维系意识，能够完成标准化的服务流程，但在情感链接建立和话题延伸方面较为薄弱，整体互动以单向信息传递为主，客户回复多为被动应答，深层互动能力有待提升。",
+        "communication_style": [
+          "高效直接型",
+          "流程导向型"
+        ],
+        "core_strengths": [
+          "1. 流程执行清晰：能快速确认地址、发送单号、跟进物流，确保服务闭环；2. 主动提供价值：明确赠送产品信息，强调'免费体验'，降低客户决策压力；3. 使用亲和称呼：如'哥''亲'搭配表情符号，软化沟通语气。"
+        ],
+        "signature_scripts": [
+          "1. 产品价值说明：强调酒的品质（窖藏年份、纯粮酿造、口感不上头）；2. 物流跟进：主动提供单号并预估送达时间；3. 口碑请求：以'喝得好帮宣传'作为轻量级互动延续点。"
+        ],
+        "improvement_suggestions": [
+          "1. 增强话题开启的互动性：首条消息可增加开放式提问（如'平时喜欢喝什么香型的酒？'），而非直接陈述产品；2. 深化情感链接：在发送单号后可询问客户偏好场景（如'这酒适合聚会还是自饮？'），激发客户分享意愿；3. 优化延续话术：将'收到拍照告诉我'调整为更自然的请求（如'期待您收到后的反馈，看看合不合口味~'），减少指令感。"
+        ]
+      },
+      "conversation_count": 3
+    },
+    {
+      "sales_info": {
+        "sales_id": 10030723,
+        "sales_name": "林明真1",
+        "emp_number": 39990,
+        "department": "广州1部",
+        "work_days": 136
+      },
+      "overall_analysis": {
+        "overall_rating": "销售林明真具备出色的客户维系能力，其互动风格自然、生活化，能够快速建立情感链接。她善于将销售身份弱化，以朋友姿态进行日常交流，从而获得客户的高互动与信任。对话中客户主动开启话题、表达关心的比例很高，说明情感维系非常成功。",
+        "communication_style": [
+          "生活化朋友式交流",
+          "弱销售感、强共情互动",
+          "节奏松弛、适时回应"
+        ],
+        "core_strengths": [
+          "1. 善于从生活场景切入（运动、作息、租房、工作通勤），快速拉近距离；2. 能承接客户话题并自然延伸，如从“跑步”谈到“养生”、“作息”；3. 通过自我暴露（如加班、租房、运动细节）激发客户分享与关心；4. 使用轻松语气与表情符号（如[破涕为笑][偷笑][握手]）营造亲切感。"
+        ],
+        "signature_scripts": [
+          "运动健康（跑步、锻炼）",
+          "作息与养生",
+          "工作日常（加班、通勤）",
+          "生活成本（租房、房价）",
+          "饮食与休闲（午休、吃饭）"
+        ],
+        "improvement_suggestions": [
+          "1. 在部分对话中销售回应略显滞后（如客户连续发送多条后才回复），可适当提升响应及时性；2. 可逐步在生活话题中自然植入产品相关场景（如品酒习惯、聚会用酒），为转化做铺垫；3. 对明确询问产品意向的客户（如“说说你的想法和后续”），可更直接地提供专业信息，平衡情感与专业度。"
+        ]
+      },
+      "conversation_count": 7
+    },
+    {
+      "sales_info": {
+        "sales_id": 10026152,
+        "sales_name": "郑周攀",
+        "emp_number": 35305,
+        "department": "重庆微信运营1部",
+        "work_days": 459
+      },
+      "overall_analysis": {
+        "overall_rating": "该销售具备较强的客户维系意识，风格亲切、主动且流程化，能通过赠品策略快速破冰并引导互动，但在深度情感链接和个性化沟通上仍有提升空间。",
+        "communication_style": [
+          "亲切主动型：使用‘哥’、‘妹妹’等拟亲缘称呼，配合表情符号营造轻松氛围",
+          "流程驱动型：对话结构清晰，从赠品介绍、地址确认到物流跟进形成标准化动线"
+        ],
+        "core_strengths": [
+          "以免费赠品（酒、当归）作为话题开启钩子，降低客户防备心理",
+          "通过‘收到后告知’‘分享品酒技巧’等话术制造持续互动预期，延长沟通链条",
+          "注重细节确认（地址核对、物流提醒）展现专业性与责任感"
+        ],
+        "signature_scripts": [
+          "纯粮酱香酒免费尝鲜：强调‘绵柔不上头’‘老调酒师技巧’等价值点",
+          "节气关怀与特产赠送：如降温送当归，链接地域文化与家庭故事",
+          "物流进度同步：主动提供单号并提醒注意事项，增强信任感"
+        ],
+        "improvement_suggestions": [
+          "可增加个性化提问（如‘平时喜欢喝什么香型的酒？’）以深化客户画像",
+          "在非物流节点可尝试更多生活话题延伸（如节日问候、兴趣探讨），避免互动仅围绕赠品",
+          "可适当减少高频次流程化话术重复，避免给客户机械感"
+        ]
+      },
+      "conversation_count": 8
+    },
+    {
+      "sales_info": {
+        "sales_id": 10023164,
+        "sales_name": "管朝容",
+        "emp_number": 32266,
+        "department": "鹏城3部",
+        "work_days": 789
+      },
+      "overall_analysis": {
+        "overall_rating": "该销售具备较强的客户互动启动能力与情感链接意识，能通过免费赠品快速破冰并获取客户信息，后续能主动延伸话题建立个人化连接。但对话节奏控制、话题承接的自然度及回复及时性有待提升，部分互动略显单薄或突兀。",
+        "communication_style": [
+          "主动赠品引导型破冰",
+          "生活化场景延伸互动",
+          "重复话术快速推进",
+          "使用表情符号增强亲和力"
+        ],
+        "core_strengths": [
+          "以免费赠品（酱香酒）作为钩子，有效降低客户防备并获取地址信息",
+          "在服务跟进后主动开启非业务话题（如海边生活、品酒技巧），尝试建立情感链接",
+          "使用“哥”“妹妹”等亲昵称呼及[握手][呲牙]等表情，营造轻松熟人氛围"
+        ],
+        "signature_scripts": [
+          "免费酱香酒赠品尝鲜",
+          "收货后分享品酒技巧",
+          "个人生活场景分享（如海边梦想、旅行）",
+          "邀请客户帮忙“吆喝”进行转介绍铺垫"
+        ],
+        "improvement_suggestions": [
+          "避免同一话术短时间内重复发送（如对话2中连续多条相似内容），易显机械",
+          "在客户主动开启话题时（如对话4），应更充分承接并展开对话，而非简单回复表情",
+          "注意回复时效性（如对话3中客户提问后间隔较久才回应），及时回应可提升信任感",
+          "情感话题延伸需更自然贴合上下文，避免突兀切换（如对话2中突然插入海边夜景话题）"
+        ]
+      },
+      "conversation_count": 4
+    },
+    {
+      "sales_info": {
+        "sales_id": 10025516,
+        "sales_name": "杜俊梅",
+        "emp_number": 34675,
+        "department": "乌当1部",
+        "work_days": 506
+      },
+      "overall_analysis": {
+        "overall_rating": "该销售具备较强的客户维系潜力，通过标准化的开场与跟进流程，结合情感化话题延伸，成功建立了初步互动基础。风格亲切主动，但话题深度与个性化尚有提升空间，整体属于高效执行型维系风格。",
+        "communication_style": [
+          "亲切主动型",
+          "流程引导型"
+        ],
+        "core_strengths": [
+          "以免费赠品快速破冰，降低客户防备心理",
+          "通过‘分享品酒技巧’等承诺制造后续联系点",
+          "使用生活化话题（如情感问题）尝试建立非业务链接",
+          "及时反馈物流信息，体现服务细致度"
+        ],
+        "signature_scripts": [
+          "免费酱香酒赠品体验",
+          "品酒技巧分享预告",
+          "情感类生活话题（如门当户对讨论）",
+          "地域文化互动（如贵阳地标提问）"
+        ],
+        "improvement_suggestions": [
+          "可增加对客户背景的个性化提问，避免话题模板化",
+          "情感话题后可自然衔接至产品场景（如‘喝酒时聊家常’），强化业务关联",
+          "在客户回复简短时，可采用选择题或场景假设提升互动深度"
+        ]
+      },
+      "conversation_count": 8
+    },
+    {
+      "sales_info": {
+        "sales_id": 10022717,
+        "sales_name": "吴慧",
+        "emp_number": 31822,
+        "department": "天府二区1部",
+        "work_days": 833
+      },
+      "overall_analysis": {
+        "overall_rating": "销售吴慧的客户维系风格偏向高效、直接、以执行为导向，情感链接较弱但服务跟进及时，属于任务驱动型维系。在初次接触中能快速推进事务，但话题深度和个性化互动不足，依赖标准流程化沟通。",
+        "communication_style": [
+          "高效直接型",
+          "流程标准化",
+          "服务跟进型"
+        ],
+        "core_strengths": [
+          "快速切入正题，减少客户等待时间",
+          "关键节点主动反馈（如发货、单号通知）",
+          "使用亲切称呼（哥、亲）拉近距离",
+          "明确指令引导客户行动（如收货拍照）"
+        ],
+        "signature_scripts": [
+          "发货地址确认",
+          "快递单号通知与物流跟踪",
+          "收货确认提醒",
+          "口碑传播请求"
+        ],
+        "improvement_suggestions": [
+          "增加个性化开场白或寒暄，建立情感链接",
+          "在发货后主动询问客户偏好或使用场景，延伸话题",
+          "减少模板化话术，增加开放式提问以激发客户回复",
+          "在请求口碑宣传时提供更具体的激励或互动契机"
+        ]
+      },
+      "conversation_count": 3
+    },
+    {
+      "sales_info": {
+        "sales_id": 10024085,
+        "sales_name": "罗秋萍",
+        "emp_number": 33184,
+        "department": "重庆巴国城2部",
+        "work_days": 643
+      },
+      "overall_analysis": {
+        "overall_rating": "销售罗秋萍具备较强的客户维系能力，能够快速建立信任并推动互动，风格亲切、灵活且高效。她善于利用地域特色（如‘辣妹子’）和个人形象拉近距离，对话节奏把控较好，能自然承接客户话题并引导至业务完成。但在部分对话中，对客户隐私疑问的回应稍显回避，情感链接的深度和后续话题延伸可进一步加强。",
+        "communication_style": [
+          "亲切接地气，善用地域标签（如‘辣妹子’）和表情符号增强亲和力",
+          "高效直接，快速切入业务主题（如地址确认、发货跟进），同时穿插轻松话题调节氛围"
+        ],
+        "core_strengths": [
+          "快速建立信任：通过免费包邮承诺、即时发货反馈打消客户顾虑，用‘哥’‘妹妹’等称呼营造熟人感",
+          "灵活承接话题：能巧妙回应客户调侃（如年龄、外貌话题），将对话导向积极方向（如‘男人越老越有味道’），保持互动开放性"
+        ],
+        "signature_scripts": [
+          "以‘地址确认’为切入点，自然开启物流与产品赠送话题",
+          "利用‘酒’作为媒介延伸至生活话题（如年龄、品味、职业），引发客户共鸣与自我表达"
+        ],
+        "improvement_suggestions": [
+          "可增加对客户隐私顾虑的主动回应（如解释信息来源），增强安全感",
+          "在发货通知后，可预设更多开放性话题（如品酒体验、地域文化讨论），促进后续持续互动"
+        ]
+      },
+      "conversation_count": 4
+    }
+  ],
+  "task_type": "farming"
+}

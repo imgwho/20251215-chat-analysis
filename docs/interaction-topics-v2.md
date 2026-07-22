@@ -19,8 +19,8 @@
 
 ## 输出
 
-- `output_202511/interaction_sessions_v2.json`：120 个高互动候选片段。
-- `output_202511/topics_interaction_v2.json`：Dashboard 使用的结构化聊点。
-- `output_202511/topics_interaction_v2.md`：便于人工审阅的聊点报告。
+- `output_202511/v2/interaction_sessions.json`：120 个高互动候选片段。
+- `output_202511/v2/topics.json`：Dashboard 使用的结构化聊点。
+- `output_202511/v2/topics.md`：便于人工审阅的聊点报告。
 
 互动分不是成交分，也不应解释为因果效果。

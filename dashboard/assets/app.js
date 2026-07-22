@@ -4,7 +4,7 @@ const esc=s=>String(s??'').replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const riskLabel={low:'低风险',medium:'中风险',high:'高风险'};
 async function load(){
   try{
-    const data=await fetch('output_202511/topics_interaction_v2.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
+    const data=await fetch('output_202511/v2/topics.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
     state.topics=data.topics||[];
     $('#candidateCount').textContent=data.session_candidate_count??data.candidate_count??'—';
     $('#topicCount').textContent=data.topic_count??state.topics.length;

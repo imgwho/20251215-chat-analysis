@@ -16,6 +16,15 @@ analysis:
 #hunting 或 "farming"
 active_task: "farming" 
 
+interaction_pipeline:
+  session_gap_hours: 6
+  candidate_limit: 120
+  ai_candidate_limit: 80
+  batch_size: 8
+  max_per_topic: 2
+  max_per_category: 8
+  excluded_direct: [2, 3]
+
 tasks:
   hunting:
     top_sales_count: 15                   # 选取Top N销售
