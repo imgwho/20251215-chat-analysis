@@ -1,242 +1,225 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""基于真实高互动 Session 的聊点提炼器（v2）。
 
+AI 只负责分类、提炼和轻度整理；互动效果完全来自消息表的客观指标。
+"""
+
+import argparse
 import json
-import logging
+import os
 import time
+from collections import defaultdict
+from datetime import datetime
+from typing import Any, Dict, Iterable, List
+
 import requests
 import yaml
-from typing import Dict, List, Any
-from tqdm import tqdm
 
-# 配置
-INPUT_FILE = 'output_202511/script_library_farming.json'
-OUTPUT_FILE = 'output_202511/final_topics_ai.md'
-CONFIG_FILE = 'config.yaml'
+DEFAULT_INPUT = "output_202511/interaction_sessions_v2.json"
+DEFAULT_JSON_OUTPUT = "output_202511/topics_interaction_v2.json"
+DEFAULT_MD_OUTPUT = "output_202511/topics_interaction_v2.md"
+CONFIG_FILE = "config.yaml"
 
-BLOCKLIST = [
-    '送', '免费', '发货', '地址', '单号', '钱', '买', '卖', '定金', '转账', 
-    '品鉴', '快递', '收货', '核对', '电话', '链接', '下单', '库存', '活动'
-]
+CATEGORIES = ["家庭生活", "工作事业", "健康习惯", "饮食生活", "地域天气", "兴趣爱好", "节日时令", "人生经历"]
+TRANSACTION_TERMS = ["转账", "定金", "下单", "购买", "原始股", "借钱", "信用卡", "付款", "价格", "发货", "快递"]
 
-# 读取文档作为 Context
-DESIGN_DOC_PATH = '聊点设计方案.md'
-EVAL_DOC_PATH = '聊点评估.md'
+SYSTEM_PROMPT = f"""
+你是严谨的真实对话研究员。输入是历史聊天中已经引发客户回复的互动片段。
+你只做话题提炼与轻度语言整理，不创造新的故事或人设。
 
-# 读取配置
-def load_config():
-    with open(CONFIG_FILE, 'r', encoding='utf-8') as f:
-        return yaml.safe_load(f)
+必须遵守：
+1. category 只能从以下八类选择：{', '.join(CATEGORIES)}。
+2. 保持原素材的话题内核，不得虚构具体经历、身份、关系、地点或客户信息。
+3. 不得引入交易、产品推销、投资、借贷、送礼或转账内容。
+4. opening 必须能作为主动消息单独发送，只做必要的口语化整理。
+5. 只输出一个 opening 和一个 follow_up；不强制表情、代际对比、固定称呼或固定人设。
+6. topic_key 使用“领域_具体话题”的稳定短语，例如“天气_降温问候”。
+7. risk 只能是 low、medium、high。
+8. 如果素材本身主要是交易、暧昧操控、投资诱导或无法安全复用，include=false，并简述 reason。
 
-CONFIG = load_config()
-API_KEY = CONFIG['api']['deepseek_key']
-BASE_URL = CONFIG['api']['base_url']
-MODEL = CONFIG['api']['model']
-
-def read_file_content(path):
-    # 这里我们只是模拟读取，因为实际上这两个文件是用户提供的上下文，不一定在本地文件系统里
-    # 既然用户之前提供了 @聊点设计方案.md 的内容，我们将直接把那部分内容硬编码进 prompt 中，或者假设文件存在。
-    # 为了脚本独立性，这里我将直接使用核心 Prompt，不依赖外部 markdown 文件读取，
-    # 而是把方法论精简为 System Prompt。
-    pass
-
-# 精简后的方法论 Prompt
-SYSTEM_PROMPT_GENERATE = """
-你是资深私域运营专家。你的任务是基于真实的高互动素材，重构出高质量的AI聊点。
-
-**核心方法论：SEED+P 模型**
-1. **P (Persona)**: 植入"年轻女性晚辈/学生"人设（称呼X哥/X叔，谦逊请教，示弱）。
-2. **S (Scene)**: 场景描写要细腻、女性视角（关注老人、情感、细节）。
-3. **E (Emotion)**: 激发共鸣，展现年轻人的困惑/不懂。
-4. **E (Ego)**: 满足客户身份认同（请教"过来人"、"老行家"）。
-5. **D (Drive)**: 必须包含互动追问。
-
-**输出要求**：
-重写后的聊点必须包含：
-- **话术正文**：严格遵守 SEED+P 结构。
-- **3个追问**：分别对应[共情/承接]、[赞美/请教]、[转化/过渡]。
-- **标签**：情感/时段/地域/适用客户。
-
-**注意**：
-- 严禁出现送礼、交易、转账等内容。
-- 语气要自然，适当使用 [捂脸][抱拳][偷笑] 等表情。
-- 称呼使用 "李哥" 或 "王叔" 作为占位符。
+返回严格 JSON 数组，不要 Markdown。每项结构：
+{{
+  "source_session_id": "...",
+  "include": true,
+  "reason": "",
+  "category": "家庭生活",
+  "topic": "年轻人与父母沟通",
+  "topic_key": "家庭_父母沟通",
+  "trigger": "向有家庭经验的客户请教",
+  "opening": "...",
+  "follow_up": "...",
+  "applicable_customer": "愿意讨论家庭生活的客户",
+  "risk": "low"
+}}
 """
 
-SYSTEM_PROMPT_EVALUATE = """
-你是严厉的内容质检员。请根据以下标准对聊点打分（0-100分）：
 
-**评分维度**：
-1. **P-人设植入 (20分)**: 是否像年轻小姑娘？是否有代际对比（我们年轻人vs您那时候）？
-2. **S-场景锚定 (15分)**: 场景是否具体、有画面感？
-3. **E-情感触点 (15分)**: 是否自然流露情感？
-4. **E-身份认同 (20分)**: 是否明确请教前辈？
-5. **D-互动驱动 (15分)**: 追问是否有效？
-6. **语言规范 (10分)**: 表情包/语气词是否恰当？
-7. **风险控制 (5分)**: 是否无风险？
+def load_config() -> Dict[str, Any]:
+    with open(CONFIG_FILE, encoding="utf-8") as handle:
+        config = yaml.safe_load(handle)
+    if os.path.exists("config.local.yaml"):
+        with open("config.local.yaml", encoding="utf-8") as handle:
+            local = yaml.safe_load(handle) or {}
+        config.setdefault("api", {}).update(local.get("api", {}))
+    return config
 
-**输出格式**：
-JSON格式，包含 total_score, details(简评), status(优秀/合格/需优化)。
-"""
 
-class AIContentGenerator:
-    def __init__(self):
-        pass
+def api_key_from_environment(config: Dict[str, Any]) -> str:
+    key = os.getenv("DEEPSEEK_API_KEY", "").strip()
+    if key:
+        return key
+    configured = str(config.get("api", {}).get("deepseek_key", "")).strip()
+    if configured and configured != "YOUR_DEEPSEEK_API_KEY":
+        return configured
+    raise RuntimeError("缺少 DEEPSEEK_API_KEY。请只在本地环境变量中设置，不要提交到仓库。")
 
-    def _call_ai(self, system_prompt, user_prompt):
-        headers = {
-            "Content-Type": "application/json",
-            "Authorization": f"Bearer {API_KEY}"
+
+def batched(items: List[Dict[str, Any]], size: int) -> Iterable[List[Dict[str, Any]]]:
+    for index in range(0, len(items), size):
+        yield items[index:index + size]
+
+
+class TopicExtractor:
+    def __init__(self, config: Dict[str, Any]):
+        self.api = config["api"]
+        self.api_key = api_key_from_environment(config)
+
+    def call(self, sessions: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        payload_sessions = [{
+            "source_session_id": item["session_id"],
+            "opening_message": item["opening_message"],
+            "customer_reply": item["customer_reply"],
+            "conversation_excerpt": item["conversation_excerpt"],
+            "reply_minutes": item["reply_minutes"],
+            "round_count": item["round_count"],
+            "interaction_score": item["interaction_score"],
+        } for item in sessions]
+        response = requests.post(
+            f"{self.api['base_url'].rstrip('/')}/chat/completions",
+            headers={"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"},
+            json={
+                "model": self.api["model"],
+                "temperature": 0.2,
+                "max_tokens": self.api.get("max_tokens", 4096),
+                "messages": [
+                    {"role": "system", "content": SYSTEM_PROMPT},
+                    {"role": "user", "content": json.dumps(payload_sessions, ensure_ascii=False)},
+                ],
+            },
+            timeout=120,
+        )
+        response.raise_for_status()
+        content = response.json()["choices"][0]["message"]["content"].strip()
+        if content.startswith("```json"):
+            content = content[7:]
+        elif content.startswith("```"):
+            content = content[3:]
+        if content.endswith("```"):
+            content = content[:-3]
+        content = content.strip()
+        result = json.loads(content)
+        if not isinstance(result, list):
+            raise ValueError("DeepSeek 返回值不是 JSON 数组")
+        return result
+
+
+def select_diverse_candidates(sessions: List[Dict[str, Any]], limit: int) -> List[Dict[str, Any]]:
+    """按互动分排序，但限制单个销售占比，避免候选被少数账号垄断。"""
+    selected, per_sales = [], defaultdict(int)
+    per_sales_limit = max(4, limit // 10)
+    for item in sorted(sessions, key=lambda row: row["interaction_score"], reverse=True):
+        opening = item.get("opening_message", "").strip()
+        if len(opening) < 6 or any(term in opening for term in TRANSACTION_TERMS):
+            continue
+        if per_sales[item["sales_id"]] >= per_sales_limit:
+            continue
+        selected.append(item)
+        per_sales[item["sales_id"]] += 1
+        if len(selected) >= limit:
+            break
+    return selected
+
+
+def normalize_and_deduplicate(raw_topics: List[Dict[str, Any]], source_map: Dict[str, Dict[str, Any]],
+                              max_per_topic: int = 2, max_per_category: int = 8) -> List[Dict[str, Any]]:
+    grouped, category_counts = defaultdict(list), defaultdict(int)
+    for topic in raw_topics:
+        session = source_map.get(topic.get("source_session_id"))
+        category = topic.get("category")
+        topic_key = str(topic.get("topic_key", "")).strip()
+        if not session or not topic.get("include") or category not in CATEGORIES or not topic_key:
+            continue
+        topic["evidence"] = {
+            "interaction_score": session["interaction_score"],
+            "customer_reply": session["customer_reply"],
+            "conversation_excerpt": session["conversation_excerpt"],
+            "reply_minutes": session["reply_minutes"],
+            "round_count": session["round_count"],
         }
-        data = {
-            "model": MODEL,
-            "messages": [
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_prompt}
-            ],
-            "temperature": 0.7 # 稍微高一点，增加创造性
-        }
-        try:
-            response = requests.post(f"{BASE_URL}/chat/completions", headers=headers, json=data, timeout=60)
-            if response.status_code == 200:
-                return response.json()['choices'][0]['message']['content']
-            else:
-                print(f"API Error: {response.text}")
-                return None
-        except Exception as e:
-            print(f"Request Error: {e}")
-            return None
+        grouped[(category, topic_key)].append(topic)
+    output = []
+    ranked_groups = sorted(grouped.items(), key=lambda pair: max(
+        item["evidence"]["interaction_score"] for item in pair[1]), reverse=True)
+    for (category, _), items in ranked_groups:
+        if category_counts[category] >= max_per_category:
+            continue
+        items.sort(key=lambda item: item["evidence"]["interaction_score"], reverse=True)
+        keep = items[:min(max_per_topic, max_per_category - category_counts[category])]
+        output.extend(keep)
+        category_counts[category] += len(keep)
+    return output
 
-    def process(self):
-        # 1. Load Data
-        with open(INPUT_FILE, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-        
-        # 2. Filter & Cluster & Deduplicate
-        candidates = []
-        seen_content_hashes = set()
-        
-        for script in data.get('scripts', []):
-            content = script['content']
-            
-            # A. 关键词过滤
-            if any(w in content for w in BLOCKLIST): continue
-            if len(content) < 8: continue
-            
-            # B. 内容去重 (取前20个字符作为指纹)
-            content_fingerprint = content[:20]
-            if content_fingerprint in seen_content_hashes:
-                continue
-            seen_content_hashes.add(content_fingerprint)
-            
-            # Simple clustering by category
-            category = script.get('topic_category', '未分类')
-            candidates.append({'content': content, 'category': category, 'score': script.get('score', 0)})
-        
-        # 按分数排序
-        candidates.sort(key=lambda x: x['score'], reverse=True)
-        
-        selected_candidates = []
-        
-        # Jaccard Similarity Helper
-        def get_jaccard_sim(str1, str2): 
-            a = set(str1) 
-            b = set(str2)
-            c = a.intersection(b)
-            return float(len(c)) / (len(a) + len(b) - len(c))
 
-        print("正在进行语义级去重筛选...")
-        
-        for c in candidates:
-            is_duplicate = False
-            
-            # 检查与已选素材的相似度
-            for selected in selected_candidates:
-                sim = get_jaccard_sim(c['content'], selected['content'])
-                if sim > 0.2: # 阈值设低一点，稍微有点像就杀掉，宁缺毋滥
-                    is_duplicate = True
-                    break
-            
-            if not is_duplicate:
-                selected_candidates.append(c)
-            
-            if len(selected_candidates) >= 10:
-                break
-        
-        print(f"筛选出 {len(selected_candidates)} 个优质素材（已强力去重）进行重构...")
+def write_markdown(path: str, topics: List[Dict[str, Any]], source: str) -> None:
+    lines = ["# 真实互动驱动聊点库（v2）", "", f"> 数据源：`{source}`。AI 仅做分类和轻度整理，互动分来自真实回复与轮次。", ""]
+    for index, item in enumerate(topics, 1):
+        ev = item["evidence"]
+        lines += [f"## {index}. {item['topic']}", "", f"- **分类**：{item['category']}",
+                  f"- **话题键**：`{item['topic_key']}`", f"- **互动分**：{ev['interaction_score']}",
+                  f"- **推荐开场**：{item['opening']}", f"- **后续追问**：{item['follow_up']}",
+                  f"- **适用客户**：{item['applicable_customer']}", f"- **风险**：{item['risk']}",
+                  f"- **真实客户回复**：{ev['customer_reply']}", "", "<details><summary>查看原始互动片段</summary>", "",
+                  "```text", ev["conversation_excerpt"], "```", "", "</details>", "", "---", ""]
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write("\n".join(lines))
 
-        # 3. Generate & Evaluate
-        results = []
-        for item in tqdm(selected_candidates, desc="AI重构中"):
-            # A. Generate
-            gen_prompt = f"""
-            原始素材（灵感来源）："{item['content']}"
-            核心话题：{item['category']}
-            
-            **任务目标**：
-            请基于上述素材的话题内核（例如：身材焦虑/加班/天气/怀旧/忙碌），**重新设计一个全新的、主动发起的破冰话题**。
-            用于激活很久没联系的沉睡客户。
-            
-            **关键约束（必须遵守）**：
-            1. **去上下文**：假设客户**没有**先说话，这是你主动发的第一条消息。**严禁**出现"看到您说"、"接刚才的话"、"刚才提到"等回应式表述。
-            2. **自我暴露**：先分享自己的状态（如"我最近胖了"、"我还在加班"），再引出对客户的关心或请教。
-            3. **SEED+P结构**：人设(小姑娘) + 场景(生活化细节) + 情感(困惑/自嘲) + 请教(求指点)。
-            4. **语气**：谦逊、自然、拉家常，多用 [捂脸][抱拳][偷笑]。
-            
-            输出格式要求：
-            ### 重构聊点 (主动发起版)
-            [话术内容]
-            ### 追问策略
-            1. [追问1]
-            2. [追问2]
-            3. [追问3]
-            ### 适用标签
-            [标签内容]
-            """
-            rewritten = self._call_ai(SYSTEM_PROMPT_GENERATE, gen_prompt)
-            if not rewritten: continue
 
-            # B. Evaluate
-            eval_prompt = f"""
-            待评测聊点内容：
-            {rewritten}
-            
-            请打分并给出简评。只输出JSON：{{ "total_score": 85, "details": "...", "status": "优秀" }}
-            """
-            evaluation_json = self._call_ai(SYSTEM_PROMPT_EVALUATE, eval_prompt)
-            
-            # Parse Evaluation
-            try:
-                # Clean markdown code blocks if any
-                clean_json = evaluation_json.replace('```json', '').replace('```', '').strip()
-                eval_data = json.loads(clean_json)
-            except:
-                eval_data = {"total_score": 0, "details": "评测解析失败", "status": "未知"}
+def run(input_path: str, json_output: str, md_output: str, candidate_limit: int = 80, batch_size: int = 8) -> Dict[str, Any]:
+    with open(input_path, encoding="utf-8") as handle:
+        session_data = json.load(handle)
+    candidates = select_diverse_candidates(session_data["sessions"], candidate_limit)
+    source_map = {item["session_id"]: item for item in candidates}
+    extractor = TopicExtractor(load_config())
+    raw_topics = []
+    for number, batch in enumerate(batched(candidates, batch_size), 1):
+        print(f"DeepSeek 提炼批次 {number}，共 {len(batch)} 个片段")
+        raw_topics.extend(extractor.call(batch))
+        time.sleep(0.5)
+    topics = normalize_and_deduplicate(raw_topics, source_map)
+    result = {
+        "version": "interaction_topics_v2",
+        "generated_at": datetime.now().isoformat(timespec="seconds"),
+        "source": session_data["source"],
+        "session_candidate_count": session_data["total_candidates"],
+        "candidate_count": len(candidates),
+        "topic_count": len(topics),
+        "categories": CATEGORIES,
+        "topics": topics,
+    }
+    with open(json_output, "w", encoding="utf-8") as handle:
+        json.dump(result, handle, ensure_ascii=False, indent=2)
+    write_markdown(md_output, topics, session_data["source"])
+    print(f"生成完成：{json_output} / {md_output}")
+    return result
 
-            results.append({
-                "original": item['content'],
-                "category": item['category'],
-                "rewritten": rewritten,
-                "evaluation": eval_data
-            })
-            
-            time.sleep(1) # Rate limit protection
-
-        # 4. Save Output
-        with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
-            f.write("# AI 驱动：高质量聊点生成报告\n\n")
-            f.write("> 本报告由 DeepSeek 依据 SEED+P 模型，对真实高互动素材进行重构与评测后生成。\n\n")
-            
-            for i, res in enumerate(results, 1):
-                f.write(f"## 聊点 {i} [{res['category']}]\n\n")
-                f.write(f"### 🌰 原始素材\n> \"{res['original']}\"\n\n")
-                f.write(f"{res['rewritten']}\n\n")
-                f.write(f"### ⚖️ AI 模拟评测\n")
-                f.write(f"- **得分**：{res['evaluation']['total_score']}\n")
-                f.write(f"- **等级**：{res['evaluation']['status']}\n")
-                f.write(f"- **点评**：{res['evaluation']['details']}\n\n")
-                f.write("---\n\n")
-        
-        print(f"生成完成: {OUTPUT_FILE}")
 
 if __name__ == "__main__":
-    generator = AIContentGenerator()
-    generator.process()
+    parser = argparse.ArgumentParser(description="用 DeepSeek 从真实互动片段轻度提炼聊点")
+    parser.add_argument("--input", default=DEFAULT_INPUT)
+    parser.add_argument("--json-output", default=DEFAULT_JSON_OUTPUT)
+    parser.add_argument("--md-output", default=DEFAULT_MD_OUTPUT)
+    parser.add_argument("--candidate-limit", type=int, default=80)
+    parser.add_argument("--batch-size", type=int, default=8)
+    args = parser.parse_args()
+    run(args.input, args.json_output, args.md_output, args.candidate_limit, args.batch_size)

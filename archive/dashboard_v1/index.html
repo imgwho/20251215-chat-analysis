@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <base href="../../">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="从真实销售对话中提炼成交话术与客户维系聊点的数据分析项目。">
+  <title>Conversation Intelligence · 销售对话分析</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="nav"><a class="brand" href="#top"><span>CI</span> Conversation Intelligence</a><nav><a href="#overview">总览</a><a href="#library">话术库</a><a href="#pipeline">流程</a><a href="#about">说明</a></nav></header>
+  <main id="top">
+    <section class="hero">
+      <div><p class="eyebrow">SALES CONVERSATION ANALYSIS · 2025.11</p><h1>把真实销售对话，<br><em>沉淀为可复用的沟通资产。</em></h1><p class="lead">基于订单、客户与企业微信聊天数据，识别优秀销售实践，提炼新客成交话术与客户维系聊点。</p><div class="actions"><a class="button primary" href="#library">浏览话术样本</a><a class="button ghost" href="README.md">阅读项目文档</a></div></div>
+      <aside class="hero-panel"><p class="panel-label">两种业务任务</p><div class="mode-card"><span>01</span><div><strong>Hunting</strong><small>新客开发 · 成交路径</small></div></div><div class="mode-card"><span>02</span><div><strong>Farming</strong><small>客户维系 · 高互动聊点</small></div></div><div class="signal"><i></i> 数据产物已加载</div></aside>
+    </section>
+    <section class="section" id="overview"><div class="section-head"><p class="eyebrow">PROJECT SNAPSHOT</p><h2>一次分析，形成两类知识资产</h2></div><div class="metrics"><article><span id="huntingCount">50</span><p>成交话术</p><small>Hunting scripts</small></article><article><span id="farmingCount">203</span><p>维系聊点</p><small>Farming topics</small></article><article><span id="salesCount">14</span><p>覆盖销售</p><small>Sales represented</small></article><article><span>2</span><p>业务模式</p><small>Business modes</small></article></div><p class="disclaimer">展示指标来自项目现有输出。成交样本中的话术与成交结果存在相关性，不代表经过对照实验验证的因果提升。</p></section>
+    <section class="section library" id="library"><div class="section-head split"><div><p class="eyebrow">SCRIPT EXPLORER</p><h2>话术资产浏览器</h2></div><p>直接读取仓库 <code>output_202511</code> 中的 JSON 结果，可按任务、分类或关键词探索。</p></div><div class="toolbar"><div class="tabs"><button class="tab active" data-mode="hunting">Hunting</button><button class="tab" data-mode="farming">Farming</button></div><select id="categoryFilter"><option value="">全部分类</option></select><input id="searchInput" type="search" placeholder="搜索内容或触发条件…"></div><div class="result-meta"><span id="resultCount">正在读取数据…</span><span>最多展示 24 条匹配结果</span></div><div id="cards" class="cards"><div class="loading">正在读取项目输出…</div></div></section>
+    <section class="section" id="pipeline"><div class="section-head"><p class="eyebrow">PIPELINE</p><h2>从原始记录到可用知识</h2></div><div class="pipeline"><article><b>01</b><h3>数据关联</h3><p>连接订单、员工、客户映射与聊天记录。</p></article><article><b>02</b><h3>对话还原</h3><p>按时间整理消息流并补充业务元数据。</p></article><article><b>03</b><h3>AI 分析</h3><p>识别阶段、触发条件、客户反应与高价值片段。</p></article><article><b>04</b><h3>资产生成</h3><p>聚合、评分和排序，输出 JSON、Excel 与 Markdown。</p></article></div></section>
+    <section class="section about" id="about"><div><p class="eyebrow">POSITIONING</p><h2>不是自动替代销售，<br>而是让优秀经验可被复盘。</h2></div><div><p>项目采用 Python、DuckDB、Pandas 与 DeepSeek API，服务于销售培训、话术研究和客户维系素材建设。</p><p>结果属于探索性分析资产，真实业务应用仍需结合人工审核、合规规则与线上实验。</p><div class="doc-links"><a href="销售话术分析系统说明文档.md">系统说明</a><a href="聊点设计方案.md">聊点设计</a><a href="聊点评估.md">评测体系</a></div></div></section>
+  </main>
+  <footer><span>Conversation Intelligence · 2025</span><span>Python / DuckDB / DeepSeek</span></footer>
+  <script src="assets/app.js"></script>
+</body></html>

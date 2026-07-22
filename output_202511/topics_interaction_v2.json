@@ -1,0 +1,860 @@
+{
+  "version": "interaction_topics_v2",
+  "generated_at": "2026-07-22T22:37:17",
+  "source": "e_vdata_message_202511.csv",
+  "session_candidate_count": 120,
+  "candidate_count": 70,
+  "topic_count": 42,
+  "categories": [
+    "家庭生活",
+    "工作事业",
+    "健康习惯",
+    "饮食生活",
+    "地域天气",
+    "兴趣爱好",
+    "节日时令",
+    "人生经历"
+  ],
+  "topics": [
+    {
+      "source_session_id": "wxid_7rq3s5xtpari22__wxid_k6zvvq71851j22__1764120501",
+      "include": true,
+      "reason": "",
+      "category": "饮食生活",
+      "topic": "早餐与工作节奏",
+      "topic_key": "饮食_早餐习惯",
+      "trigger": "客户提到早餐和工作状态",
+      "opening": "早上好，吃早餐了吗？",
+      "follow_up": "你平时早餐喜欢吃什么？",
+      "applicable_customer": "愿意聊日常生活的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 1588.5,
+        "customer_reply": "早上好美女",
+        "conversation_excerpt": "销售：哥哥早上好呀(●°u°●) 」\n客户：早上好美女\n客户：在吃，你也别忘了先吃点，在工作\n客户：包子奶茶\n客户：现在休息呢，没干什么\n客户：这里天冷了，没什么干的了\n客户：天天开着车瞎转悠\n销售：到处闲逛",
+        "reply_minutes": 5.0,
+        "round_count": 297
+      }
+    },
+    {
+      "source_session_id": "wxid_7rq3s5xtpari22__wxid_2ok5a9ebgh5q22__1764205380",
+      "include": true,
+      "reason": "",
+      "category": "饮食生活",
+      "topic": "早餐内容",
+      "topic_key": "饮食_早餐习惯",
+      "trigger": "客户提到吃了鸡蛋饼和豆浆",
+      "opening": "早上好，吃早餐了吗？",
+      "follow_up": "你平时早餐喜欢吃什么？",
+      "applicable_customer": "愿意聊日常生活的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 1133.5,
+        "customer_reply": "早早早",
+        "conversation_excerpt": "销售：哥哥早上好( ^_^)／\n客户：早早早\n客户：你们工作每天都干点啥？\n销售：营销酒水就是我的工作\n销售：一单都没有营销出去\n销售：这个月没业绩[流泪][流泪][流泪]\n销售：你吃早餐了吗\n客户：简单吃了个鸡蛋+饼，喝了碗豆浆",
+        "reply_minutes": 0.3,
+        "round_count": 178
+      }
+    },
+    {
+      "source_session_id": "wxid_3r0xniwgtehp22__wxid_4wakgorxvmxo11__1762000796",
+      "include": true,
+      "reason": "",
+      "category": "兴趣爱好",
+      "topic": "足球比赛喜好",
+      "topic_key": "兴趣_足球",
+      "trigger": "客户提到不喜欢看中超",
+      "opening": "你喜欢看足球比赛吗？",
+      "follow_up": "你平时喜欢看哪个联赛的球赛？",
+      "applicable_customer": "对体育话题感兴趣的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 1384.5,
+        "customer_reply": "我真的以为某妖精到了成都就被人拐跑了！",
+        "conversation_excerpt": "销售：大叔[拥抱][拥抱]\n客户：我真的以为某妖精到了成都就被人拐跑了！\n销售：[呲牙][呲牙]\n销售：没有没有，怎么可能[呲牙][呲牙]\n销售：大叔喜欢看足球比赛吗？\n销售：我现在在看球赛[呲牙][呲牙]\n客户：我不喜欢看中超\n客户：我收拾一下家里",
+        "reply_minutes": 3.0,
+        "round_count": 245
+      }
+    },
+    {
+      "source_session_id": "wxid_h31a7y4ewk1c12__wxid_lcpjny0h9gq212__1762824510",
+      "include": true,
+      "reason": "",
+      "category": "工作事业",
+      "topic": "上班与送发票",
+      "topic_key": "工作_日常事务",
+      "trigger": "客户提到去别的公司送发票",
+      "opening": "早呀，今天要去公司吗？",
+      "follow_up": "送发票这种工作平时多吗？",
+      "applicable_customer": "愿意聊工作日常的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 1206.5,
+        "customer_reply": "刚看完你发的第一个到公司[偷笑]",
+        "conversation_excerpt": "销售：早呀[拥抱]在干嘛呢\n客户：刚看完你发的第一个到公司[偷笑]\n销售：你在家吗\n销售：还是去公司了\n客户：还没出去，等会去别的公司送发票。\n销售：好\n销售：天冷了 多穿点衣服\n客户：你早上吃东西了没？",
+        "reply_minutes": 1.8,
+        "round_count": 161
+      }
+    },
+    {
+      "source_session_id": "wxid_7rq3s5xtpari22__wxid_2ok5a9ebgh5q22__1764492221",
+      "include": true,
+      "reason": "",
+      "category": "工作事业",
+      "topic": "工作进度与压力",
+      "topic_key": "工作_工作进度",
+      "trigger": "客户提到改PPT和领导反馈",
+      "opening": "最近工作忙不忙？有没有什么项目在赶？",
+      "follow_up": "改完PPT后有没有好好休息一下？",
+      "applicable_customer": "愿意聊工作日常的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 864.5,
+        "customer_reply": "下午好呢",
+        "conversation_excerpt": "销售：下午好呀\n销售：你的PPT改完了嘛\n客户：下午好呢\n客户：快了，还剩1页\n销售：逆天\n客户：改完就休息，我也快受不了了\n销售：一个周末在家\n销售：改PPT\n客户：上午发给领导了",
+        "reply_minutes": 0,
+        "round_count": 129
+      }
+    },
+    {
+      "source_session_id": "wxid_n2cx994uys3e22__wxid_vc4aghetqne022__1763949614",
+      "include": true,
+      "reason": "",
+      "category": "地域天气",
+      "topic": "天气与心情",
+      "topic_key": "天气_阳光问候",
+      "trigger": "客户提到出太阳和心情",
+      "opening": "今天你们那边天气怎么样？出太阳了吗？",
+      "follow_up": "天气好的时候，心情是不是也会好一些？",
+      "applicable_customer": "愿意聊天气和心情的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 798.5,
+        "customer_reply": "难得几天出太阳[呲牙]",
+        "conversation_excerpt": "销售：今天贵阳也出太阳了\n客户：难得几天出太阳[呲牙]\n客户：阳光明媚像你一样心情美美哒\n销售：虽然心情不怎么美美哒。但是我会尽量让别人看起来美美哒\n客户：[惊讶]\n销售：接下来几天应该都有太阳[转圈]\n客户：嗯越好越暖和\n销售：是啦",
+        "reply_minutes": 20.8,
+        "round_count": 147
+      }
+    },
+    {
+      "source_session_id": "wxid_5bni3flraj4d22__wxid_5wrwwt97769r22__1762734927",
+      "include": true,
+      "reason": "",
+      "category": "健康习惯",
+      "topic": "流感与休息",
+      "topic_key": "健康_流感提醒",
+      "trigger": "客户提到昨晚没睡好",
+      "opening": "最近流感挺多的，你那边还好吗？",
+      "follow_up": "身体不舒服的时候，有没有什么放松的方法？",
+      "applicable_customer": "愿意聊健康和休息的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 783.0,
+        "customer_reply": "你知道我昨晚怎么过的吗",
+        "conversation_excerpt": "销售：了\n销售：公司好多同事都流感了\n客户：你知道我昨晚怎么过的吗\n客户：欠费是假不理是真的\n销售：月初欠费很正常\n销售：你好好睡觉不行吗\n销售：一个晚上我是能凭空消失还是什么\n销售：偶尔断断网 好好放空一下 睡个好觉都不行吗\n销售：但是我身体不舒服我也没睡好",
+        "reply_minutes": 0.8,
+        "round_count": 96
+      }
+    },
+    {
+      "source_session_id": "wxid_81rso7ic1vlv22__wxid_4503515034512__1764377274",
+      "include": true,
+      "reason": "",
+      "category": "健康习惯",
+      "topic": "作息与问候",
+      "topic_key": "健康_作息问候",
+      "trigger": "客户提到早起和上班辛苦",
+      "opening": "最近作息怎么样？睡得还好吗？",
+      "follow_up": "早起上班是不是挺累的？有没有什么提神的方法？",
+      "applicable_customer": "愿意聊作息和日常的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 713.0,
+        "customer_reply": "你起的这么早",
+        "conversation_excerpt": "销售：早啊，昨天睡得早\n客户：你起的这么早\n客户：今天还上班吗\n客户：我刚起\n客户：[破涕为笑]\n销售：是啊\n客户：真辛苦\n客户：安慰一下你",
+        "reply_minutes": 140.2,
+        "round_count": 86
+      }
+    },
+    {
+      "source_session_id": "wxid_52jh3czgqdms22__wxid_dlevznazypi722__1763346653",
+      "include": true,
+      "reason": "",
+      "category": "饮食生活",
+      "topic": "酒类口味偏好",
+      "topic_key": "饮食_酒类口味",
+      "trigger": "客户提到只喝啤酒，不喜欢白酒的辣味",
+      "opening": "平时喝啤酒多，白酒喝得少吧？",
+      "follow_up": "白酒确实辣，喝不惯很正常，你一般喜欢什么口味的酒？",
+      "applicable_customer": "对酒类口味有偏好的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 704.5,
+        "customer_reply": "我知道 你那都是酱香的",
+        "conversation_excerpt": "销售：我们这边好酒就是酱香型的，如茅台，习酒，还有送给你的款酒\n销售：我们是以酱香型的为主\n客户：我知道 你那都是酱香的\n客户：平时我只喝啤酒\n销售：尝试喝点点白的[得意]\n客户：辣 不好喝[偷笑]\n销售：我要上班啦[转圈]\n客户：好滴！\n销售：一会完不成任务啦！",
+        "reply_minutes": 1.0,
+        "round_count": 113
+      }
+    },
+    {
+      "source_session_id": "wxid_xuictrjcgrox22__wxid_1k9zr1a3x9xe22__1764115694",
+      "include": true,
+      "reason": "",
+      "category": "地域天气",
+      "topic": "地方特色美食",
+      "topic_key": "地域_地方美食",
+      "trigger": "客户提到贵州没有正宗胡辣汤",
+      "opening": "贵州那边是不是很少见胡辣汤？",
+      "follow_up": "你们当地有什么特色早餐吗？",
+      "applicable_customer": "对地方美食有兴趣的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 659.5,
+        "customer_reply": "贵州没正宗胡辣汤",
+        "conversation_excerpt": "销售：一路顺风，哥哥不要吃冰的和辣的[玫瑰][玫瑰][玫瑰]\n销售：哥哥胡辣汤[偷笑][偷笑][偷笑]\n客户：贵州没正宗胡辣汤\n销售：哥哥，朋友从山东寄来的[胜利]\n销售：哥哥，高铁晚点没。\n客户：没，去苏州站坐大巴\n销售：好的哥哥到了报平安。[玫瑰]\n销售：今天天气好，小伙伴更好，又是投喂的一天[胜利][胜利][胜利]\n销售：哥哥才到呀[玫瑰]",
+        "reply_minutes": 19.4,
+        "round_count": 132
+      }
+    },
+    {
+      "source_session_id": "wxid_81rso7ic1vlv22__wxid_4503515034512__1762738319",
+      "include": true,
+      "reason": "",
+      "category": "工作事业",
+      "topic": "加班与工作目标",
+      "topic_key": "工作_加班压力",
+      "trigger": "客户询问销售加班情况",
+      "opening": "昨天加班到几点呀？",
+      "follow_up": "工作目标没完成，是不是压力挺大的？",
+      "applicable_customer": "愿意聊工作压力的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 646.5,
+        "customer_reply": "早上好，勤劳的小蜜蜂",
+        "conversation_excerpt": "销售：早呀 周一快乐 \n客户：早上好，勤劳的小蜜蜂\n销售：勤劳的小蜜蜂早就上线啦 [耶]\n客户：昨天加班到几点呀\n销售：10点多\n销售：但我没有完成他定的目标 所以我就加的晚一点 [害羞]\n销售：我给你看个东西啊 \n销售：这个是上次我们去年还是前年做的一个文旅的一款酒 ",
+        "reply_minutes": 21.8,
+        "round_count": 81
+      }
+    },
+    {
+      "source_session_id": "wxid_xllgt59w38ox22__wxid_j7yoseswa00a22__1762696589",
+      "include": true,
+      "reason": "",
+      "category": "工作事业",
+      "topic": "下班时间与休息",
+      "topic_key": "工作_下班时间",
+      "trigger": "客户提到七点下班，周末休息不固定",
+      "opening": "今天下班挺早的吧？",
+      "follow_up": "你们休息时间是不是不太固定？",
+      "applicable_customer": "愿意聊工作节奏的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 646.5,
+        "customer_reply": "七点下班儿的",
+        "conversation_excerpt": "销售：小帅哥，今天下班早吗\n客户：七点下班儿的\n客户：这会打游戏\n销售：今天早一点啊\n销售：虽然比不上五点\n客户：是滴，礼拜天\n销售：咱俩休假都不一样\n客户：yeah，我这属于是没事就没事，有事得随叫随到",
+        "reply_minutes": 2.4,
+        "round_count": 111
+      }
+    },
+    {
+      "source_session_id": "wxid_7y4e3v2s383y22__wxid_2jz8p1720aa322__1763087418",
+      "include": true,
+      "reason": "",
+      "category": "饮食生活",
+      "topic": "泡茶与茶品",
+      "topic_key": "饮食_茶品",
+      "trigger": "客户提到准备泡老白茶",
+      "opening": "刚坐下准备泡茶呢？",
+      "follow_up": "老白茶味道怎么样？我还没喝过呢。",
+      "applicable_customer": "对茶有兴趣的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 646.5,
+        "customer_reply": "刚坐下，准备泡茶呢",
+        "conversation_excerpt": "销售：闫哥，这会儿忙不忙啊？\n客户：刚坐下，准备泡茶呢\n销售：自己泡还是小秘书泡呀[偷笑]\n客户：泡茶自己泡啊\n销售：闫哥喝的什么茶呢？\n客户：老白茶\n销售：没喝过呢？我看看是什么茶呢\n销售：感觉还可以呀",
+        "reply_minutes": 0.2,
+        "round_count": 107
+      }
+    },
+    {
+      "source_session_id": "wxid_057e8kcnjujt12__wxid_wqq7b5oq7dqc22__1762660460",
+      "include": true,
+      "reason": "",
+      "category": "地域天气",
+      "topic": "出行与行程安排",
+      "topic_key": "地域_出行计划",
+      "trigger": "客户提到回哈尔滨的行程推迟",
+      "opening": "今天回哈尔滨吗？",
+      "follow_up": "是事情没忙完，所以推迟了？",
+      "applicable_customer": "愿意聊出行安排的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 628.5,
+        "customer_reply": "今天回不去！得明天吧！明天周一！",
+        "conversation_excerpt": "销售：今天打算回哈尔滨吗？\n客户：今天回不去！得明天吧！明天周一！\n销售：有事耽搁了了\n客户：[捂脸]十二点了啊\n销售：那不然呢\n客户：不是，这里没完事儿\n客户：[偷笑]我都没看时间丫头\n销售：不是已经确定了吗",
+        "reply_minutes": 0.4,
+        "round_count": 97
+      }
+    },
+    {
+      "source_session_id": "wxid_3epdt10qv4wi22__wxid_iey0bfb8rwg512__1763601096",
+      "include": true,
+      "reason": "",
+      "category": "健康习惯",
+      "topic": "作息不规律",
+      "topic_key": "健康_作息不规律",
+      "trigger": "客户提到晚睡或作息混乱",
+      "opening": "最近是不是睡得有点晚？要注意休息哦。",
+      "follow_up": "早上几点起的？感觉你最近有点疲惫。",
+      "applicable_customer": "愿意讨论作息和健康状态的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 598.5,
+        "customer_reply": "这会才醒",
+        "conversation_excerpt": "销售：在派送了，收到了告诉我一下。\n客户：这会才醒\n客户：好的\n销售：快递给你打电话了吗\n销售：发现你这两天有点沧桑了\n销售：[拥抱][拥抱][拥抱][拥抱]\n客户：没有打\n客户：早上五点钟才睡",
+        "reply_minutes": 87.7,
+        "round_count": 102
+      }
+    },
+    {
+      "source_session_id": "wxid_3r0xniwgtehp22__wxid_lmmsmrlpqar521__1762504498",
+      "include": true,
+      "reason": "",
+      "category": "节日时令",
+      "topic": "立冬吃饺子",
+      "topic_key": "节日_立冬习俗",
+      "trigger": "客户提到立冬或节气",
+      "opening": "立冬了，记得吃顿饺子暖暖身子。",
+      "follow_up": "你那边立冬有什么特别的习俗吗？",
+      "applicable_customer": "愿意聊节气习俗的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 586.5,
+        "customer_reply": "[抱拳][抱拳]",
+        "conversation_excerpt": "销售：立冬了，我请吴总吃冬天的第一顿饺子[呲牙][呲牙][呲牙]\n客户：[抱拳][抱拳]\n客户：这个不需要啊\n客户：[握手][握手]\n客户：谢谢\n客户：客气了\n客户：宝宝\n销售：今天不是立冬吗？",
+        "reply_minutes": 3.1,
+        "round_count": 77
+      }
+    },
+    {
+      "source_session_id": "wxid_ci84l255qf0x22__wxid_xnrsf97584ws22__1762323976",
+      "include": true,
+      "reason": "",
+      "category": "饮食生活",
+      "topic": "购买正宗螃蟹",
+      "topic_key": "饮食_螃蟹选购",
+      "trigger": "客户提到螃蟹或食材",
+      "opening": "想买点螃蟹吃，但正宗的确实不好找。",
+      "follow_up": "你平时买螃蟹有什么挑选技巧吗？",
+      "applicable_customer": "愿意聊饮食和食材的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 568.5,
+        "customer_reply": "实话实说，真正正宗的的确难买呢，丫头",
+        "conversation_excerpt": "销售：我也希望你好呀\n客户：实话实说，真正正宗的的确难买呢，丫头\n客户：我会善待自己\n销售：对呀，所以我说吃过，但是正不正宗我就不知道了\n客户：稍微晚点就壮了，肥了，大一点的也相差不多的了\n客户：母蟹糕也蛮多的，\n客户：你什么时候想吃呢\n销售：别说了，流口水了[色]",
+        "reply_minutes": 0.5,
+        "round_count": 97
+      }
+    },
+    {
+      "source_session_id": "wxid_becjhldwj19422__wxid_i6bsoh10s0g622__1762035847",
+      "include": true,
+      "reason": "",
+      "category": "健康习惯",
+      "topic": "早起运动与早餐",
+      "topic_key": "健康_早起运动",
+      "trigger": "客户提到早起或运动",
+      "opening": "早上好，今天起得早，起来活动了一下。",
+      "follow_up": "你平时早上会运动吗？早餐吃了没？",
+      "applicable_customer": "愿意聊健康习惯的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 567.5,
+        "customer_reply": "格格，早上好[玫瑰][玫瑰]",
+        "conversation_excerpt": "销售：美丽的清晨，是全新的起点；真诚的问候，带来愉悦的一天，祝你开心无忧，快乐无愁，平安依旧，健康久久！哥，早上好[玫瑰]\n客户：格格，早上好[玫瑰][玫瑰]\n销售：哥早呀，是不是下班了\n销售：记得吃早餐哦\n客户：好的，七点下班呢，要去食堂吃早餐了，你今天起的也早呀，在做运动吗，早餐吃了没\n客户：格格，吃早餐了\n销售：对的，起来练练瑜伽\n销售：好的，吃完等会回去休息[玫瑰]",
+        "reply_minutes": 3.7,
+        "round_count": 136
+      }
+    },
+    {
+      "source_session_id": "wxid_um9nije6lqmf22__wxid_hjduoeszfz2y29__1762397697",
+      "include": true,
+      "reason": "",
+      "category": "工作事业",
+      "topic": "客户帮忙宣传",
+      "topic_key": "工作_客户宣传",
+      "trigger": "客户提到帮忙介绍或宣传",
+      "opening": "谢谢你帮忙宣传，有客户了肯定忘不了你。",
+      "follow_up": "你觉得我们公司环境怎么样？",
+      "applicable_customer": "愿意聊工作和合作的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 566.5,
+        "customer_reply": "帮你宣传宣传，到时有客户了，可别忘了我出了一份力哟[呲牙]",
+        "conversation_excerpt": "销售：很高兴认识你，我叫丹丹[握手]\n客户：帮你宣传宣传，到时有客户了，可别忘了我出了一份力哟[呲牙]\n销售：那肯定的呀。到时候给你分红\n销售：[憨笑][憨笑]\n客户：好的呢\n客户：这是你们企业，环境可以\n客户：可以的\n客户：哦，好的",
+        "reply_minutes": 0.8,
+        "round_count": 103
+      }
+    },
+    {
+      "source_session_id": "wxid_upvvs8xehrg522__ddzx007__1761955604",
+      "include": true,
+      "reason": "",
+      "category": "节日时令",
+      "topic": "11月光棍节调侃",
+      "topic_key": "节日_光棍节调侃",
+      "trigger": "客户主动调侃11月光棍月",
+      "opening": "早呀，听说11月是光棍月，不过我觉得两个1是好事成双，你说呢？",
+      "follow_up": "你身边有没有朋友过光棍节呀？",
+      "applicable_customer": "愿意轻松聊节日话题的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 560.5,
+        "customer_reply": "早呀，瑞妹，11月不是光棍月吗[呲牙]",
+        "conversation_excerpt": "销售：哥，早上好，新的 一个🈷️财神又来找你喽，掐指一算，又是暴富的一月，瑞瑞㊗️哥哥暴富暴帅暴健康[庆祝]\n客户：早呀，瑞妹，11月不是光棍月吗[呲牙]\n销售：不不不\n销售：11月两个1\n销售：叫好事成双\n销售：[胜利][胜利][胜利]\n客户：两个光棍成一对[憨笑]\n销售：反正就是好事[耶][耶]",
+        "reply_minutes": 156.9,
+        "round_count": 104
+      }
+    },
+    {
+      "source_session_id": "wxid_h9bey6pbdvi412__wxid_pgqgzvuojvxk22__1764290652",
+      "include": true,
+      "reason": "",
+      "category": "饮食生活",
+      "topic": "早餐问候与提醒",
+      "topic_key": "饮食_早餐问候",
+      "trigger": "客户回复早安并询问吃的什么",
+      "opening": "早安，醒了记得吃点热乎的暖暖胃哦。",
+      "follow_up": "你平时早餐喜欢吃什么？",
+      "applicable_customer": "愿意聊日常饮食的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 554.5,
+        "customer_reply": "早安[玫瑰]",
+        "conversation_excerpt": "销售：原来是去酒吧潇洒了\n销售：[呲牙][呲牙]\n客户：早安[玫瑰]\n客户：吃的什么呀？[尴尬]\n销售：醒了记得吃点热乎的暖暖胃\n销售：公司楼下买的热汤粉\n销售：早安[爱心]哥哥\n销售：我猜你现在很渴[偷笑][偷笑]\n销售：喝点水 去吃早餐呀",
+        "reply_minutes": 12.9,
+        "round_count": 101
+      }
+    },
+    {
+      "source_session_id": "wxid_u5sgisc34njn22__wxid_yzaedq1wvgwv11__1763508892",
+      "include": true,
+      "reason": "",
+      "category": "地域天气",
+      "topic": "贵阳天气与晒太阳",
+      "topic_key": "天气_晒太阳",
+      "trigger": "客户提到天气不错可以晒太阳",
+      "opening": "今天天气不错，适合下楼晒晒太阳。",
+      "follow_up": "你那边天气怎么样？平时喜欢晒太阳吗？",
+      "applicable_customer": "愿意聊天气和户外活动的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 549.5,
+        "customer_reply": "妍宝早上好[玫瑰][玫瑰][玫瑰]",
+        "conversation_excerpt": "销售：岳叔,新的一天☕，从一杯热咖啡开始!😜\n客户：妍宝早上好[玫瑰][玫瑰][玫瑰]\n销售：岳叔早上好[转圈][转圈][转圈]\n销售：岳叔，贵阳今天天气不错\n销售：下楼晒太阳[太阳] \n客户：妍宝是摄影专家\n客户：晒一会就能回去休息了\n销售：岳叔，过奖了[抱拳][抱拳][抱拳]",
+        "reply_minutes": 133.4,
+        "round_count": 85
+      }
+    },
+    {
+      "source_session_id": "wxid_0vnlwtt0xwa612__wxid_7cl2lnildnwb21__1762301796",
+      "include": true,
+      "reason": "",
+      "category": "工作事业",
+      "topic": "客户工作与学校供应",
+      "topic_key": "工作_学校供应",
+      "trigger": "客户提到去学校看肉类供应",
+      "opening": "今天去学校那边忙了？听说你负责好几个学校的肉类供应，挺厉害的。",
+      "follow_up": "做学校供应这块，平时是不是挺忙的？",
+      "applicable_customer": "愿意聊工作事业的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 541.5,
+        "customer_reply": "出门了",
+        "conversation_excerpt": "销售：刚开完会\n销售：你还没起床嘛\n客户：出门了\n销售：吃早餐了嘛\n销售：又去店里面去开会呀\n客户：没有，去学校看哈，我送了10多个学校的肉类\n销售：哦哦\n销售：你的果园啊\n销售：哇塞",
+        "reply_minutes": 0.2,
+        "round_count": 90
+      }
+    },
+    {
+      "source_session_id": "wxid_xj0q752of6k022__YukiBx00000__1762821786",
+      "include": true,
+      "reason": "",
+      "category": "健康习惯",
+      "topic": "感冒恢复与吃药提醒",
+      "topic_key": "健康_感冒恢复",
+      "trigger": "客户关心销售感冒情况并提醒吃药",
+      "opening": "今天好点了吗？记得按时吃药，别太累了。",
+      "follow_up": "你平时感冒一般怎么调理？",
+      "applicable_customer": "愿意聊健康话题的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 531.5,
+        "customer_reply": "刚刚醒，辛苦宝宝了，今天好点了吗",
+        "conversation_excerpt": "销售：早晨[玫瑰]\n销售：昨晚回宿舍冲凉后就睡了\n客户：刚刚醒，辛苦宝宝了，今天好点了吗\n销售：好点了\n客户：嗯嗯，还流鼻涕么\n销售： 刚开完会\n销售：有一点\n客户：今天药拿在公司了吧\n客户：别忘记吃了",
+        "reply_minutes": 43.7,
+        "round_count": 88
+      }
+    },
+    {
+      "source_session_id": "wxid_mhq0sbdmi6vm22__jiense__1762306295",
+      "include": true,
+      "reason": "",
+      "category": "饮食生活",
+      "topic": "起床与早餐提醒",
+      "topic_key": "饮食_起床早餐",
+      "trigger": "客户说还躺着没起床",
+      "opening": "早安，别赖床啦，快去弄点早餐吃。",
+      "follow_up": "你平时早餐喜欢吃什么？",
+      "applicable_customer": "愿意聊日常生活的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 528.5,
+        "customer_reply": "亲爱的，早安[咖啡]",
+        "conversation_excerpt": "销售：昨天在床上和你聊着聊着就睡着了[捂脸][捂脸]\n客户：亲爱的，早安[咖啡]\n销售：不会现在才起来吧\n客户：[捂脸]是啊\n销售：舒服呀\n客户：这不，还躺着\n客户：[偷笑]\n销售：快去弄早餐吃啦",
+        "reply_minutes": 36.5,
+        "round_count": 89
+      }
+    },
+    {
+      "source_session_id": "wxid_vgy748td5h6w12__wxid_nh03ylr3ivwl11__1763381230",
+      "include": true,
+      "reason": "",
+      "category": "人生经历",
+      "topic": "读书与专业选择",
+      "topic_key": "人生经历_读书专业",
+      "trigger": "客户询问销售的专业背景",
+      "opening": "刚才聊到读书的事，突然想起自己当初选专业时跟家里吵了不少架，现在想想也挺感慨的。",
+      "follow_up": "你当初选专业的时候，是自己拿的主意还是听了家里的建议？",
+      "applicable_customer": "愿意分享个人成长或教育经历的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 522.5,
+        "customer_reply": "日千万里.不求人…读万卷书行万里路…",
+        "conversation_excerpt": "销售：不要犹豫，不要考虑来回答我看到这个字的第一反应是什么？\n客户：日千万里.不求人…读万卷书行万里路…\n销售：[强][强][强]很有文采的王哥，刚才我看到的时候第一反应就想起了鲁迅先生，像横梅冷对千夫子，俯首甘为孺子牛，不在沉默中爆发，就在沉默中灭亡。哀其不幸，怒其不争等等都是他经典名言啊\n客户：哈哈…你本科什么专业\n销售：[捂脸]我没读到书\n客户：学的什么专业\n销售：护理\n销售：为了上学，和爸爸妈妈都吵了很多架了。",
+        "reply_minutes": 28.5,
+        "round_count": 89
+      }
+    },
+    {
+      "source_session_id": "wxid_52jh3czgqdms22__wxid_dlevznazypi722__1762954186",
+      "include": true,
+      "reason": "",
+      "category": "兴趣爱好",
+      "topic": "音乐喜好分享",
+      "topic_key": "兴趣爱好_音乐",
+      "trigger": "客户对销售分享的音乐表现出兴趣并反问",
+      "opening": "最近迷上了一首歌，单曲循环了好几天，感觉特别治愈。",
+      "follow_up": "你平时喜欢听什么类型的音乐？有没有最近常听的歌推荐？",
+      "applicable_customer": "愿意聊音乐或生活爱好的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 520.0,
+        "customer_reply": "听了[呲牙][呲牙]",
+        "conversation_excerpt": "销售：3.00 复制打开抖音，看看【靠谱志的靠谱音乐的作品】# 任素汐亲爱的你啊真治愈我 # 无尽的尽头 # ... https://v.douyin.com/2w6f2EGg_bw/ a@A.GV jPx:/ 09/29 \n销售：哥哥分享一首好听的歌给你听听[调皮]\n客户：听了[呲牙][呲牙]\n客户：之前听过\n客户：你喜欢这种感觉的音乐啊？\n销售：最近迷上了这首歌[捂脸]\n销售：是的\n销售：哥哥打球回家了嘛\n客户：我今天没打球啊",
+        "reply_minutes": 11.5,
+        "round_count": 83
+      }
+    },
+    {
+      "source_session_id": "wxid_ep63j6mzt3a722__wxid_qvnehhp4h9gw22__1762391833",
+      "include": true,
+      "reason": "",
+      "category": "健康习惯",
+      "topic": "午休习惯",
+      "topic_key": "健康习惯_午休",
+      "trigger": "客户提到刚吃完午饭，销售顺势询问午休习惯",
+      "opening": "刚吃完饭，感觉有点犯困，你平时有午休的习惯吗？",
+      "follow_up": "我有时候午休一会儿下午精神好很多，你一般午休多久？",
+      "applicable_customer": "愿意聊日常作息或健康习惯的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 518.0,
+        "customer_reply": "早安妹妹",
+        "conversation_excerpt": "销售：昨天很好，\n今天会更好！\n～～早鸭！\n客户：早安妹妹\n客户：吃了\n销售：那我猜猜你现在肯定是在喝茶[偷笑]\n客户：妹吃午饭了没\n客户：我刚吃完\n销售：哥哥，那你吃完饭有午休的习惯吗\n客户：有",
+        "reply_minutes": 25.0,
+        "round_count": 79
+      }
+    },
+    {
+      "source_session_id": "wxid_yk3s7gmpzaoa22__wxid_aacnf1y58kvj21__1762121154",
+      "include": true,
+      "reason": "",
+      "category": "家庭生活",
+      "topic": "照顾父母健康",
+      "topic_key": "家庭_父母健康",
+      "trigger": "客户主动询问销售父母情况，销售提到带父亲去医院",
+      "opening": "今天带我爸去医院检查，他腿脚一直不太舒服，年纪大了真是让人操心。",
+      "follow_up": "你父母身体怎么样？平时会定期带他们做体检吗？",
+      "applicable_customer": "有父母或长辈、愿意聊家庭照顾话题的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 517.5,
+        "customer_reply": "爸妈走了吗",
+        "conversation_excerpt": "销售：哥，吃早饭了吗？我今天早上吃了面条哟[偷笑]\n客户：爸妈走了吗\n销售：没有呢\n销售：今天要带爸爸去医院检查，妈妈做的鸡蛋面，好想把妈妈留在成都给我做饭吃呀，可惜不现实\n客户：看到就好吃\n客户：爸爸怎么了\n销售：上次买完三轮车给他之后其实他腿脚一直不舒服\n客户：多大了",
+        "reply_minutes": 0.6,
+        "round_count": 90
+      }
+    },
+    {
+      "source_session_id": "wxid_gr0wifvxelut22__wxid_tkx1z5hrwx4d51__1764204838",
+      "include": true,
+      "reason": "",
+      "category": "健康习惯",
+      "topic": "睡眠与作息",
+      "topic_key": "健康习惯_睡眠作息",
+      "trigger": "客户注意到销售睡得早，并主动发晚安",
+      "opening": "昨晚睡得早，没来得及回你消息，你一般几点睡？",
+      "follow_up": "我有时候忙完收拾完就很晚了，你晚上一般会做些什么再睡？",
+      "applicable_customer": "愿意聊作息或日常生活的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 517.5,
+        "customer_reply": "一直看你没动静",
+        "conversation_excerpt": "销售：早\n销售：你昨晚睡得真早，我泡完澡洗完衣服收拾完都很晚了\n客户：一直看你没动静\n客户：我就给你发了个晚安\n销售：太早了吧\n客户：等了半小时，你还是没回应\n客户：我就回房间了\n销售：你不舒服？\n客户：回房间在床上去了",
+        "reply_minutes": 6.3,
+        "round_count": 80
+      }
+    },
+    {
+      "source_session_id": "wxid_jir881scm5pa12__wxid_vdyoalejwlb922__1763603943",
+      "include": true,
+      "reason": "",
+      "category": "地域天气",
+      "topic": "天气与休息日",
+      "topic_key": "地域天气_天气休息",
+      "trigger": "销售提到天气好，客户回应并提到还有一天休息",
+      "opening": "今天天气真不错，阳光特别好，你那边呢？",
+      "follow_up": "你还有一天休息，打算怎么安排？",
+      "applicable_customer": "愿意聊天气或周末安排的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 514.5,
+        "customer_reply": "对呀",
+        "conversation_excerpt": "销售：了\n销售：今天天气太好了\n客户：对呀\n客户：我还有一天休息\n销售：没有了\n客户：女人\n客户：我明年要租房子\n客户：住宿舍太危险了\n销售：昨天他发烧了在家啊",
+        "reply_minutes": 0.1,
+        "round_count": 89
+      }
+    },
+    {
+      "source_session_id": "wxid_mhq0sbdmi6vm22__jiense__1762132246",
+      "include": true,
+      "reason": "",
+      "category": "地域天气",
+      "topic": "天气差异与穿衣",
+      "topic_key": "天气_穿衣差异",
+      "trigger": "客户提到天气和穿衣差异",
+      "opening": "你那边天气怎么样？我这边都穿羽绒服了。",
+      "follow_up": "你穿单外套不冷吗？",
+      "applicable_customer": "愿意聊天气和日常生活的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 505.5,
+        "customer_reply": "哈，早啊，美女[呲牙]",
+        "conversation_excerpt": "销售：早安 愿你今天事事顺心，收获满满惊喜！[玫瑰][玫瑰][玫瑰]\n客户：哈，早啊，美女[呲牙]\n客户：你那边都穿羽绒服了[破涕为笑]\n销售：对呀，凉啊\n销售：对呀，冷啊\n客户：你看我穿个单外套[呲牙]\n销售：不好意思刚刚开完会\n销售：今天的会议太长了",
+        "reply_minutes": 100.8,
+        "round_count": 83
+      }
+    },
+    {
+      "source_session_id": "wxid_5bni3flraj4d22__wxid_5wrwwt97769r22__1762908116",
+      "include": true,
+      "reason": "",
+      "category": "工作事业",
+      "topic": "开会日常",
+      "topic_key": "工作_开会",
+      "trigger": "客户询问总部位置",
+      "opening": "今天到总部开会，估计至少一小时。",
+      "follow_up": "你平时开会时间长吗？",
+      "applicable_customer": "愿意聊工作日常的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 502.0,
+        "customer_reply": "总部在哪里？",
+        "conversation_excerpt": "销售：早\n销售：今天到总部开会\n客户：总部在哪里？\n销售：隔得不远\n客户：不是本楼吗\n销售：不是\n客户：又要开几个小时了\n销售：至少一小时起\n销售：先开会了",
+        "reply_minutes": 0.5,
+        "round_count": 57
+      }
+    },
+    {
+      "source_session_id": "wxid_3pdbtphb3ze722__wxid_npetqdsrtcta42__1762815078",
+      "include": true,
+      "reason": "",
+      "category": "饮食生活",
+      "topic": "早餐习惯",
+      "topic_key": "饮食_早餐",
+      "trigger": "客户提到下班和吃蟹",
+      "opening": "打算做早餐了，你早上一般吃什么？",
+      "follow_up": "你下班后还会自己做早餐吗？",
+      "applicable_customer": "愿意聊饮食和日常生活的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 501.5,
+        "customer_reply": "好",
+        "conversation_excerpt": "销售：早呀，男神\n销售：打算做早餐了\n客户：好\n客户：我下班啦\n销售：快到了\n销售：10分钟到公司\n销售：正在匆匆忙忙跑去\n销售：你今天早上吃蟹？\n客户：是的",
+        "reply_minutes": 0.2,
+        "round_count": 116
+      }
+    },
+    {
+      "source_session_id": "wxid_mhq0sbdmi6vm22__jiense__1762905210",
+      "include": true,
+      "reason": "",
+      "category": "工作事业",
+      "topic": "工作日常与补功课",
+      "topic_key": "工作_补功课",
+      "trigger": "客户提到昨天玩了一天今天早点处理事务",
+      "opening": "今天这么早呀，是有什么要紧事吗？",
+      "follow_up": "昨天玩了一天，今天要补功课，忙不忙？",
+      "applicable_customer": "愿意聊工作日常的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 483.5,
+        "customer_reply": "[呲牙]",
+        "conversation_excerpt": "销售：今天这么早呀\n客户：[呲牙]\n客户：昨天不是玩了一天吗，今天早点来处理事务呀\n销售：哦 原来如此\n销售：[偷笑]\n销售：那今天不是很忙\n客户：我8点就到公司了，补拉下的功课呗\n销售：[捂脸][捂脸][捂脸]",
+        "reply_minutes": 0.2,
+        "round_count": 76
+      }
+    },
+    {
+      "source_session_id": "wxid_hkef43tqt3i122__wxid_5lj2kdewaoh822__1762475305",
+      "include": true,
+      "reason": "",
+      "category": "节日时令",
+      "topic": "立冬问候",
+      "topic_key": "节日时令_立冬问候",
+      "trigger": "客户对过度热情的立冬祝福表示不适",
+      "opening": "立冬了，天气转凉，记得多穿点衣服保暖哦。",
+      "follow_up": "你那边今天天气怎么样？有没有什么特别的立冬习俗？",
+      "applicable_customer": "愿意聊天气和节气的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 478.5,
+        "customer_reply": "[皱眉]",
+        "conversation_excerpt": "销售：早上好，张哥哥\n销售：希望我哥在这个冬天，🈶衣暖身，🈶人暖心[爱心]，立冬快乐[玫瑰]\n客户：[皱眉]\n客户：你这有点太啥了啊\n销售：生活需要仪式感\n销售：刚睡醒吗\n客户：刚醒\n客户：昨天三点多睡的\n销售：你又干嘛去了",
+        "reply_minutes": 123.7,
+        "round_count": 80
+      }
+    },
+    {
+      "source_session_id": "wxid_xu3vl9h1alz622__MAZHENGMAMIN__1763810102",
+      "include": true,
+      "reason": "",
+      "category": "家庭生活",
+      "topic": "回家与家人相处",
+      "topic_key": "家庭_回家与家人相处",
+      "trigger": "客户提到回家后家人做饭",
+      "opening": "回家后和家人一起吃饭的感觉真好，妈妈做的饭总是最香的。",
+      "follow_up": "你平时回家多吗？最喜欢家里做的哪道菜？",
+      "applicable_customer": "愿意聊家庭生活的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 477.5,
+        "customer_reply": "你坐上车了",
+        "conversation_excerpt": "销售：你快回家吧\n销售：你别和我打电话了\n客户：你坐上车了\n销售：对啊\n客户：我才回去刚吃完饭\n销售：回家就不要和我聊天了\n销售：不影响你\n客户：我妈做的\n客户：么事",
+        "reply_minutes": 71.7,
+        "round_count": 61
+      }
+    },
+    {
+      "source_session_id": "wxid_u5sgisc34njn22__enry111__1764285673",
+      "include": true,
+      "reason": "",
+      "category": "健康习惯",
+      "topic": "身体不适与休息",
+      "topic_key": "健康_身体不适与休息",
+      "trigger": "客户关心对方身体不适并建议多休息",
+      "opening": "身体不舒服的时候，多休息和多喝热水真的很重要。",
+      "follow_up": "你平时身体不舒服时有什么特别的方法缓解吗？",
+      "applicable_customer": "愿意聊健康话题的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 475.5,
+        "customer_reply": "身体不舒服就要多休息，今天记到多喝热水哦",
+        "conversation_excerpt": "销售：波哥抱歉，昨晚回来身体不舒服，躺了会，最后真睡着啦[抱拳][抱拳]\n客户：身体不舒服就要多休息，今天记到多喝热水哦\n客户：亲戚刚来头两天要恼火点，是不是呀？\n客户：有种姨妈神器可以买来试试\n销售：说来听听，是什么神器呀？\n销售：[转圈][转圈]\n客户：缓解痛经，按摩肚子的\n销售：还有这神器",
+        "reply_minutes": 60.0,
+        "round_count": 82
+      }
+    },
+    {
+      "source_session_id": "wxid_deo65bqp4yz322__wxid_w56bqbkoieyn22__1763770087",
+      "include": true,
+      "reason": "",
+      "category": "地域天气",
+      "topic": "成都天气与穿衣",
+      "topic_key": "天气_成都天气与穿衣",
+      "trigger": "客户关心对方是否多带衣服",
+      "opening": "成都的天气最近有点冷，出门记得多带件厚衣服。",
+      "follow_up": "你那边天气怎么样？冬天一般穿什么衣服保暖？",
+      "applicable_customer": "愿意聊天气的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 468.5,
+        "customer_reply": "好的",
+        "conversation_excerpt": "销售：金哥哥，成都的天气也比较凛冽呢！不过也没阻挡我们小伙伴的这颗炙热的心，大家一大早就全部到达了会场了，会议稍后就正式开始了，我一会进去了再给你发消息哈！\n客户：好的\n客户：去没多带点衣服\n销售：带了？一件\n客户：厚的\n销售：就带了这件啊？\n客户：挺好的[强][强]\n客户：你这是在车上啊",
+        "reply_minutes": 14.6,
+        "round_count": 81
+      }
+    },
+    {
+      "source_session_id": "wxid_xuictrjcgrox22__wxid_1k9zr1a3x9xe22__1762473873",
+      "include": true,
+      "reason": "",
+      "category": "兴趣爱好",
+      "topic": "古钱币与五帝钱",
+      "topic_key": "兴趣_古钱币与五帝钱",
+      "trigger": "客户展示古钱币并询问知识",
+      "opening": "早上好，今天心情不错，看到一些有趣的东西，比如古钱币。",
+      "follow_up": "你对古钱币有研究吗？五帝钱分大五帝和小五帝，你知道吗？",
+      "applicable_customer": "对古钱币或收藏感兴趣的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 463.5,
+        "customer_reply": "[偷笑][偷笑][偷笑]",
+        "conversation_excerpt": "销售：早啊哥，烦恼卸载，愉悦上线，所有甜蜜不期而遇。新的一天🌞，冲鸭！\n客户：[偷笑][偷笑][偷笑]\n客户：吃了啥？\n客户：[强]\n客户：知道这是些什么钱吗？\n销售：好像是五帝钱，属于古钱币铸造的铜钱。  \n销售：哥哥我买这个假的有点夸张了[呲牙][呲牙][呲牙]\n客户：五帝有大五帝小五帝，知道不？",
+        "reply_minutes": 8.0,
+        "round_count": 88
+      }
+    },
+    {
+      "source_session_id": "wxid_q9dku3imakvc22__wxid_3xvo71ajhb5j22__1763350607",
+      "include": true,
+      "reason": "",
+      "category": "地域天气",
+      "topic": "老家下雪",
+      "topic_key": "天气_老家下雪",
+      "trigger": "客户提到老家下雪了",
+      "opening": "听说你老家下雪了，真羡慕，我们这边还没动静呢。",
+      "follow_up": "你老家下雪的时候一般会做什么？有没有什么特别的雪景？",
+      "applicable_customer": "愿意聊天气和家乡的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 459.5,
+        "customer_reply": "有",
+        "conversation_excerpt": "销售：李大哥你昨天休息没\n客户：有\n销售：那就好哦\n销售：不然这谁受得了哦\n客户：嗯嗯\n客户：我们老家下雪了\n销售：啊？\n销售：就下雪了？",
+        "reply_minutes": 32.3,
+        "round_count": 82
+      }
+    },
+    {
+      "source_session_id": "wxid_u5sgisc34njn22__wxid_yzaedq1wvgwv11__1763681050",
+      "include": true,
+      "reason": "",
+      "category": "人生经历",
+      "topic": "旅途中的暖心小事",
+      "topic_key": "人生_旅途暖心",
+      "trigger": "客户分享网约车司机帮妻子卖饰品的故事",
+      "opening": "今天在路上遇到一件挺暖心的事，一个网约车师傅在车上放了他老婆手工做的饰品，说是帮衬家里，感觉挺有爱的。",
+      "follow_up": "你平时出门也会留意到这种小故事吗？",
+      "applicable_customer": "喜欢听生活故事的客户",
+      "risk": "low",
+      "evidence": {
+        "interaction_score": 454.5,
+        "customer_reply": "妍宝早上好[玫瑰][玫瑰][玫瑰]",
+        "conversation_excerpt": "销售：打车去高铁🚄 出发成都参加荣魁论坛大会了[耶][耶][耶][耶]\n销售：岳叔，这网约车师傅太有爱了，就是他老婆平时摆摊的，他老婆带两个小孩蛮辛苦的，他就放在网约车上给他老婆销售。我花了50块钱把他这些饰品全部买下了\n客户：妍宝早上好[玫瑰][玫瑰][玫瑰]\n客户：这么早就出发了？\n销售：10:10的高铁\n销售：因为贵阳早上蛮堵车的，所以我提前就出出发了\n客户：你们去了几个人\n客户：[拥抱][拥抱][拥抱]有大爱的妍宝，你买这么多布偶包里能装下？[偷笑]\n销售：我把它寄存在北站的那个寄存处了，回来的时候取",
+        "reply_minutes": 1.3,
+        "round_count": 64
+      }
+    }
+  ]
+}

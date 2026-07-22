@@ -1,0 +1,10 @@
+.topic-toolbar{grid-template-columns:220px minmax(260px,1fr) 180px}
+.topic-card h3{font:24px Georgia,"Songti SC",serif;margin:10px 0 0}
+.topic-key{font-size:11px;color:var(--muted);margin:16px 0 0}
+.topic-card details{margin-top:18px;border-top:1px dashed var(--line);padding-top:14px}
+.topic-card summary{cursor:pointer;color:var(--green);font-size:13px;font-weight:700}
+.topic-card pre{white-space:pre-wrap;background:#f0eee5;padding:14px;font:12px/1.65 ui-monospace,monospace;max-height:260px;overflow:auto}
+.real-reply{font-size:13px;line-height:1.6}
+.risk{padding:2px 6px;border-radius:2px}
+.risk.low{background:#e2efdf;color:#1d694c}.risk.medium{background:#fff0c8;color:#805c00}.risk.high{background:#ffe0d8;color:#a33a20}
+@media(max-width:900px){.topic-toolbar{grid-template-columns:1fr}}

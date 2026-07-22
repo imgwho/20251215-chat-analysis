@@ -7,3 +7,14 @@
 - `generate_divergent_topics.py`：发散式聊点生成与评测版本
 
 主分析流程仍由根目录 `main.py` 启动。后续如需产品化，再统一为命令行子命令。
+
+## 单表互动聊点 v2
+
+新版保留原入口，同时新增：
+
+```bash
+python generate_conversations.py --single-table --limit 120
+python generate_topics_ai_driven.py --candidate-limit 80 --batch-size 8
+```
+
+第一步只使用消息表按 6 小时切分 Session 并计算互动分；第二步调用 DeepSeek 做八类分类、`topic_key` 提炼和轻度整理。API Key 使用环境变量 `DEEPSEEK_API_KEY` 或被忽略的 `config.local.yaml`。

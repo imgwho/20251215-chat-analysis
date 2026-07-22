@@ -5,10 +5,15 @@
 将提取的数据转换为适合AI分析的对话流格式
 """
 
+import argparse
+import json
 import logging
-from typing import Dict, List, Any
+import os
+from typing import Dict, List, Any, Optional
 from datetime import datetime
 from utils import format_timestamp, calculate_duration
+
+import duckdb
 
 class ConversationGenerator:
     """对话流生成器"""
@@ -196,3 +201,185 @@ class ConversationGenerator:
         lines.append("="*60)
         
         return "\n".join(lines)
+
+
+class SingleTableSessionGenerator:
+    """仅基于消息表生成可解释的互动片段，不依赖订单或客户画像。"""
+
+    SESSION_GAP_SECONDS = 6 * 60 * 60
+    SHORT_REPLIES = {"嗯", "哦", "好", "好的", "行", "哈哈", "呵呵", "知道", "收到", "嗯嗯", "是"}
+
+    def __init__(self, csv_path: str, logger: Optional[logging.Logger] = None):
+        self.csv_path = csv_path
+        self.logger = logger or logging.getLogger(__name__)
+
+    def generate(self, limit: int = 120) -> Dict[str, Any]:
+        """在 DuckDB 中完成切段和初筛，只把高互动候选加载到 Python。"""
+        con = duckdb.connect()
+        con.execute("PRAGMA threads=4")
+        con.execute("PRAGMA memory_limit='4GB'")
+        escaped_path = self.csv_path.replace("'", "''")
+        self.logger.info("读取单表消息并按 6 小时切分 Session...")
+        con.execute(f"""
+            CREATE TEMP TABLE valid_messages AS
+            SELECT
+                CAST(UserName AS VARCHAR) AS sales_id,
+                CAST(Talker AS VARCHAR) AS customer_id,
+                TRY_CAST(Time AS BIGINT) AS message_time,
+                TRY_CAST(IsSender AS INTEGER) AS is_sender,
+                TRY_CAST(Type AS INTEGER) AS message_type,
+                TRY_CAST(Status AS INTEGER) AS status,
+                TRY_CAST(Direct AS INTEGER) AS direct,
+                CAST(Content AS VARCHAR) AS content
+            FROM read_csv_auto('{escaped_path}', header=true, all_varchar=true,
+                ignore_errors=true, sample_size=200000)
+            WHERE TRY_CAST(Status AS INTEGER) = 0
+              AND UserName IS NOT NULL AND Talker IS NOT NULL
+              AND TRY_CAST(Time AS BIGINT) > 0
+              AND (TRY_CAST(IsSender AS INTEGER) = 0 OR COALESCE(TRY_CAST(Direct AS INTEGER), 0) NOT IN (2, 3))
+        """)
+        con.execute(f"""
+            CREATE TEMP TABLE sessionized AS
+            WITH marked AS (
+                SELECT *,
+                    CASE WHEN LAG(message_time) OVER (
+                        PARTITION BY sales_id, customer_id ORDER BY message_time
+                    ) IS NULL OR message_time - LAG(message_time) OVER (
+                        PARTITION BY sales_id, customer_id ORDER BY message_time
+                    ) > {self.SESSION_GAP_SECONDS} THEN 1 ELSE 0 END AS new_session
+                FROM valid_messages
+            )
+            SELECT *, SUM(new_session) OVER (
+                PARTITION BY sales_id, customer_id ORDER BY message_time
+                ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+            ) AS session_no
+            FROM marked
+        """)
+        rows = con.execute(f"""
+            WITH with_turns AS (
+                SELECT *, CASE WHEN LAG(is_sender) OVER (
+                    PARTITION BY sales_id, customer_id, session_no ORDER BY message_time
+                ) IS NULL OR is_sender <> LAG(is_sender) OVER (
+                    PARTITION BY sales_id, customer_id, session_no ORDER BY message_time
+                ) THEN 1 ELSE 0 END AS new_turn
+                FROM sessionized
+            ), metrics AS (
+                SELECT sales_id, customer_id, session_no,
+                    MIN(message_time) AS start_time,
+                    MAX(message_time) AS end_time,
+                    SUM(CASE WHEN is_sender=1 AND message_type=1 AND LENGTH(TRIM(content))>0 THEN 1 ELSE 0 END) AS sales_message_count,
+                    SUM(CASE WHEN is_sender=0 AND message_type=1 AND LENGTH(TRIM(content))>0 THEN 1 ELSE 0 END) AS customer_message_count,
+                    SUM(new_turn) AS turn_block_count,
+                    SUM(CASE WHEN is_sender=0 AND message_type=1 THEN LENGTH(COALESCE(content,'')) ELSE 0 END) AS customer_text_length,
+                    SUM(CASE WHEN is_sender=0 AND message_type<>1 THEN 1 ELSE 0 END) AS customer_aux_count,
+                    MIN(CASE WHEN is_sender=1 AND message_type=1 THEN message_time END) AS first_sales_time,
+                    MIN(CASE WHEN is_sender=0 AND message_type=1 THEN message_time END) AS first_customer_time
+                FROM with_turns
+                GROUP BY sales_id, customer_id, session_no
+            )
+            SELECT *, FLOOR(turn_block_count / 2.0) AS round_count
+            FROM metrics
+            WHERE sales_message_count >= 1 AND customer_message_count >= 1
+              AND FLOOR(turn_block_count / 2.0) >= 2
+              AND first_customer_time > first_sales_time
+            ORDER BY (customer_message_count*2 + FLOOR(turn_block_count/2.0)*3
+                + LEAST(customer_text_length/20.0,5)
+                + CASE WHEN first_customer_time-first_sales_time<=3600 THEN 3 ELSE 0 END) DESC
+            LIMIT {int(limit * 3)}
+        """).fetchall()
+        columns = [item[0] for item in con.description]
+        candidates = []
+        for row in rows:
+            metric = dict(zip(columns, row))
+            messages = self._load_messages(con, metric)
+            candidate = self._build_candidate(metric, messages)
+            if candidate and candidate["interaction_score"] > 0:
+                candidates.append(candidate)
+        con.close()
+        candidates.sort(key=lambda item: item["interaction_score"], reverse=True)
+        candidates = candidates[:limit]
+        return {
+            "source": os.path.basename(self.csv_path),
+            "generated_at": datetime.now().isoformat(timespec="seconds"),
+            "session_gap_hours": 6,
+            "scoring_version": "interaction_v1",
+            "total_candidates": len(candidates),
+            "sessions": candidates,
+        }
+
+    def _load_messages(self, con: duckdb.DuckDBPyConnection, metric: Dict[str, Any]) -> List[Dict[str, Any]]:
+        rows = con.execute("""
+            SELECT message_time, is_sender, message_type, direct, content
+            FROM sessionized
+            WHERE sales_id=? AND customer_id=? AND session_no=?
+            ORDER BY message_time
+        """, [metric["sales_id"], metric["customer_id"], metric["session_no"]]).fetchall()
+        return [{"time": r[0], "sender": "sales" if r[1] == 1 else "customer",
+                 "type": r[2], "direct": r[3], "content": r[4] or ""} for r in rows]
+
+    def _build_candidate(self, metric: Dict[str, Any], messages: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+        text_messages = [m for m in messages if m["type"] == 1 and m["content"].strip()]
+        first_customer_index = next((i for i, m in enumerate(text_messages) if m["sender"] == "customer"), None)
+        if first_customer_index is None:
+            return None
+        sales_before_reply = [m for m in text_messages[:first_customer_index] if m["sender"] == "sales"]
+        if not sales_before_reply:
+            return None
+        opening = sales_before_reply[-1]
+        first_reply = text_messages[first_customer_index]
+        reply_minutes = max(0, round((first_reply["time"] - opening["time"]) / 60, 1))
+        customer_texts = [m["content"].strip() for m in text_messages if m["sender"] == "customer"]
+        short_count = sum(text in self.SHORT_REPLIES or len(text) <= 2 for text in customer_texts)
+        sales_count = int(metric["sales_message_count"])
+        customer_count = int(metric["customer_message_count"])
+        round_count = int(metric["round_count"])
+        base_score = customer_count * 2 + round_count * 3 + min(int(metric["customer_text_length"]) / 20, 5)
+        base_score += 3 if reply_minutes <= 60 else 0
+        base_score += min(int(metric["customer_aux_count"]), 3) * 0.5
+        low_value_ratio = short_count / max(customer_count, 1)
+        if low_value_ratio >= 0.7:
+            base_score *= 0.55
+        if sales_count >= customer_count * 4:
+            base_score *= 0.65
+        excerpt_messages = text_messages[max(0, first_customer_index - 2):first_customer_index + 7]
+        excerpt = "\n".join(f"{'销售' if m['sender']=='sales' else '客户'}：{m['content']}" for m in excerpt_messages)
+        session_id = f"{metric['sales_id']}__{metric['customer_id']}__{int(metric['start_time'])}"
+        return {
+            "session_id": session_id,
+            "sales_id": metric["sales_id"],
+            "customer_id": metric["customer_id"],
+            "start_time": int(metric["start_time"]),
+            "end_time": int(metric["end_time"]),
+            "opening_message": opening["content"].strip(),
+            "customer_reply": first_reply["content"].strip(),
+            "conversation_excerpt": excerpt,
+            "reply_minutes": reply_minutes,
+            "sales_message_count": sales_count,
+            "customer_message_count": customer_count,
+            "round_count": round_count,
+            "customer_text_length": int(metric["customer_text_length"]),
+            "customer_aux_count": int(metric["customer_aux_count"]),
+            "low_value_reply_ratio": round(low_value_ratio, 3),
+            "interaction_score": round(base_score, 2),
+        }
+
+
+def generate_single_table_sessions(csv_path: str, output_path: str, limit: int = 120) -> Dict[str, Any]:
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    result = SingleTableSessionGenerator(csv_path).generate(limit=limit)
+    os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
+    with open(output_path, "w", encoding="utf-8") as handle:
+        json.dump(result, handle, ensure_ascii=False, indent=2)
+    logging.info("已生成 %s 个互动候选：%s", result["total_candidates"], output_path)
+    return result
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="从单张消息表生成高互动 Session")
+    parser.add_argument("--single-table", action="store_true", help="运行单表 Session 流水线")
+    parser.add_argument("--input", default="e_vdata_message_202511.csv")
+    parser.add_argument("--output", default="output_202511/interaction_sessions_v2.json")
+    parser.add_argument("--limit", type=int, default=120)
+    args = parser.parse_args()
+    if args.single_table:
+        generate_single_table_sessions(args.input, args.output, args.limit)
