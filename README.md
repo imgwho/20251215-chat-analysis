@@ -1,658 +1,275 @@
 # 真实互动聊点发现系统
 
-> 只使用一张聊天消息表，从真实客户回复和持续交流中发现值得复用的生活话题。
+从历史聊天中发现真正引发过客户回复和持续交流的生活话题，并将真实互动证据整理为可检索、可解释的聊点库。
 
-[打开新版 Dashboard](./index.html) · [查看旧版 Dashboard](./archive/dashboard_v1/index.html) · [新版聊点报告](./output_202511/v2/topics.md)
+[在线 Dashboard](https://imgwho.github.io/20251215-chat-analysis/) · [旧版 Dashboard](https://imgwho.github.io/20251215-chat-analysis/archive/dashboard_v1/index.html) · [新版聊点报告](output_202511/v2/topics.md) · [v2 方法说明](docs/interaction-topics-v2.md)
 
-## 展示亮点
+## 项目定位
 
-- **单表分析**：新版只依赖 `e_vdata_message_202511.csv`，无需订单或客户画像。
-- **互动片段**：按 `UserName + Talker` 排序，以 6 小时无消息作为 Session 边界。
-- **客观评分**：使用客户回复数、互动轮次、文字长度和首次回复速度计算互动分。
-- **轻度提炼**：DeepSeek 只输出八类分类、`topic_key`、一个主话术和一个追问。
-- **真实证据**：每条聊点保留客户真实回复、原始片段与互动指标。
-- **版本保留**：旧脚本、旧输出和旧 Dashboard 均保存在 `archive/` 或原输出目录中。
+当前主流程只使用一张聊天表：
 
-线上 Dashboard 为纯静态 GitHub Pages，不依赖 Python 服务器。互动分衡量回复与持续交流，不代表成交概率。
+```text
+e_vdata_message_202511.csv
+```
 
-## 推荐运行方式
+系统不预测成交，也不依赖订单、客户画像或 AI 主观效果分。它只回答一个问题：
+
+> 哪些话题曾经引发客户真实回复，并推动了持续交流？
+
+旧版 Hunting/Farming 多表分析仍作为兼容能力保留在 `src/chat_analysis/legacy_pipeline/`，但不再是当前推荐流程。
+
+## 当前成果
+
+- 从约 4.5GB 的 2025 年 11 月消息表中提取互动片段。
+- 按 6 小时无消息边界切分 Session。
+- 生成 120 个高互动候选片段，覆盖 64 个销售账号。
+- DeepSeek 分批提炼 70 个多样化候选。
+- 最终生成 42 条聊点，覆盖 8 个一级分类。
+- 每条聊点均保留客户真实回复、原始互动片段、互动分、轮次和回复时间。
+
+八个固定分类为：
+
+```text
+家庭生活  工作事业  健康习惯  饮食生活
+地域天气  兴趣爱好  节日时令  人生经历
+```
+
+## 处理流程
+
+```text
+e_vdata_message_202511.csv
+        ↓
+过滤无效、群发和自动消息
+        ↓
+按 UserName + Talker + 6小时间隔切分 Session
+        ↓
+保留双方真实互动且至少两个轮次的片段
+        ↓
+根据回复、轮次、文字长度和回复速度计算互动分
+        ↓
+DeepSeek 提取 category、topic 和 topic_key
+        ↓
+按 category + topic_key 聚合去重
+        ↓
+生成“推荐开场 + 一个追问 + 真实互动证据”
+        ↓
+JSON / Markdown / GitHub Pages Dashboard
+```
+
+互动分的基础公式为：
+
+```text
+客户回复次数 × 2
++ 互动轮次数 × 3
++ 客户文字长度得分（最多 5 分）
++ 60 分钟内首次回复奖励（3 分）
++ 非文字互动辅助分
+```
+
+客户大量使用“嗯、哦、好、哈哈”等短回复，或销售连续发送大量消息而客户很少回复时，系统会进行降权。
+
+## AI 的职责边界
+
+DeepSeek 只负责：
+
+1. 判断真实片段讨论的生活话题。
+2. 从八类中选择一级分类。
+3. 生成稳定的 `topic_key`。
+4. 在不虚构经历的前提下轻度整理主动开场。
+5. 生成一个自然的后续追问。
+
+AI 不负责互动效果评分，也不再强制使用“小姑娘请教前辈”、固定称呼、三个追问或大量表情。
+
+## 快速开始
+
+### 1. 安装依赖
+
+建议使用 Python 3.8 或更高版本：
+
+```bash
+pip install -r requirements.txt
+```
+
+### 2. 准备消息表
+
+将 `e_vdata_message_202511.csv` 放在项目根目录。新版使用以下字段：
+
+| 字段 | 用途 |
+|---|---|
+| `UserName` | 销售账号 |
+| `Talker` | 客户账号 |
+| `Time` | 消息时间戳 |
+| `IsSender` | 区分销售和客户 |
+| `Direct` | 识别人工、群发和自动消息 |
+| `Type` | 区分文字与辅助互动信号 |
+| `Status` | 过滤无效消息 |
+| `Content` | 消息正文 |
+
+### 3. 配置 DeepSeek
+
+公开配置位于 `config.yaml`。API Key 不应写入该文件，可选择以下任一方式。
+
+环境变量：
+
+```powershell
+$env:DEEPSEEK_API_KEY="你的Key"
+```
+
+或者创建不会被 Git 跟踪的 `config.local.yaml`：
+
+```yaml
+api:
+  deepseek_key: "你的Key"
+```
+
+可参考 [config.example.yaml](config.example.yaml)。
+
+### 4. 运行完整新版流程
 
 ```bash
 python scripts/run_interaction_pipeline.py
 ```
 
-只重新生成 Session 或聊点：
+也可以分步执行：
 
 ```bash
+# 只生成 Session 和互动分
 python scripts/generate_sessions.py --limit 120
+
+# 只调用 DeepSeek 生成聊点
 python scripts/generate_topics.py --candidate-limit 80 --batch-size 8
 ```
 
-核心实现位于 `src/chat_analysis/`；根目录旧脚本为兼容包装器。新版输出位于 `output_202511/v2/`，旧版脚本和 Dashboard 位于 `archive/`。
+## 输出文件
 
----
+新版结果统一位于 `output_202511/v2/`：
 
-# 完整技术文档
+| 文件 | 说明 |
+|---|---|
+| `interaction_sessions.json` | 高互动 Session、评分和真实证据 |
+| `topics.json` | Dashboard 使用的结构化聊点 |
+| `topics.md` | 便于人工审阅的聊点报告 |
 
- ## 📋 项目概述
+互动分只衡量回复和持续交流，不代表成交概率或因果效果。
 
-### 项目目标
+## Dashboard
 
-从历史销售对话数据中，提取优秀销售的成交对话，使用DeepSeek AI分析并生成可复用的话术库，用于培训新员工。
+根目录 `index.html` 是纯静态 GitHub Pages 入口，不依赖 Python、后端服务或数据库。
 
-### 核心功能
+Dashboard 支持：
 
-1. **数据提取**：从订单表、聊天记录表、员工表中提取Top销售和Top客户的对话
-2. **对话生成**：将原始数据转换为结构化的对话流
-3. **AI分析**：使用DeepSeek API分析对话，提取话术片段
-4. **话术库生成**：汇总、去重、评分，生成可用的话术库
+- 按八类话题筛选；
+- 按风险等级筛选；
+- 搜索话题、推荐开场和客户回复；
+- 查看互动分、轮次和回复速度；
+- 展开真实客户回复与原始互动片段；
+- 跳转到旧版 Dashboard 对比方法演进。
 
-### 技术栈
+推送到 `main` 后，[Pages 工作流](.github/workflows/pages.yml) 会自动发布站点。
 
-- **Python 3.8+**
-- **DuckDB**：内存数据库，处理CSV文件
-- **DeepSeek API**：AI对话分析
-- **Pandas**：数据处理
-- **YAML**：配置管理
+## 目录结构
 
-***
-
-## 🏗️ 系统架构
-
-### 整体流程
-
-```
-CSV数据文件
-    ↓
-[步骤1] 数据提取 (extract_data.py)
-    - 筛选Top销售
-    - 提取Top客户
-    - 关联微信ID
-    - 提取对话记录
-    ↓
-[步骤2] 对话生成 (generate_conversations.py)
-    - 格式化对话文本
-    - 添加元数据
-    - 生成对话流JSON
-    ↓
-[步骤3] AI分析 (analyze_with_ai.py)
-    - 整体风格分析
-    - 单次对话分析
-    - 提取话术片段
-    ↓
-[步骤4] 话术库生成 (generate_library.py)
-    - 话术评分
-    - 去重排序
-    - 导出多种格式
-    ↓
-输出文件：
-- JSON格式（原始数据）
-- Excel格式（便于筛选）
-- Markdown格式（便于阅读）
-```
-
-
-### 核心数据映射关系
-
-**关键！这是最重要的部分：**
-
-```
-订单表 (e_product_order_list.csv)
-├─ acc (销售ID) → 员工表.id
-├─ user_id (会员ID) → wechat_phones表.user
-├─ check_time (下单时间)
-└─ total_price/raise_price/discount (订单金额)
-
-员工表 (bi_e_admin.csv)
-├─ id (销售ID)
-├─ username (销售姓名)
-├─ number (工号)
-└─ work_days (入职天数)
-
-微信ID桥接表 (e_vdata_wechat_phones.csv) ★核心★
-├─ UserId (销售ID) ← 关联订单表.acc
-├─ user (会员ID) ← 关联订单表.user_id
-└─ UserName (客户微信ID) → 聊天记录表.Talker
-
-聊天记录表 (e_vdata_message_202511.csv)
-├─ UserId (销售ID)
-├─ Talker (客户微信ID) ← 关联wechat_phones表.UserName
-├─ Time (消息时间戳)
-├─ IsSender (1=销售发送，0=客户发送)
-├─ Type (1=文本消息)
-└─ Content (消息内容)
-```
-
-**数据流转路径**：
-
-```
-订单表.user_id (数字ID: 3358251)
-    ↓ 通过wechat_phones表桥接
-wechat_phones.UserName (微信ID: wxid_xxx)
-    ↓ 匹配聊天记录
-聊天记录表.Talker (微信ID: wxid_xxx)
-```
-
-
-***
-
-## 📁 文件结构
-
-```
-项目根目录/
-├── config.yaml                    # 配置文件
-├── main.py                        # 主控脚本
-├── utils.py                       # 工具函数
-├── extract_data.py                # 数据提取模块
-├── generate_conversations.py      # 对话生成模块
-├── analyze_with_ai.py             # AI分析模块
-├── generate_library.py            # 话术库生成模块
-├── requirements.txt               # 依赖包
+```text
+.
+├─ index.html                         # GitHub Pages 新版入口
+├─ config.yaml                        # 可提交配置
+├─ config.example.yaml                # 配置示例
+├─ requirements.txt
 │
-├── 数据文件/ (放项目根目录)
-│   ├── e_product_order_list.csv
-│   ├── e_vdata_message_202511.csv
-│   ├── bi_e_admin.csv
-│   └── e_vdata_wechat_phones.csv
+├─ src/chat_analysis/                 # 正式实现
+│  ├─ config.py                       # 配置加载与本地覆盖
+│  ├─ session_extractor.py            # Session 切分与证据提取
+│  ├─ interaction_scoring.py          # 客观互动评分
+│  ├─ topic_extractor.py              # DeepSeek 提炼与话题聚合
+│  ├─ utils.py
+│  └─ legacy_pipeline/                # 旧版 Hunting/Farming 流程
 │
-└── output_202511/                 # 输出目录（自动创建）
-    ├── 01_extracted_data.json
-    ├── 02_conversations.json
-    ├── 03_analysis_results.json
-    ├── script_library.json
-    ├── script_library.xlsx
-    ├── script_library.md
-    ├── excluded_records.log
-    └── analysis.log
+├─ scripts/                           # 推荐命令入口
+│  ├─ run_interaction_pipeline.py
+│  ├─ generate_sessions.py
+│  ├─ generate_topics.py
+│  └─ run_legacy_pipeline.py
+│
+├─ dashboard/assets/                  # 新版静态资源
+├─ output_202511/v2/                  # 新版结构化输出
+├─ docs/                              # 当前与历史文档真源
+├─ tests/                             # Session、评分和聚合测试
+└─ archive/
+   ├─ dashboard_v1/                   # 自包含旧版 Dashboard
+   ├─ experimental/                   # 规则和发散生成实验
+   └─ v1/                             # 旧版 AI 生成脚本
 ```
 
+根目录的 `main.py`、`generate_conversations.py`、`generate_topics_ai_driven.py`、`extract_data.py`、`analyze_with_ai.py`、`generate_library.py` 和 `utils.py` 是兼容包装器，真实实现均位于 `src/chat_analysis/`。
 
-***
+## 配置项
 
-## ⚙️ 配置说明 (config.yaml)
+新版主要配置：
 
 ```yaml
-# API配置
-api:
-  deepseek_key: "sk-xxxxxxxxxxxxxxxx"  # DeepSeek API密钥
-  base_url: "https://api.deepseek.com"
-  model: "deepseek-chat"
-  temperature: 0.3                      # 控制AI创造性（0-1）
-  max_tokens: 4096
-  retry_times: 3                        # 失败重试次数
-  retry_delay: 5                        # 重试延迟（秒）
-
-# 分析参数
-analysis:
-  month: "2025-11"                      # 分析月份 YYYY-MM
-  top_sales_count: 3                    # 选取Top N销售
-  top_customers_per_sales: 5            # 每个销售选Top N客户
-  min_order_amount: 99                  # 最低订单金额（元）
-  min_interaction: 2                    # 最少互动消息数
-
-# 文件路径
-paths:
-  order_csv: "e_product_order_list.csv"
-  message_csv: "e_vdata_message_202511.csv"
-  employee_csv: "bi_e_admin.csv"
-  wechat_phones_csv: "e_vdata_wechat_phones.csv"  # 必须！
-  output_dir: "output_202511"
-
-# 输出选项
-output:
-  save_conversations: true
-  save_analysis: true
-  save_library: true
-  formats: ["json", "excel", "markdown"]
-
-# 日志配置
-logging:
-  level: "INFO"
-  save_log: true
-  log_file: "analysis.log"
-  excluded_log: "excluded_records.log"
+interaction_pipeline:
+  session_gap_hours: 6
+  candidate_limit: 120
+  ai_candidate_limit: 80
+  batch_size: 8
+  max_per_topic: 2
+  max_per_category: 8
+  excluded_direct: [2, 3]
 ```
 
+当前部分参数仍由模块默认值承接；`config.yaml` 是统一配置入口，后续扩展时应避免重新在脚本中散落常量。
 
-***
+## 旧版兼容流程
 
-## 🚀 运行步骤
-
-### 1. 环境准备
+如需运行历史 Hunting/Farming 多表分析：
 
 ```bash
-# 安装依赖
-pip install -r requirements.txt
-
-# requirements.txt 内容：
-duckdb>=0.9.0
-pandas>=2.0.0
-pyyaml>=6.0
-requests>=2.31.0
-openpyxl>=3.1.0
-tqdm>=4.66.0
+python scripts/run_legacy_pipeline.py
 ```
 
+该流程需要订单、员工、联系人和微信映射等额外 CSV。详细说明见：
 
-### 2. 准备数据文件
+- [旧版系统说明](docs/legacy-system.md)
+- [历史业务规则](docs/business-rules.md)
+- [数据库字段说明](docs/database-schema.md)
+- [旧版聊点设计](docs/topic-design.md)
+- [旧版评测体系](docs/evaluation.md)
 
-将以下CSV文件放在项目根目录：
-
-- `e_product_order_list.csv` - 订单表
-- `e_vdata_message_202511.csv` - 聊天记录表（按月）
-- `bi_e_admin.csv` - 员工表
-- `e_vdata_wechat_phones.csv` - 微信ID映射表
-
-
-### 3. 配置文件
-
-编辑 `config.yaml`：
-
-- 设置DeepSeek API Key
-- 设置分析月份
-- 确认CSV文件路径
-
-
-### 4. 运行
+## 测试
 
 ```bash
-python main.py
+python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
+当前测试覆盖：
 
-### 5. 查看结果
+- 6 小时 Session 切分；
+- 双向互动和证据提取；
+- 短回复降权；
+- `category + topic_key` 聚合；
+- 同一话题保留互动分最高的两个表达版本。
 
-- **Excel格式**：`output_202511/script_library.xlsx` - 可筛选、排序
-- **Markdown格式**：`output_202511/script_library.md` - 可阅读
-- **日志文件**：`output_202511/analysis.log` - 运行详情
+## 数据与安全
 
-***
+- `config.local.yaml`、原始 CSV、压缩备份和临时输出均由 `.gitignore` 管理。
+- 不要将 DeepSeek Key、数据库密码或其他凭据提交到 Git。
+- `output_202511/` 中包含历史聊天证据；公开或共享仓库前应根据实际用途完成授权和脱敏检查。
+- 图片、语音和表情可作为参与度辅助信号，但不会作为 AI 生成正文。
 
-## 🔍 数据提取逻辑详解
+## 技术栈
 
-### Top销售筛选
+- Python
+- DuckDB
+- Requests
+- PyYAML
+- DeepSeek API
+- 原生 HTML / CSS / JavaScript
+- GitHub Actions / GitHub Pages
 
-```sql
-SELECT 
-    销售ID,
-    订单数,
-    客户数,
-    总营业额
-FROM 订单表
-WHERE 
-    trash = 0 (非作废)
-    AND is_self_buy = 0 (非自购)
-    AND 下单时间 IN 指定月份
-GROUP BY 销售ID
-HAVING 总营业额 >= 99元
-ORDER BY 总营业额 DESC
-LIMIT 3
-```
+## 文档
 
+- [单表真实互动聊点流水线 v2](docs/interaction-topics-v2.md)
+- [脚本入口说明](scripts/README.md)
+- [历史版本归档说明](archive/README.md)
 
-### Top客户筛选
-
-```sql
-WITH daily_orders AS (
-    按自然日汇总订单金额
-),
-valid_orders AS (
-    筛选 >= 99元的订单，并按时间编号
-),
-first_orders AS (
-    找出每个客户的首单
-)
-SELECT 客户ID, 首单时间, 首单金额, 累计消费
-ORDER BY 累计消费 DESC
-LIMIT 5
-```
-
-
-### 微信ID查询
-
-```sql
-SELECT UserName as 微信ID
-FROM e_vdata_wechat_phones
-WHERE 
-    UserId = 销售ID
-    AND user = 会员ID (订单表的user_id)
-```
-
-
-### 对话记录提取
-
-```sql
-SELECT Time, IsSender, Content
-FROM 聊天记录表
-WHERE 
-    UserId = 销售ID
-    AND Talker = 微信ID (从wechat_phones表查到)
-    AND Type = 1 (文本消息)
-    AND Time BETWEEN 首单前1天 AND 首单当天
-ORDER BY Time
-```
-
-**时间范围策略**：
-
-1. 先查询：首单前1天00:00 ~ 首单当天23:59
-2. 如未找到，扩展为：首单前7天 ~ 首单当天
-
-***
-
-## 🤖 AI分析逻辑
-
-### 整体风格分析
-
-**输入**：销售的所有对话记录
-**输出**：
-
-```json
-{
-  "overall_rating": "整体评价",
-  "communication_style": ["专业", "亲和"],
-  "core_strengths": ["优势1", "优势2"],
-  "signature_scripts": ["话术1", "话术2"],
-  "improvement_suggestions": ["建议1", "建议2"]
-}
-```
-
-
-### 单次对话分析
-
-**输入**：单个客户对话
-**输出**：
-
-```json
-{
-  "conversation_id": "Sales_xxx_Customer_xxx",
-  "customer_value": 订单金额,
-  "script_segments": [
-    {
-      "stage": "破冰期/需求挖掘/产品介绍/异议处理/促成交易",
-      "trigger_condition": "触发条件",
-      "script_content": "话术内容",
-      "customer_reaction": "客户反应",
-      "effectiveness": "成功/一般/失败"
-    }
-  ]
-}
-```
-
-
-### 话术评分公式
-
-```
-综合得分 = 转化率 × 0.4 + 客单价权重 × 0.4 + 使用频次权重 × 0.2
-
-其中：
-- 转化率 = 成功次数 / 总使用次数
-- 客单价权重 = min(平均客单价 / 20000, 1.0)
-- 使用频次权重 = min(使用次数 / 10, 1.0)
-```
-
-
-***
-
-## ⚠️ 常见问题排查
-
-### 问题1：找不到对话记录
-
-**症状**：所有客户都显示"无对话记录"
-
-**原因**：
-
-1. 缺少 `e_vdata_wechat_phones.csv` 文件
-2. wechat_phones表中没有该销售的数据
-3. 时间范围内确实没有对话
-
-**解决**：
-
-```python
-# 检查wechat_phones表
-SELECT COUNT(*) FROM wechat_phones WHERE UserId = 销售ID;
-
-# 检查是否能找到微信ID
-SELECT * FROM wechat_phones 
-WHERE UserId = 销售ID AND user = 会员ID;
-```
-
-
-### 问题2：GROUP BY错误
-
-**症状**：`column must appear in GROUP BY clause`
-
-**原因**：DuckDB要求GROUP BY使用完整表达式，不能用别名
-
-**解决**：
-
-```sql
--- 错误
-GROUP BY customer_id, order_date
-
--- 正确
-GROUP BY CAST(user_id AS BIGINT), DATE_TRUNC('day', ...)
-```
-
-
-### 问题3：类型转换错误
-
-**症状**：`Could not convert string to INT64`
-
-**原因**：CSV字段包含非数字值（使用all_varchar=1后）
-
-**解决**：
-
-```sql
--- 使用TRY_CAST过滤
-WHERE TRY_CAST(user AS BIGINT) IS NOT NULL
-  AND TRY_CAST(user AS BIGINT) = 目标值
-```
-
-
-### 问题4：AI分析失败
-
-**症状**：所有对话分析都返回"分析失败"
-
-**原因**：
-
-1. API Key无效
-2. 网络问题
-3. 返回的JSON格式不正确
-
-**解决**：
-
-```python
-# 检查API响应
-response = self._call_deepseek_api(prompt)
-print(f"原始响应: {response[:500]}")
-
-# 添加JSON清理
-response = response.strip()
-if response.startswith('```
-    response = response[7:]
-```
-
-
-### 问题5：内存不足
-
-**症状**：处理大量对话时崩溃
-
-**解决**：
-
-- 减少 `top_sales_count` 和 `top_customers_per_sales`
-- 分批处理，修改main.py循环逻辑
-- 限制对话文本长度（已在代码中实现）
-
----
-
-## 📊 输出文件说明
-
-### script_library.xlsx
-
-**话术库表**：
-
-- 排名、对话阶段、话术内容、触发条件
-- 转化率、平均客单价、使用次数
-- 来源销售、示例对话ID
-
-**销售总结表**：
-
-- 销售姓名、工号、部门、入职天数
-- 分析对话数、整体评价
-- 沟通风格、核心优势
-
-
-### script_library.md
-
-- Top 10 高转化话术
-- 分阶段话术库（破冰、挖掘、介绍、处理、促成）
-- 优秀销售风格总结
-
-
-### excluded_records.log
-
-记录被排除的数据及原因：
-
-- 无符合条件的客户
-- 找不到微信ID
-- 无对话记录
-- 消息数不足
-
----
-
-## 🔧 关键代码说明
-
-### extract_data.py 核心方法
-
-```
-extract_top_sales()          # 提取Top销售
-_enrich_employee_info()      # 关联员工信息
-_get_top_customers()         # 获取Top客户
-_get_wechat_id()            # 查询微信ID（关键！）
-_extract_customer_conversations()  # 提取对话
-```
-
-
-### generate_conversations.py
-
-```
-generate_all()              # 生成所有对话流
-_build_conversation_text()  # 构建对话文本（AI分析用）
-```
-
-
-### analyze_with_ai.py
-
-```
-analyze_all()               # 批量分析
-_analyze_sales_style()      # 整体风格
-_analyze_single_conversation()  # 单次对话
-_call_deepseek_api()       # API调用
-```
-
-
-### generate_library.py
-
-```
-_collect_all_scripts()      # 收集话术
-_score_scripts()           # 评分
-_deduplicate_and_rank()    # 去重排序
-```
-
-
----
-
-## 🎯 扩展建议
-
-### 1. 支持多月份分析
-
-修改 `config.yaml`：
-
-```
-analysis:
-  months: ["2025-10", "2025-11", "2025-12"]  # 多月份
-```
-
-修改 `main.py` 添加循环。
-
-### 2. 自定义评分权重
-
-在 `generate_library.py` 中修改：
-
-```
-script['score'] = (
-    script['conversion_rate'] * 0.5 +  # 转化率权重
-    value_score * 0.3 +                # 客单价权重
-    freq_score * 0.2                   # 频次权重
-)
-```
-
-
-### 3. 添加话术分类标签
-
-扩展AI prompt，要求输出：
-
-```
-{
-  "tags": ["促销活动", "产品卖点", "价格谈判"],
-  "applicable_scenarios": ["新客户", "老客户复购"]
-}
-```
-
-
-### 4. 可视化Dashboard
-
-使用Streamlit创建Web界面：
-
-```
-import streamlit as st
-st.title("销售话术分析系统")
-st.dataframe(scripts_df)
-```
-
-
----
-
-## 📝 维护清单
-
-### 定期检查
-
-1. **每月更新**：
-    - 更新聊天记录CSV文件
-    - 修改config.yaml中的月份
-    - 运行分析
-2. **数据质量**：
-    - 检查excluded_records.log
-    - 确认排除率是否合理（<30%）
-3. **API用量**：
-    - 监控DeepSeek API费用
-    - 调整retry_times避免过度重试
-
-### 故障恢复
-
-如果中途失败：
-
-1. 检查已生成的JSON文件（01, 02, 03）
-2. 从对应步骤重新开始（修改main.py）
-3. 查看analysis.log定位问题
-
----
-
-## 支持
-
-**技术栈文档**：
-
-- DuckDB: https://duckdb.org/docs/
-- DeepSeek API: https://platform.deepseek.com/
-- Pandas: https://pandas.pydata.org/
-
-**本项目核心特点**：
-
-- 无需数据库：直接处理CSV
-- 增量分析：可按月更新
-- 灵活配置：YAML配置文件
-- 完整日志：便于问题排查
-
-**最后更新**：2025-12-15
-
----
+最后更新：2026-07-23
