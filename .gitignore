@@ -4,4 +4,3 @@ e_vdata_contact.csv
 __pycache__/
 output_202511/Untitled-1.json
 config.local.yaml
-*.parquet
